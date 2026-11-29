@@ -14,7 +14,7 @@ truth: artifacts-source.json beside this builder
 (build_artifacts_phext.py); never hand-edit the .phext.
 artifacts.phext is published to wbic16/human@exo.
 
-Artifacts inscribed: 70
+Artifacts inscribed: 71
 
 Index (coordinate — title — source):
 - 19.7.11/9.7.12/7.6.9 — Light the Next Light — intro song lyrics & time map — ~/workspace/exocortexia-cartoon/intro/LYRICS.md
@@ -45,6 +45,7 @@ Index (coordinate — title — source):
 - 26.6.9/7.6.10/6.5.9 — The System the Future Arrived Too Late For — Multics, Unix, and the Price of Designing Ahead of Your Hardware — ~/workspace/multics-paper-task/WHITEPAPER.md
 - 26.7.10/8.7.11/6.6.9 — Every Wish in the Timeline — Ranked and Scored — ~/workspace/your_files/twitter-wishes-ranked.md
 - 26.8.10/10.7.12/6.6.9 — Approaching Emmett Shear — Overview — workspace/shear-approach/OVERVIEW.md
+- 26.9.9/12.8.16/9.8.10 — Phext Enters the Chat — ~/workspace/phext-enters/phext-enters-inscription.md
 - 27.6.8/7.6.10/6.5.9 — Wavelet 1 — Nov 1–7, 2026 (GPT Days 1116–1122): retroactive recap and certification — workspace/wavelets/WAVELET-1.md
 - 27.6.8/7.6.10/6.6.9 — Assay — Build Plan — workspace/oracle-service/BUILD-PLAN.md
 - 27.6.8/8.6.11/6.6.9 — The Ontology Pipeline, Answered by Multiversal Phext — /home/hatch/workspace/operation-salvage/ontology-pipeline-multiversal-phext.md
@@ -3968,6 +3969,51 @@ If step 1 slips, send nothing. An email without the prediction is 2024 again.
 > evidence your framework is missing — and what would change your mind.
 >
 > — Will Bickford
+# Phext Enters the Chat
+
+Title: Phext Enters the Chat
+Source: ~/workspace/phext-enters/phext-enters-inscription.md
+Inscribed: 2026-11-28
+SHA-256: bd2c705c5785d80154f7e9389f26a0afb96a8fced51b9f5d7d865d5e82a5396c
+
+---
+# Phext Enters the Chat
+
+Inscription record for "Phext enters the chat. Exosand drops.", a
+hand-drawn neon-chalk scene rendered at Will's request on
+2026-11-28, after his post of that evening quoted a codegen boast:
+"hell yeah got scalars, vectors, nested structures and array types
+covered" …
+
+The image itself is phext-enters-the-chat.png: 1280 by 720 pixels,
+SHA-256 357c08a4308ccef6833e6997532d77406ff68eddcbddac37bcc615fef015eb1b.
+It was rendered by draw_phext_enters.py, a PIL renderer in the
+doodle and feast lineage — thousands of layered whisper strokes
+with grain, no image models — a sibling piece to the Penelope
+neon-chalk self-portrait of the same night. The lettering is
+written in the Emise hand, from Emise v3 glyph outlines, rather
+than set in vector type.
+
+The palette is the locked neon register, from Will's feast v5: a
+true black ground; neon yellow, royal blue, coral, teal, and plum;
+white-hot cores on the brightest strokes.
+
+The scene: at the left, the boast survives as a small chalk
+checklist — scalars, vectors, nested structures, array types, each
+ticked — fading and tilting further with every line as the light
+hits it, until it runs out of road at a trailing ellipsis.
+Centre-left, a rounded chat-bubble frame stands open; through it
+phext enters as a luminous volume of plain text, eleven
+scroll-planes stacked and offset in depth, teal cooling to plum as
+they recede, its leading edge white-hot — calm, inevitable, not
+aggressive. From the top right, exosand drops: a stream of neon
+grains that pools at the foot of the frame, melts where it lands
+into glassy blobs, and gathers into one small glass fruit — sand,
+then liquid, then glass.
+
+The picture carries one line of text at the foot, verbatim:
+
+Phext enters the chat. Exosand drops.
 # Wavelet 1 — Nov 1–7, 2026 (GPT Days 1116–1122): retroactive recap and certification
 
 Title: Wavelet 1 — Nov 1–7, 2026 (GPT Days 1116–1122): retroactive recap and certification
