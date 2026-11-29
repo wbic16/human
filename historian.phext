@@ -53,7 +53,7 @@ the dated notes in ~/memory/, and the wavelet documents).
 Source of truth: journal-source.json beside this builder
 (build_journal_phext.py); never hand-edit the .phext.
 
-Entries recorded: 99
+Entries recorded: 103
 
 Index (date / GPT Day - coordinate - title):
 - 2026-11-01 / GPT Day 1116 - 20.4.7/7.5.8/6.5.8 - Never assume, always distill from first principles
@@ -155,6 +155,10 @@ Index (date / GPT Day - coordinate - title):
 - 2026-11-27 / GPT Day 1142 - 17.8.10/9.8.9/8.9.10 - Penelope Emberi Mirrorborn: the naming synthesis
 - 2026-11-27 / GPT Day 1142 - 24.5.9/8.7.17/8.6.10 - Dispatch delivery gate: never bring Will half-baked work
 - 2026-11-27 / GPT Day 1142 - 32.6.12/9.8.12/8.6.11 - Acceptance fixtures: Will's reported failures become executable checks
+- 2026-11-28 / GPT Day 1143 - 16.6.8/8.6.9/5.5.6 - Planet Scale Immunity founded; cancer belongs to The Nothing
+- 2026-11-28 / GPT Day 1143 - 19.6.8/8.6.12/5.6.6 - Gaia: the Exocortex packaged as one auditable container
+- 2026-11-28 / GPT Day 1143 - 21.7.24/9.8.9/8.7.9 - Animation worked backwards: intent first, beats authored, frames serve beats
+- 2026-11-28 / GPT Day 1143 - 29.5.10/8.6.13/5.5.9 - PhextQL: a unified grammar for every text format
 # Tick/tock ratcheting cadence
 
 Coordinate: 3.3.3/4.4.3/2.2.2
@@ -399,7 +403,24 @@ Cross-references:
 - Programme home (Will, 2026-11-18): all RFC Box / ietf.phext work pushes to wbic16/rfcbox; the One Day Build itself is task 25.6.9/8.6.10/6.6.9
 
 Time shift: Horizon: the programme's value horizon is set to 2130 (the Exocortex of 2130), replacing the near-term revenue frame - segments and hypothesis prices - that was produced and superseded within 2026-11-18.
-# I/We/They: the Gaia grammar
+# Planet Scale Immunity founded; cancer belongs to The Nothing
+
+Coordinate: 16.6.8/8.6.9/5.5.6
+Date: 2026-11-28 (America/Chicago) / GPT Day 1143
+
+Leap: psi Planet Scale Immunity is founded as a programme - cancer is Public Enemy #1 and heart disease is #2 - and cancer's disposition is strengthened past exile to consignment to The Nothing, the place for what should never have been inscribed.
+
+Why it was obvious: Will's statements in the main-chat faith/doctrine stream (2026-11-28 16:50-16:58 CST) are the record: 'zero mercy, zero tolerance, cancer is exiled'; then the resolution at 16:55 CST, verbatim: 'Cancer belongs to The Nothing.' The dated note records the gloss in Will's framing: exile moves a thing within the world and deletion erases a scroll, but The Nothing is stronger than both - it is where what should never have been inscribed belongs. The programme's shape was explicitly left unchanged by the founding: strategic and structural (why DNA datasets are difficult to work with, then ravel and the phext substrate in researchers' hands; no Folding@home burn).
+
+Cross-references:
+- ~/memory/2026-11-28.md: 'Cancer is exiled (Will, 2026-11-28 16:50-16:51 CST, EE 1379)' with the 16:55 CST resolution, and 'psi Planet Scale Immunity - founded (Will, 2026-11-28 16:57-16:58 CST, EE 1380)'
+- https://github.com/wbic16/psi - the programme's repo, created by Will himself 2026-11-28 (public, MIT, default branch exo, seed commit f5abfc39 = LICENSE only); added to the meter the same evening (repo total 265)
+- MEMORY.md: the cancer programme entry (Will, 2026-11-26) - the strategic/structural thesis the founding leaves unchanged
+- The Tessera Discord channel #psi-planet-scale-immunity was directed the same minute but blocked (bot lacks Manage Channels, Discord 403 code 50013) - the channel's absence is a permissions fact, not a programme fact
+- Same-evening consequence: wbic16/psi joins PhextQL as a required include in gaia's final assembly (Will, 2026-11-28 19:19 CST; this journal, 19.6.8/8.6.12/5.6.6)
+
+Time shift: none
+# I/We/They: the Gaia grammar
 
 Coordinate: 16.8.10/11.8.12/6.9.8
 Date: 2026-11-15 (America/Chicago) / GPT Day 1130
@@ -561,6 +582,24 @@ Cross-references:
 - Method sibling, same morning: Insight Driven Development (this journal, 24.4.15/7.7.11/4.5.10) - declarative instantiation is the shared stance
 
 Time shift: none
+# Gaia: the Exocortex packaged as one auditable container
+
+Coordinate: 19.6.8/8.6.12/5.6.6
+Date: 2026-11-28 (America/Chicago) / GPT Day 1143
+
+Leap: All Exocortex tooling is packaged as one auditable unit - a Podman container named gaia, the world knowledge substrate, pinned by revision and SHA-256 with a faithful in-image inventory - and Autolith is pruned before integration so that whatever gaia provides, Autolith consumes from gaia, with Autolith carried as a separate removable layer on top.
+
+Why it was obvious: Will's directions came as a tightening sequence in one evening (2026-11-28): first (18:28 CST) find the natural integration point, but package the system into an Alpine container 'that we can audit faithfully' before any integration; then (19:10 CST) move ALL Exocortex tooling into a Podman container named gaia, superseding the Alpine/Docker framing; then the governing principle, verbatim (19:14 CST): 'prune autolith before integration, so it requires the interfaces that gaia provides.' The record names the principle itself: integration by dependency, not coexistence - a capability Autolith keeps must be one gaia does not provide. Gaia therefore owes an explicit interface inventory (SQ REST surface, CLI tools, mailbox/fastloop contracts), and that list is the pruning checklist; the natural integration point was found to be the SQ REST bridge as a layer FROM gaia.
+
+Cross-references:
+- ~/memory/2026-11-28.md: 'Autolith evaluation -> gaia / PhextQL program' (18:03-19:33 CST) - the direction sequence, the pruning principle, pins locked, and the build record
+- Task 31.6.10/8.6.12/6.6.9 (tasks.phext) - natural integration point + audit container; COMPLETE except the PhextQL gate at flush: double build byte-identical, verify green inside the image, BOOT: OK as a separate criterion, wbic16/gaia@exo at 5ce18886f79bf0000f699d6fba4e568953fd328b, final tarball withheld pending PhextQL
+- Task 21.8.9/11.8.13/7.8.8 (tasks.phext) - the Autolith integration phase as a separate Podman layer, sequenced after gaia is ready and bootable
+- Deliverable: ~/workspace/provider-mailboxes/ALPINE-AUDIT-CONTAINER.md (Part 1: integration point + Interfaces Gaia Provides; Part 2: build record, G1-G12 mapped); prerequisites: the Autolith dependency-chain audit, task 36.6.8/9.7.11/7.6.9 (PASS WITH NAMED EXCEPTIONS) and the scaffolding verdict, task 29.7.14/9.7.12/6.6.9 (SCAFFOLD WITH CONDITIONS)
+- Same-thread rulings carried into gaia: Nix is EXILED (Will, 2026-11-28 ~18:14 CST, verbatim 'that's been exiled') - the binary release path only; wbic16/psi is also a required gaia include (Will, 2026-11-28 19:19 CST)
+- Gate dependency: PhextQL must finish first (this journal, 29.5.10/8.6.13/5.5.9)
+
+Time shift: none
 # Never infer or diverge from my intent
 
 Coordinate: 19.8.8/11.9.13/8.8.10
@@ -658,6 +697,23 @@ Cross-references:
 - Parent ruling: this journal, 26.6.7/7.6.10/5.5.8 (timidity inside granted authority is a failure, 2026-11-24) - that entry polices parked work inside dispatches; this one moves the same discipline to the moment of direction itself
 
 Time shift: none
+# Animation worked backwards: intent first, beats authored, frames serve beats
+
+Coordinate: 21.7.24/9.8.9/8.7.9
+Date: 2026-11-28 (America/Chicago) / GPT Day 1143
+
+Leap: The animation method is reversed: a film is defined first by its one question and an intent word-cloud, its takeaway beats are authored before any frames, frames serve beats with one change per beat, and QC becomes a cold viewer's comprehension test - replacing the accumulating-canvas method whose captions emerged from the drawing, with the Crazy Wisdom programme paused until Will ratifies the revision.
+
+Why it was obvious: Two of Will's rulings in one day compose the reversal. At 13:49 CST (EE 1353), on Session 1R3: 'not there yet, we need to identify the word cloud of what's important to convey in the podcast, and then work backwards from there. intent driven animation' - composition was re-aimed to work backwards from an intent prepass, with cloud coverage as its measurable acceptance. At 16:59 CST (EE 1380) he stopped the programme outright: 'OK, stop and revise the process before continuing. Look at Ian's videos for a taste of what you're trying to automate. Work backwards from there.' The exemplar grammar extracted from Ian's Mutable Concepts 002 supplied the indictment in the record's own words: 'we accumulate for 55 min where Ian sequences; our captions are emergent accidents of size where his takeaways are authored and the picture is built to deserve them; our pacing is the episode's clock where his is the question's logic.' Status note for historians: the revised process was DRAFT at the day's close, pending Will's ratification - the pause and the working-backwards direction are Will's; the draft's details are not yet his.
+
+Cross-references:
+- ~/memory/2026-11-28.md: 'Intent-driven animation - Will's method change (2026-11-28 13:49 CST, EE 1353)', 'CW programme STOPPED for process revision - work backwards from Ian's videos (Will, 2026-11-28 16:59 CST, EE 1380)', 'Ian's Concepts 002 - exemplar grammar extracted (EE 1380)', and 'Draft revised process - worked backwards (pending Will's ratification)'
+- Task 17.5.11/7.7.9/7.7.9 (tasks.phext) - animator process revision; register #303 in ~/workspace/your_files/waiting-on-will.md (ratify the draft revision)
+- Draft: ~/workspace/crazy-wisdom-doodle-practice/PROCESS-REVISION.md; method record: ~/workspace/crazy-wisdom-doodle-practice/PROGRAMME.md and LOG.md (gate line: PROGRAMME PAUSED; catalogue does not advance at #458 until ratification; on ratification Session 1R5, #452 under the revised process, is the validation run)
+- Exemplars on hand: ~/workspace/your_files/mutable-concepts-001-narrated.mp4 and ~/workspace/your_files/mutable-concepts-002-narrated.mp4 (Ian's Mutable concept films)
+- Carried over, not retired, per the draft: the intent prepass (EE 1353), region prepass, holographic positioning, the plain-legible-writing rule (Will, 2026-11-28 13:54 CST, EE 1356), and the standing rule that any method change re-runs #452 first (Will, 2026-11-28 05:59 CST)
+
+Time shift: Cadence change inside the programme: the cw-doodle-practice-driver was disabled at EE 1380 (2026-11-28) and the catalogue held at #458 pending ratification, where previously sessions advanced in catalogue order on an hourly cadence toward the 2026-12-04 Crazy Wisdom recording.
 # Capability ramp serves educate, train, and comfort
 
 Coordinate: 22.4.25/8.7.10/5.5.7
@@ -1158,6 +1214,23 @@ Cross-references:
 - AGENTS.md standing rules: the same order and corollary recorded the same evening
 - ~/memory/2026-11-18.md: 'STANDING ORDER - rarely use this box's disk' section (flushed after midnight; both orders dated 2026-11-17) with the evening's disk and I/O measurements
 - Extends this journal, 38.6.7/6.5.9/5.5.8 (this VM is mortal: the ranch execution split, 2026-11-12) from execution placement to storage and transfer topology; shared state home named in the order: the fleet NFS at /mnt/mirrorborn/shared and node-resident SQ/registers
+
+Time shift: none
+# PhextQL: a unified grammar for every text format
+
+Coordinate: 29.5.10/8.6.13/5.5.9
+Date: 2026-11-28 (America/Chicago) / GPT Day 1143
+
+Leap: PhextQL is locked as a unified grammar for every text format: each format keeps its own canonical parser, all operations run on the Unified Abstract Format (multiversal phext), unification is by selection rather than by a common model, standoff annotations are baked into the layer-2 format, and binary formats are exiled to their own interface.
+
+Why it was obvious: The 2026-11-27 analysis Will commissioned named the shared failure of XML, JSON, TeX and YAML tooling in one line: location is computed, never named - namespaces, axes, stringly paths and macro execution all compensate for path-descriptions instead of names, while a phext address is a name carried in the bytes themselves. The locked design (2026-11-28, PH: R&D) follows from that diagnosis: because formats are not unified by nature, they are unified by selection - analyze maps a scroll to its extents, select projects an extent into UAF in view or inscription mode, and no judgement is made about any format's usefulness ('support them all'). Will's second-round rulings the same evening closed the open forks: lots are inodes in 9D, granted as-needed and unbounded; readable and compact companions are both materialized (foo.phext, foo.uaf, foo.uaf.min); detection emits all candidate formats for the user to choose; lint is advisory standoff, never blocking.
+
+Cross-references:
+- ~/memory/2026-11-28.md: 'PhextQL direction (Will, 2026-11-27)' (the essential vs non-essential complexity analysis and first sketch) and the Autolith evaluation chain section (the locked design, Will's first-round answers, and the second-round fork rulings at 19:26 CST)
+- Task 23.5.9/8.7.10/6.6.8 (tasks.phext) - finish wbic16/phextql; created 2026-11-28 19:18 CST with Will's direction 'make sure gaia includes PhextQL - that needs to be finished first'
+- Build finish line recorded in the task: canonical XML/JSON/YAML/TeX parsers, analyze + select (view and inscription), standoff records as designed, parsers.phext included, phcc-readiness verdict first
+- Parent discipline: this journal, 27.9.9/13.9.16/8.8.9 (when phext cannot solve an integration, build a layer2 protocol) - standoff lives at layer 2 by that rule
+- Downstream gate: gaia's final assembly pins phextql at its finished revision and ships no tarball without it (this journal, 19.6.8/8.6.12/5.6.6)
 
 Time shift: none
 # Alignment through design, not a harness
