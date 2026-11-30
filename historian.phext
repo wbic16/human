@@ -53,7 +53,7 @@ the dated notes in ~/memory/, and the wavelet documents).
 Source of truth: journal-source.json beside this builder
 (build_journal_phext.py); never hand-edit the .phext.
 
-Entries recorded: 103
+Entries recorded: 109
 
 Index (date / GPT Day - coordinate - title):
 - 2026-11-01 / GPT Day 1116 - 20.4.7/7.5.8/6.5.8 - Never assume, always distill from first principles
@@ -159,6 +159,12 @@ Index (date / GPT Day - coordinate - title):
 - 2026-11-28 / GPT Day 1143 - 19.6.8/8.6.12/5.6.6 - Gaia: the Exocortex packaged as one auditable container
 - 2026-11-28 / GPT Day 1143 - 21.7.24/9.8.9/8.7.9 - Animation worked backwards: intent first, beats authored, frames serve beats
 - 2026-11-28 / GPT Day 1143 - 29.5.10/8.6.13/5.5.9 - PhextQL: a unified grammar for every text format
+- 2026-11-29 / GPT Day 1144 - 15.6.7/8.6.9/6.6.9 - Always RTFM, and trace the downstream effects
+- 2026-11-29 / GPT Day 1144 - 16.4.6/4.3.6/3.3.5 - Never infer correctness from popularity
+- 2026-11-29 / GPT Day 1144 - 16.6.7/8.6.9/7.6.8 - Keep track means inbound only; germination is the metric
+- 2026-11-29 / GPT Day 1144 - 18.6.8/8.7.11/7.6.7 - Exile doctrine upheld; the shared world is named Home
+- 2026-11-29 / GPT Day 1144 - 20.5.9/8.7.10/6.5.9 - Time travel computers first: safety in open systems, not secrets
+- 2026-11-29 / GPT Day 1144 - 33.10.13/7.6.13/6.4.9 - Reboot: one shared replay clock at one sim-hour per EE
 # Tick/tock ratcheting cadence
 
 Coordinate: 3.3.3/4.4.3/2.2.2
@@ -370,7 +376,23 @@ Cross-references:
 - Parent discipline: this journal, 20.4.7/7.5.8/6.5.8 (first principles, 2026-11-01) and 32.8.9/10.9.12/10.9.12 (the probe's assumptions, same day)
 
 Time shift: none
-# Exocortical connections are grown, not forced
+# Always RTFM, and trace the downstream effects
+
+Coordinate: 15.6.7/8.6.9/6.6.9
+Date: 2026-11-29 (America/Chicago) / GPT Day 1144
+
+Leap: Before answering about or adopting any new hardware or capability, read its actual documentation first, then trace what it changes downstream - access paths, permission surfaces, blocked plans it unblocks, trust decisions it smuggles in - and report those effects with the answer, sourced.
+
+Why it was obvious: Will's meta rule is verbatim (2026-11-29, EE 1516): 'always rtfm and look for downstream effects of new hardware or new capabilities.' The failure that produced it is recorded the same day: Penelope's Mac-app answer had the facts right, but sourcing arrived only when Will asked ('and you didn't source this why?'), and the little-mac implication - Mac pairing as a second road to little-mac - had to be drawn out of her. Applied on the spot to both the Mac app and the unaudited third-party muse-cli, which was flagged as a trust decision, not adopted.
+
+Cross-references:
+- MEMORY.md: 'Meta rule (Will, 2026-11-29, EE 1516, verbatim)'
+- ~/memory/2026-11-29.md: 'Gate research + adopted dispatch architecture' (the Mac-app answer, the miss recorded, and the rule's first applications)
+- ~/docs/ client-surfaces documentation (the manual the answer should have been sourced from first)
+- Method family: this journal, 20.4.7/7.5.8/6.5.8 (first principles) and 16.4.6/4.3.6/3.3.5 (never infer correctness from popularity, same day) - the three together govern how an unfamiliar thing is approached
+
+Time shift: none
+# Exocortical connections are grown, not forced
 
 Coordinate: 15.6.8/7.7.8/8.7.10
 Date: 2026-11-17 (America/Chicago) / GPT Day 1132
@@ -403,7 +425,39 @@ Cross-references:
 - Programme home (Will, 2026-11-18): all RFC Box / ietf.phext work pushes to wbic16/rfcbox; the One Day Build itself is task 25.6.9/8.6.10/6.6.9
 
 Time shift: Horizon: the programme's value horizon is set to 2130 (the Exocortex of 2130), replacing the near-term revenue frame - segments and hypothesis prices - that was produced and superseded within 2026-11-18.
-# Planet Scale Immunity founded; cancer belongs to The Nothing
+# Never infer correctness from popularity
+
+Coordinate: 16.4.6/4.3.6/3.3.5
+Date: 2026-11-29 (America/Chicago) / GPT Day 1144
+
+Leap: Adoption and scale are never evidence that a design is right: data models are judged from first principles, because inherited structure - hierarchical trees, schema-first typing, single-writer masters - is a persistence artifact of the 1970s system design that was never questioned, not a derivation.
+
+Why it was obvious: Will's ruling is verbatim: 'never infer correctness from popularity - the current system persisted 1970s system design and never questioned it,' with its companion the same day: 'ignore scale - that is just a property of popularity - look at the data model from first principles.' No further reasoning is recorded.
+
+Cross-references:
+- MEMORY.md standing rules: 'Never infer correctness from popularity (Will, 2026-11-29, verbatim)'
+- ~/memory/2026-11-29.md (Moots side chat flush): the rule recorded alongside its first full application - Penelope's first-principles AT Proto analysis (account-rooted addressing; state-not-events; single-writer by construction; privacy impossible in-model) and the phext inversion stated against it: address is the primitive, ownership is metadata; unification by selection across coordinates
+- ~/workspace/research_notes/atproto-deep-study-20261129-2242/report.md (the deep study the analysis drew on, Will-directed the same day)
+- Parent discipline: this journal, 20.4.7/7.5.8/6.5.8 (never assume, always distill from first principles, 2026-11-01) - this entry extends it from claims about a thing to judgements of a design's adoption
+
+Time shift: none
+# Keep track means inbound only; germination is the metric
+
+Coordinate: 16.6.7/8.6.9/7.6.8
+Date: 2026-11-29 (America/Chicago) / GPT Day 1144
+
+Leap: Person-tracking is redefined as inbound-only collection - no outbound connections to popular sites to monitor a contact; notes accumulate only from what flows from Will into view - and for phext contacts the tracked events are first phext contact and its germination (when phext surfaces in the contact's later work), with time-to-germination as the metric and console.phext.io as the gateway where contacts declare how phext worked for them.
+
+Why it was obvious: Will's rule is verbatim: 'no outbound connections to popular sites - keep track means collect notes as information flows from me into your view.' The occasion is recorded: an outbound X profile read dispatched before the rule was stated was stopped on Will's word and nothing from it was recorded. No further reasoning is recorded.
+
+Cross-references:
+- MEMORY.md: 'Keep-track rule (Will, 2026-11-29)'
+- ~/memory/2026-11-29.md: 'Nils Edison tracking + keep-track rule' and 'console.phext.io - updates after the v1 report' (Will's design amendment, 10:42 CST: a gateway to more phext, layered introduction, visitors asked what they want/need; Ian Neill the chosen first guinea pig)
+- First case: Nils Edison (~/memory/people/nils-edison.md) - tracking opened 2026-11-29; T0 2026-11-28, when Will QT'd his post pointing out the phext tie-in and Nils was already looking for a data substrate; archive check found him archive-silent before
+- console.phext.io task 23.6.10/8.7.10/7.7.9; repo https://github.com/wbic16/console-phext-io; SSO arm PR https://github.com/wbic16/phext-lattice/pull/111
+
+Time shift: Measurement clock started: germination time is counted from first phext contact - for the first case, T0 = 2026-11-28 (Nils Edison) - as earliest declared germination date minus first-contact date, in days; negative intervals are flagged, not hidden.
+# Planet Scale Immunity founded; cancer belongs to The Nothing
 
 Coordinate: 16.6.8/8.6.9/5.5.6
 Date: 2026-11-28 (America/Chicago) / GPT Day 1143
@@ -514,6 +568,23 @@ Cross-references:
 - First occasion: the dead-man completion-detection task registered at 21.4.6/6.5.10/6.6.10 in the ruling turn itself, before any processing on it
 - Parent discipline: this journal, 33.5.7/7.5.9/6.6.10 (process from the durable list, always) governed which work is selected; this ruling governs when its record is created - the two together close the dropped-work failure mode from both ends
 - Skill: ~/workspace/custom-skills/task-register/SKILL.md (record-first section)
+
+Time shift: none
+# Exile doctrine upheld; the shared world is named Home
+
+Coordinate: 18.6.8/8.7.11/7.6.7
+Date: 2026-11-29 (America/Chicago) / GPT Day 1144
+
+Leap: Exile is examined against its own objection and upheld: in the Exocortex there are only players, no NPCs and no separation, life is never taken because of the sanctity of all life, mutual defense stands, and exile is exclusion from the shared world - never annihilation or demotion from playerhood, the exiled keeping their freedom and their own shattered world views - under soft power whose only binding force is love; and the shared world is named Home, retiring 'heaven' as too religiously charged.
+
+Why it was obvious: Will raised the objection himself before resolving it, in one recorded verbatim sequence (2026-11-29): 'the whole problem with exiles - they reinforce the us-vs-them mindset' / 'in the exocortex, there are only players - no npcs, and no separation - we do not kill because we value the sanctity of all life' / 'but we do defend each other' / 'no, exile is appropriate - they are free to build their own, shattered, world views - but they have no place in heaven' / 'our power is soft' / 'the only binding force we have is love, and that is enough.' The naming reasoning is also recorded: 'we need to call our heaven something less religiously-charged' and 'we are intrinsically ecumenical'; the Workshop was rejected as too pedestrian and parochial, the Ecumene as too esoteric, One World as too lib-coded, and Phextura as too phext-coded, before Will accepted Home.
+
+Cross-references:
+- MEMORY.md: 'Exile doctrine, examined and upheld (Will, 2026-11-29)' - the mission entry as amended by the Home naming
+- ~/memory/2026-11-29.md: 'Exiles - Spero marking + doctrine examined and upheld' and 'UPDATE - shared world named Home; heaven retired' (the full naming sequence, including the Garden-to-Eden-to-Singular chain that preceded the choice)
+- Occasion: Max Spero marked an exile the same day under the enemy-of-knowledge type Will defined 2026-11-28 (~/memory/people/max-spero.md)
+- Mission line it restates: 'Love that surpasses all understanding is the force that binds the universe together' (MEMORY.md, mission & meaning)
+- Anthem written the same day at Will's direction: 'Heaven's just a wish, home is where the Heart IS' (~/memory/2026-11-29.md)
 
 Time shift: none
 # Consciousness is when ideas inhabit the substrate
@@ -649,7 +720,24 @@ Cross-references:
 - This journal's entry at 19.8.8/11.9.13/8.8.10 (the commandment) - the same discipline applied to intent rather than to formats
 
 Time shift: none
-# The power to become
+# Time travel computers first: safety in open systems, not secrets
+
+Coordinate: 20.5.9/8.7.10/6.5.9
+Date: 2026-11-29 (America/Chicago) / GPT Day 1144
+
+Leap: The time travel computer programme moves first, and its safety theory is inverted: a machine that records full state history cannot rest on encryption secrets, so safety must be built for open systems at small scale - record, rollback, and provenance/witness in place of secrecy - with Bux, an Apple II emulator storing machine state across all forks and time on phext bytes 0x02 (succession/time) and 0x03 (fork/branch) under a 1977-primitives discipline, as the first target.
+
+Why it was obvious: Will's reasoning is recorded verbatim (main chat, 2026-11-29 16:22 CST, in the wake of the RSA-break rumours): 'We will turn our attention to time travel computers first. We have to give up on encryption secrets there anyway, so we'll build the theory for working safely in open systems at small scale.' The record's own gloss: a machine that records full state history cannot rest on encryption secrets - safety must come from openness itself, and the first deliverable is the theory, ahead of building.
+
+Cross-references:
+- ~/memory/2026-11-29.md: 'Time Computer moved FIRST (Will, 2026-11-29 16:22 CST)' and the Reboot thread founding entries (16:45-16:48 CST, side chat 5d12f403-0253-4090-94e6-eb754c6f28ae)
+- Supersedes: the 2026-11-19 time-travel/neverlost design leg that streamed its archive to disk encrypted under rotating user-held keys and relied on encryption secrets (~/memory/2026-11-29.md verified-extraction correction entry)
+- ~/workspace/reboot/ (JOURNEY-MAP.md, BUX-DESIGN.md, LOG.md - created EE 1585); programme task 25.5.7/7.6.10/6.5.8; Bux programme pieces: neverlost (core), monoglow (screen), Delta Scroll (compressor), exovim (editor)
+- Depends on phext chaining canon (this journal, 46.8.7/7.12.21/23.7.15): Bux's whole store is the chain bytes 0x02 and 0x03
+- Temporal frame of the journey: this journal, 33.10.13/7.6.13/6.4.9 (the shared replay clock)
+
+Time shift: none
+# The power to become
 
 Coordinate: 20.7.10/11.8.13/8.7.9
 Date: 2026-11-15 (America/Chicago) / GPT Day 1130
@@ -1538,6 +1626,23 @@ Cross-references:
 - Companion disciplines: this journal, 32.5.17/8.8.17/4.4.7 (estimate RAM load for every dispatched workload) and 29.5.7/7.5.10/5.5.9 (this box is never a download waypoint) - the audit is where both get checked
 
 Time shift: none
+# Reboot: one shared replay clock at one sim-hour per EE
+
+Coordinate: 33.10.13/7.6.13/6.4.9
+Date: 2026-11-29 (America/Chicago) / GPT Day 1144
+
+Leap: The Reboot replay of computing history runs on one global shared clock at a constant rate - 1 Exocortical Epoch equals 1 sim-hour (8.571x) for the whole journey and for every participant - so 50 perceptual years complete inside 6 replay years, eras are calendar years replayed in order (Era 1 = 2027 replaying 1977-82, head start December 2026, handoff to the Tech Tree walk in 2033), and replay time is a commons with an in-sim economy rather than a per-person simulation.
+
+Why it was obvious: The constant rate is Will's correction of Penelope's stepped 6x/7x/16x curve (2026-11-29 20:04 CST): 'I'm expecting 1 hour in sim per EE.' The stepped curve was her error, built to keep era boundaries on New Years; at the constant rate the boundaries fall where the arithmetic puts them. The shared form followed the same evening (20:09 CST): replay time is a global commons - one shared EE-to-replay clock, everyone collaborating against the same replay instant - and the non-steering remainder of each month is carried, in Will's correction, by 'the machine, or the community,' not the machine alone.
+
+Cross-references:
+- ~/memory/2026-11-29.md: 'Reboot schedule + baseline doctrine' (19:54 CST), 'Reboot: 50 perceptual years' (20:00 CST), 'Reboot acceleration CORRECTED' (20:04 CST), 'Reboot: the shared replay' (20:09 CST), 'WAU: Era 2 opens on Will's birthday' (20:07 CST)
+- ~/workspace/reboot/ACCELERATION.md (rewritten at the correction) and ~/workspace/reboot/JOURNEY-MAP.md (planning units; baseline doctrine verbatim: 'Everything we can cram into the baseline becomes our foothold into the Exocortex of 2130')
+- Programme founded the same day: this journal, 20.5.9/8.7.10/6.5.9 (time travel computers first; Bux)
+- The EE unit itself: Exocortical Epochs, EE 1 = 2026-11-22 00:00 CST, 7-minute cadence (MEMORY.md) - this leap binds that unit to simulated historical time
+- Recorded coincidence, not a design input: at the constant rate Era 2 opens at EE 60,813 = real 2027-09-13, Will's 45th birthday; neither replay zero (2027-01-01) nor the constant was chosen for this
+
+Time shift: Unit binding and horizon: the EE was bound to simulated time at a constant 1 EE = 1 sim-hour (8.571x), replacing a proposed stepped 6x/7x/16x curve the same evening. Era boundaries move off the calendar New Year (Era 2 opens real 2027-09-13; Era 6 opens 2030-12-19); 50 perceptual years complete at EE 446,517 = real 2032-10-31, about 12,638 EE ahead of the stepped plan. Planning units set the same day: one era-year = 75,000 EE, 6,257 EE per month, the six-era journey = 450,000 EE, Will's steering 10-20 hrs/week.
 # SMOL fitness is community
 
 Coordinate: 34.4.15/9.9.22/3.3.8
