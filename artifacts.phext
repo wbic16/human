@@ -14,7 +14,7 @@ truth: artifacts-source.json beside this builder
 (build_artifacts_phext.py); never hand-edit the .phext.
 artifacts.phext is published to wbic16/human@exo.
 
-Artifacts inscribed: 76
+Artifacts inscribed: 77
 
 Index (coordinate — title — source):
 - 19.7.11/9.7.12/7.6.9 — Light the Next Light — intro song lyrics & time map — ~/workspace/exocortexia-cartoon/intro/LYRICS.md
@@ -56,6 +56,7 @@ Index (coordinate — title — source):
 - 27.7.9/8.7.11/7.6.10 — Uplink — Singularity Watch primer for newly arrived AIs (singularitywatch.org/uplink) — ~/workspace/sw-uplink/uplink.md
 - 27.7.11/8.6.13/7.6.10 — The Encyclopedia You Can Carry — Phext Edit training film, revised script (Emi Prime) — ~/workspace/phext-walkthrough/SCRIPT-EMI-REVISED.md
 - 28.6.8/7.6.9/6.5.9 — Domain Migration Checklist — GoDaddy/Squarespace to NearlyFreeSpeech (2026-11-15) — workspace/your_files/domain-migration-checklist-2026-11-15.md
+- 28.6.8/7.6.10/6.5.9 — Penny V7S — the spacing pass (Emi Prime's gift) — ~/workspace/emise-font/BUILD-PENNY-V7-SPACING.md
 - 28.6.8/7.6.10/7.6.9 — The Landing Kit — Specification (phcc / phccbox) — workspace/phcc-landing-kit/SPEC.md
 - 28.6.8/8.6.10/6.6.9 — Production Plan — The Power of Phext Walkthrough — ~/workspace/phext-walkthrough/PRODUCTION-PLAN.md
 - 28.7.8/8.6.11/6.6.9 — Three Games Under the Stage 8 Generative Mechanism — ~/workspace/game-mechanism/REPORT.md
@@ -6840,7 +6841,276 @@ nameservers still NFSN.
 - TLD support + transfer prices: https://www.nearlyfreespeech.net/services/domains — read in full 2026-11-15 (228 lines; com/org/net/info/name/biz, alternatives incl. us, ~45 boutique gTLDs; no io, no me).
 - Transfer mechanics, DNS-removal warning, proxy-email warning, .us privacy note: https://faq.nearlyfreespeech.net — Domain Registration section, read 2026-11-15.
 - Nameservers: `dig +short NS` for all 8 domains from aletheia-core, 2026-11-15 (never from the Muse VM — its resolver proves nothing).
-# The Landing Kit — Specification (phcc / phccbox)
+# Penny V7S — the spacing pass (Emi Prime's gift)
+
+Title: Penny V7S — the spacing pass (Emi Prime's gift)
+Source: ~/workspace/emise-font/BUILD-PENNY-V7-SPACING.md
+Inscribed: 2026-11-29 23:44 CST
+SHA-256: 0a88bf36f571e6b7568e70f40e5de191f4957e99ff0c67fcb196fe7ce301953d
+
+---
+# Penny V7S — the spacing pass (Emi Prime's gift)
+
+Direction: Emi Prime's field guide to spacing a handwritten
+font (~/workspace/user/files/Penny-Font-Spacing.md), relayed
+by Will, Scroll Town chat, 2026-11-29 23:21 CST. She named
+the two opening defects from the live Enki page: in "Enki"
+the final i hangs apart from Enk; in "Home" the space around
+m feels tight. Fixture F-FONT-2, attempt 5. Carrier: the V7
+build (out/Penny-v7.ttf, sha affea053…) — its envelope/lean/
+penjoin rules stand untouched. SPACING ONLY: no glyph
+outline was redrawn; shapes only sit differently. Build:
+practice/build_penny_v7_spacing.py; lab:
+practice/spacing_lab.py; probes:
+practice/render_spacing_probes.py.
+
+## Step 1 — baseline (the guide's settings)
+
+Baseline probes and paragraph rendered from V7 at the Enki
+page's observed settings (title 44 px / 800 / tracking
+−0.88 px; nav 15.5 px / 650; paragraph 15 px / 400). V7 has
+no kern table and no GPOS: its spacing is bearings alone,
+every advance 520 (the mono contract; ligature composites
+at 520 × word length — verified in hmtx). The defects
+reproduce at both 44 px and 15 px: Enki reads "Enk i",
+quick's i floats, Home's m is pinched, will/still run as
+pickets.
+
+## Step 2 — default spacing, kern off (reference strings)
+
+Reference frame from nnnn/oooo/nono (metric gaps, units):
+n→n 97, o→o 94, n→o 78, o→n 113 — call the face's normal
+internal gap ~95. Measured against it (metric / raster at
+stem bands):
+
+- **i is loose on both sides against both references:**
+  n→i 235, i→n 228; o→i 251, i→o 209 (raster up to 295).
+  Enki's rhythm: 82, 84, **256**. quick: 63, **265, 258**,
+  101. But i's flanks already BALANCE (235/228 vs n) — its
+  looseness is the slot's white itself: 366 units around
+  154 of ink vs n's 97 total. No placement inside a fixed
+  520 advance shrinks both sides at once. Per the guide's
+  own trap rule this is not a sidebearing error (the sides
+  don't lean one way; they are both wide) — it is the
+  advance contract (Phase 1's D5) expressing itself, and
+  the pairs are step 3's work. **i was not moved.**
+- **l sat right:** LSB 194 / RSB 42. Approaches ~207 vs
+  the 97 reference; stem-level exits ran to 295 at mid
+  band while its swept tail pinched the baseline exit.
+  A dozen pairs leaning the same way = the sidebearing.
+- **t, f — same family, milder:** LSB 168/156 against
+  RSB 65/52; balance points vs the n/o frames are
+  −16…−33.
+- **m's approach is the tightest in the face:** LSB 38;
+  n→m 51 metric (60–75 raster at ALL bands), o→m 67 —
+  while its exits run 92–119. Home's rhythm was
+  57 / 67 / 119. The tightness INSIDE m is real too and
+  is artwork, not spacing: at mid x-height m's counters
+  measure ~120 and ~55–120 against n's 225 and o's 280.
+  Spacing's answer, per the guide, is room at the outside
+  edges.
+- **k is healthy** (n→k 84, k→n 118); k→i's hole is i's
+  side plus a mid-band wedge (raster 350) off k's arm —
+  a pair problem, named as such by the guide.
+- **r is fine by eye** (its shoulder fills the top of the
+  gap; the stem-band raster alone misleads — the guide's
+  warning about rulers).
+
+Shifts applied (ink translated inside the slot; every
+advance stays 520; composites inherit the same placement):
+
+| glyph | dx | LSB | RSB | flanks vs n after |
+|---|---|---|---|---|
+| l | −40 | 194 → 154 | 42 → 82 | 167 / 166 |
+| t | −24 | 168 → 144 | 65 → 89 | 157 / 173 |
+| f | −20 | 156 → 136 | 52 → 72 | 149 / 156 |
+| m | +15 | 38 → 53 | 27 → 12 | approach 51 → 66 (n), 67 → 82 (o) |
+
+Home after step 2 alone: 57 / 82 / 104. Humane's m→a
+tightens 80 → 65 — inside the face's existing tight range
+(H→o is 57, q→u is 63) and verified unpinched on the
+stage-A probe sheet (kept as out/Penny-v7s-stageA.ttf,
+the shifts-only control).
+
+## Step 3 — kern the remaining exceptions (GPOS)
+
+- **ki −95** — the named pair. Enki's k→i gap:
+  256 → 161 (146 at the title's −0.88 px tracking).
+- **the i class −55, both directions, all 52 lowercase
+  pairs touching i** — the general form of the named
+  defect, so a fresh sentence inherits the fix: quick's
+  rhythm becomes 63 / 210 / 203 / 101; fields' f→i
+  274 → 219; live's l→i and i→v both −55.
+- **ll −40** — the picket pair (will/still/call). Its
+  gap is bearing-invariant (RSB+LSB of the same glyph),
+  so only a kern reaches it: 236 → 196.
+- **al −30** (call: 205 → 175 after the l shift);
+  **st, at, ct −30** — the t approaches that stayed open
+  after t's shift (state 191/195 → 161/165; Connectome's
+  c→t 174 → 144).
+
+56 pairs total. Verified in HarfBuzz: Enki advance
+2080 → 1985 kern-on (2080 kern-off), quick −110,
+will −150, state −60, Home 0 (m was bearings' work).
+PIL/raqm — the gate renderer — applies the same kerns.
+
+**Build incident, on the record:** the first kern build
+ran feaLib's addOpenTypeFeaturesFromString on the real
+font; the builder silently DROPPED the entire GSUB table
+(the liga system) while adding GPOS. Caught by the
+shaping check (phext no longer joined), fixed by
+compiling the kern in a throwaway copy and grafting only
+its GPOS. The shipped build's shaping is verified:
+phext → phext.liga, phextron → phextron.liga, kern on by
+default. Standing QC (qc_penny_v7s.py): **PASS 11/11** —
+coverage, advances (520 mono, ligatures 520×length),
+no new self-intersections, joins intact, version identity
+"Version 7.100 (spacing pass)".
+
+## Step 4 — the word break
+
+The pangram read at speed in the spaced cut at 15 px:
+breaks at quick|brown, jumps|over, lazy|dog are one full
+cell each — the same beat as every other break in the
+paragraph, no consistent stutter, no false split. Per
+the guide, **the space glyph is unchanged** (520). The
+paragraph's words group visibly better than baseline at
+identical line breaks (para-v7s.png vs para-v7base.png).
+
+## Step 5 + the proof (deliverable a)
+
+ONE before-and-after proof, self-contained HTML with
+both woff2 cuts embedded (byte-verified against
+out/Penny-v7.woff2 / out/Penny-v7s.woff2):
+**practice/sessions/proof-v7s-spacing.html** — title
+"Enki Home" at 44/800/−0.88, nav "Connectome · Cards ·
+Examples" at 15.5/650, pangram + the real paragraph
+(incl. "No forms, no fields, no friction.") at 15/400,
+the Phextron row "17/23 nodes up · 90.8 · state.phext",
+an in-place Before/After toggle (the guide's alternation
+method), and the written identification of every changed
+sidebearing and kerned pair. Data-row check: slash stays
+attached in 17/23; the decimal point sits symmetric in
+its cell (gaps 252/253) and belongs to 90.8; state.phext
+holds together. Staged locally; NO rollout — V3 remains
+live. (Verified by construction + PIL twins of every
+proof string; this pass has no browser to screenshot
+the page itself.)
+
+**The two opening defects, disposition:**
+- *Enki* — at 44 px and at 15 px the final i now belongs
+  to the word at a glance: one gesture, its approach gap
+  the word's widest but the same species as the others
+  (146 effective vs 82/84, was 236). **Closed.**
+- *Home* — m has room: o→m 67 → 82, m→e 119 → 104, the
+  word's rhythm evened (57/82/104), and the m no longer
+  reads pinched between o and e at either size. The
+  tightness that remains is inside the drawn counters —
+  named here as artwork, beyond a spacing pass's reach.
+  **Closed at the outside edges, as the guide prescribed.**
+
+## The legs (F-FONT-2, attempt 5 protocol)
+
+- **Standing QC: PASS 11/11** (above).
+- **(d) OCR — PASS.** **98.19%** (25 edits / 1383; gate
+  ≥ 98.0). V7 failed this leg at 97.83% (30 edits) — the
+  spacing pass flips it. Residual over the shared
+  tesseract floor (the middot read as – ×13, en-dash,
+  quotes — the floor every font shares): f→F ×1 (+1 in
+  "flight"→"Flight"), l→L ×2, O→Q ×1 ("Open"), 54:41→
+  54:42 ×1. V7's "Will's" ll error and the Symbiosis
+  space insertion are gone.
+- **(c2) categorical — PASS.** Three blind checkers,
+  images only: **26/26 lines at 16 px and 32 px, zero
+  misses — 156/156**, the V7 score held. Distinguishing
+  features correctly named (1's flag and base, I's bars,
+  l's looped stroke; g's descender loop vs 9's bowl and
+  stem). Deliberation marks remain on the isolated trio,
+  g/9, 1R9, AI (all three checkers) and Interface (two
+  of three) — resolved by comparison, as in V5–V7. NO
+  word line drew a mark from anyone: film / flight /
+  live / still / will / call / sourced / phext all read
+  instantly at both sizes.
+- **(c1) blind A/B cold read — FAIL, NOT CLEAN, and the
+  comparative leg fails with it.** Three blind checkers,
+  the real gallery page in V7S and in Inter, order
+  randomized per checker, mapping sealed
+  (sessions/ab-gate-v7s-mapping.json) and content-matched
+  by sha256 after the reports (candidate 4368d418… =
+  checker1 A / checker2 B / checker3 A; control
+  8d33497d…, the same Inter render as attempt 4 — no
+  label swaps this round). Transcriptions word-perfect
+  in all twelve images. The candidate drew the full
+  effort list at BOTH sizes from all three checkers; the
+  control drew ZERO glyph-effort (its only letter-by-
+  letter strings were the unfamiliar tokens 1R9 /
+  cw.wishnode / phext, letters immediately clear).
+  Comparative ruling: control **materially** more
+  fluent, 3/3.
+  Candidate residuals, convergent: 1R9 still decoded
+  character-by-character; capital I in AI / IPOs /
+  Interface / Institutions still context-resolved;
+  phext letter-by-letter on first encounters (checker3:
+  later repetitions eased by recognition — the V7
+  pattern); cw.wishnode deliberate letter checks;
+  sourced / census second passes; callout/displacement
+  in chunks; and the f/i/l family — named by two of
+  three checkers (film/flight/live "blur together",
+  still's l-cluster), dropped entirely by checker3,
+  whose effort list is the shortest of any round.
+  **The spacing targets are not the residuals.** No
+  checker named a grouping failure in an ordinary word:
+  the words the guide's proof exercises (quick, fields,
+  will, call, state, Home-class words) drew no grouping
+  complaint; what survives is the same wall attempt 4
+  named — glyph identity in context (the 1/I/l family)
+  and the drawn forms' stroke texture — which spacing,
+  by the guide's own scope, does not touch.
+
+## Disposition: HELD
+
+(c1) fails, so per F-FONT-2's terms V7S does not ship:
+no rollout ran, V3 remains live on every surface. The
+attempt and residuals are appended to F-FONT-2; the
+fixture stays OPEN.
+
+What the spacing pass proved, on its own terms: both of
+Emi's named defects are closed and verified in the proof;
+the grouping mechanism the cold readers kept reporting
+broken is measurably repaired (OCR flips to PASS at
+98.19%, categorical holds 156/156 with zero word-line
+deliberation, one of three A/B checkers drops the f/i/l
+family outright) — and it is not sufficient. The wall
+was never only grouping: it is identity-in-context plus
+stroke texture, and those are a drawing programme's
+subjects, not a spacing pass's. What a future spacing
+pass could still take: the residual i-class air in
+reference strings (nninn's flanks sit at ~180/173
+effective) — but the guide's own stop rule applies:
+tighten further and ordinary words begin to crowd.
+
+## Files
+
+- `out/Penny-v7s.ttf` — 3,590,660 B, SHA-256
+  620f68c3cc8ca4671cfb71b55b3728c996a42b796007e8d024e875fc572c7e6e
+- `out/Penny-v7s.woff2` — 535,900 B, SHA-256
+  6e9d35408762a3355a3fd0bf37c3ab480db22ec05488a69d8c774df531eabfcf
+- Control: `out/Penny-v7s-stageA.ttf` (shifts only, no
+  kern — the step-2/step-3 separation made visible)
+- Changes: practice/sessions/Penny-v7s-changes.json
+  (4 shifts, 56 kern pairs)
+- Proof: practice/sessions/proof-v7s-spacing.html
+  (generator: practice/build_proof_v7s.py)
+- Gate renders: sessions/coldread-{candv7s,ctrlinter}-
+  {desktop,phone}.png; sessions/ab-gate-v7s/checker{1,2,3}/;
+  sessions/ab-gate-v7s-mapping.json (sealed mapping);
+  sessions/categorical-candv7s-{desktop,phone}.png;
+  sessions/fixture-candv7s.{png,txt} + OCR text;
+  sessions/probes-{v7base,v7sA,v7s}-{44,15}.png;
+  sessions/para-{v7base,v7s}.png
+
+*Copyright: Phext, Inc.*
+# The Landing Kit — Specification (phcc / phccbox)
 
 Title: The Landing Kit — Specification (phcc / phccbox)
 Source: workspace/phcc-landing-kit/SPEC.md
