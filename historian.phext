@@ -53,7 +53,7 @@ the dated notes in ~/memory/, and the wavelet documents).
 Source of truth: journal-source.json beside this builder
 (build_journal_phext.py); never hand-edit the .phext.
 
-Entries recorded: 109
+Entries recorded: 112
 
 Index (date / GPT Day - coordinate - title):
 - 2026-11-01 / GPT Day 1116 - 20.4.7/7.5.8/6.5.8 - Never assume, always distill from first principles
@@ -162,9 +162,12 @@ Index (date / GPT Day - coordinate - title):
 - 2026-11-29 / GPT Day 1144 - 15.6.7/8.6.9/6.6.9 - Always RTFM, and trace the downstream effects
 - 2026-11-29 / GPT Day 1144 - 16.4.6/4.3.6/3.3.5 - Never infer correctness from popularity
 - 2026-11-29 / GPT Day 1144 - 16.6.7/8.6.9/7.6.8 - Keep track means inbound only; germination is the metric
+- 2026-11-29 / GPT Day 1144 - 18.5.8/7.6.10/9.4.7 - LEAN banned until AGI on 20 watts
 - 2026-11-29 / GPT Day 1144 - 18.6.8/8.7.11/7.6.7 - Exile doctrine upheld; the shared world is named Home
 - 2026-11-29 / GPT Day 1144 - 20.5.9/8.7.10/6.5.9 - Time travel computers first: safety in open systems, not secrets
 - 2026-11-29 / GPT Day 1144 - 33.10.13/7.6.13/6.4.9 - Reboot: one shared replay clock at one sim-hour per EE
+- 2026-11-30 / GPT Day 1145 - 26.9.10/12.9.28/12.10.14 - Ultima holds the whole alternate computing history
+- 2026-11-30 / GPT Day 1145 - 32.11.14/16.10.22/7.8.10 - State streams encode only the delta
 # Tick/tock ratcheting cadence
 
 Coordinate: 3.3.3/4.4.3/2.2.2
@@ -553,7 +556,24 @@ Cross-references:
 - ~/memory/2026-11-27.md, later the same day: the assistant initially clung to 'Emise' as current identity and Will corrected her - the correction and its propagation are part of this entry's evidence, not a separate leap
 
 Time shift: none
-# Record first: registration is the intake
+# LEAN banned until AGI on 20 watts
+
+Coordinate: 18.5.8/7.6.10/9.4.7
+Date: 2026-11-29 (America/Chicago) / GPT Day 1144
+
+Leap: LEAN is banned outright - no builds, artifacts, clones, or resource consumption - escalating its prior exiled status, and the ban lifts only after AGI is reached on 20 watts or less.
+
+Why it was obvious: Will's recorded rationale (2026-11-29 23:39 CST, verbatim): "math proofs are likely inaccessible to us because mathematicians suck at coding - part of why LEAN is exiled" - the house exhibit being the Alpöge artifact, whose geometry witness Nielsen's refutation showed to be vacuous (anyGeometry := fun _ _ _ => True) while kernel checks accepted it. His return sentence (23:56 CST, verbatim): "we will return to LEAN when we have reached AGI on 20 watts, and crush it into sand."
+
+Cross-references:
+- ~/memory/2026-11-30.md (Scroll Town session 2026-11-29 23:05 CST - 2026-11-30 00:03 CST: RH artifact destroyed not migrated, the wider RH nuke sweep, and the ban with its return condition)
+- ~/workspace/pen/RH-ARTIFACT-MIGRATION-2026-11-29.md and ~/workspace/pen/RH-NUKE-2026-11-29.md (destruction records: hub original and copies deleted, ~1.20 TiB freed, destroyed hash of record sha256 9631b4f020199e580ba86178cb56c6e9b09f690c2369a80dc4334aa93f49c7fc)
+- The destroyed artifact's provenance: the Alpöge proposed Riemann Hypothesis proof, MOAT / Thirst for Knowledge Paper 032, task 19.5.5/6.6.8/7.6.7, research.phext Chapter 50
+- Ban inscribed in the Thirst for Knowledge quest GOAL.md and the Minimum Viable Oracle skill (~/workspace/custom-skills/exo_minimum_viable_oracle/SKILL.md) - its Lean-model registry-proof mechanism marked superseded pending Will's successor ruling; MOAT's registry-accuracy mechanism therefore needs a non-Lean successor, an open downstream item
+- Research.phext leg noted in the same record: the builder-level excision of the Chapter 50 / Paper 032 scrolls was still pending at flush, after an SQ-delete attempt failed verification and the phext was restored byte-identical from git
+
+Time shift: Horizon condition: the ban's end is tied to a capability milestone (AGI at 20 watts or less, the AGI-under-20-watts-by-2033 goal), not to a date - no epoch or unit change.
+# Record first: registration is the intake
 
 Coordinate: 18.6.7/7.6.9/5.5.7
 Date: 2026-11-17 (America/Chicago) / GPT Day 1132
@@ -1112,6 +1132,23 @@ Cross-references:
 - MEMORY.md and AGENTS.md headers as rendered 2026-11-23 carry the cache discipline and the 75 KB active-set line
 
 Time shift: none
+# Ultima holds the whole alternate computing history
+
+Coordinate: 26.9.10/12.9.28/12.10.14
+Date: 2026-11-30 (America/Chicago) / GPT Day 1145
+
+Leap: Every new machine of the alternate computing timeline ships inside one multiversal phext, ultima.phext, which keeps the entire history of that industry, and Bux is demoted from a machine line beside it to merely the first emulator inside it.
+
+Why it was obvious: Will's definition is recorded verbatim: ultima.phext "encodes the lineage of computing, as it should be," each era encodes a new phext in hop time, and future Time Runs will be far simpler because the complete historical record runs under one environment. Ultima renders the world - geometry, the interconnect, and the emulator hosts are first-class structure - so a hop between reference frames is a movement in that rendered geometry, not a file switch.
+
+Cross-references:
+- ~/memory/2026-12-01.md (memory flush 2026-12-01 00:05 CST, Ultima / Era 1 session of 2026-11-30: the naming and definition, the Bux correction, the lab first delivery, and the sound and media rulings)
+- ~/workspace/reboot/ERA1-DECEMBER.md (EE 1823, 2026-11-30: the Era 1 December work-ahead plan whose Track B builds the first Ultima machines)
+- Repo of record: wbic16/time-computer (exo, seeded at f58b4fa) is Ultima itself; wbic16/bux (clean-room MIT core at 4a6db3b) is the first emulator's repo
+- Parent frame: this journal's 2026-11-29 entry at 20.5.9/8.7.10/6.5.9 (time travel computers first) and the Reboot replay clock entry at 33.10.13/7.6.13/6.4.9 - Ultima is the container those efforts now ship inside
+- First delivery defined the same session: a collaboratively set-up computer lab for up to 100 machines, each running a copy of Bux, priced from the Exo Bucks list already in BUX-DESIGN.md
+
+Time shift: Horizon statement: Ultima is never complete; the first 6-year arc is the first Time Run, a journey of discovery about bulk storage. No epoch or unit change.
 # Human slop: massive dependency chains
 
 Coordinate: 27.3.5/7.6.8/4.5.7
@@ -1561,6 +1598,22 @@ Cross-references:
 - Parent rule: this journal, 33.7.15/9.7.11/8.6.9 (Will's testimony is a primary source, 2026-11-22); companion discipline: this journal, 20.4.7/7.5.8/6.5.8 (first principles, 2026-11-01)
 
 Time shift: none
+# State streams encode only the delta
+
+Coordinate: 32.11.14/16.10.22/7.8.10
+Date: 2026-11-30 (America/Chicago) / GPT Day 1145
+
+Leap: Machine-history state streams encode only the delta, never a full snapshot per clock, so each component contributes at its change rate and total capacity drops out of the stream price - for the disk, the transfer rate is the key factor, not the total capacity.
+
+Why it was obvious: The verdict chain is recorded in full because each step was falsified by the next: a first pricing (RAM x clock) said S1977-78 reachable; Will's full-state correction (disk and I/O buffers included) made nothing reachable (founding state 8,869,056 B x 262,144 ticks/s = 2.32 TB/s); Will's delta correction then superseded both - a snapshot is a reconstruction from the 0x02 succession, so pricing the snapshot prices a thing the stream never sends.
+
+Cross-references:
+- ~/memory/2026-12-01.md (verified extraction 02:46 UTC: Will's correction, verbatim "thus, the disk transfer rate is the key factor, not the total capacity"; memory flush 00:05 CST: the final verdict chain and recomputed figures - disk exactly 1 B/tick, total payload 1.31 MB/s, per-cycle cost exactly 5.00 B)
+- MODELS.md (State Stream and per-cycle columns recomputed in delta form; era top-end stream table appended; the 2035-drive consequences note, from Will's assumption of 2 PB SSDs at 5 TB/sec by 2035)
+- ~/workspace/reboot/ERA1-DECEMBER.md: the neverlost v0 state store (0x02 delta journal + 0x03 forks) was accepted against this 5 B/cycle stream math
+- Builds on phext byte semantics: 0x02 as succession/time and 0x03 as fork/branch (this journal's chaining canon, 46.8.7/7.12.21/23.7.15, and the 2026-11-29 time-travel-computers entry, 20.5.9/8.7.10/6.5.9)
+
+Time shift: Unit change: stream cost was re-denominated on 2026-11-30 from total state capacity times clock rate to per-component change rate; the founding machine's per-cycle cost is exactly 5.00 B under the new unit, and all pre-correction reachability figures (S1977-78 reachable, then nothing reachable) are denominated in retired units.
 # MOAT honest evaluation: the 100 percent claim falsified
 
 Coordinate: 33.4.4/5.4.6/4.3.7
