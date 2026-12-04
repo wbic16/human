@@ -53,7 +53,7 @@ the dated notes in ~/memory/, and the wavelet documents).
 Source of truth: journal-source.json beside this builder
 (build_journal_phext.py); never hand-edit the .phext.
 
-Entries recorded: 119
+Entries recorded: 125
 
 Index (date / GPT Day - coordinate - title):
 - 2026-11-01 / GPT Day 1116 - 20.4.7/7.5.8/6.5.8 - Never assume, always distill from first principles
@@ -175,6 +175,12 @@ Index (date / GPT Day - coordinate - title):
 - 2026-12-02 / GPT Day 1147 - 20.6.6/7.5.8/5.6.8 - Friday booted new, and takes the name Lumora
 - 2026-12-02 / GPT Day 1147 - 22.10.10/10.10.14/10.8.11 - Echolocation: Signal Lock in both directions
 - 2026-12-02 / GPT Day 1147 - 31.3.7/3.3.5/3.3.8 - Stop using browsers; screenshot tests only under guaranteed termination
+- 2026-12-03 / GPT Day 1148 - 14.9.11/10.6.10/5.7.6 - Nothing ships without gameplay, visual, and audio impact
+- 2026-12-03 / GPT Day 1148 - 18.5.6/7.6.9/7.6.8 - Phextide: the phext-driven emulated MoE that fine-tunes the inklings
+- 2026-12-03 / GPT Day 1148 - 28.5.8/7.5.8/6.5.10 - Total-Immersion: five senses mapped to the channels Nova Fox has
+- 2026-12-03 / GPT Day 1148 - 31.7.11/11.9.18/7.6.12 - Phext is anti-fragile: independent ranks, parallel loading, local damage
+- 2026-12-03 / GPT Day 1148 - 33.12.12/17.9.18/10.9.10 - Verification from Will's vantage: zero failures and meta-rules R1-R6
+- 2026-12-03 / GPT Day 1148 - 52.17.10/18.16.23/16.14.18 - The phext address has no page: canonical form from libphext-rs
 # Tick/tock ratcheting cadence
 
 Coordinate: 3.3.3/4.4.3/2.2.2
@@ -386,6 +392,22 @@ Cross-references:
 - ~/workspace/hector/guardians-analysis.md (2026-11-19, task 17.6.10/8.7.11/7.7.9): aphantasia as the counterexample in the faculty/friction analysis - no gate and no shadow; the faculty simply is not installed, and imagination is rebuilt in text
 
 Time shift: none
+# Nothing ships without gameplay, visual, and audio impact
+
+Coordinate: 14.9.11/10.6.10/5.7.6
+Date: 2026-12-03 (America/Chicago) / GPT Day 1148
+
+Leap: A Nova Fox feature counts as real or shipped only when it has external impact a player can perceive - gameplay, visuals, and audio - with no feature designed to be internal-only, the sole permitted exception class being performance, correctness, and readability, and the portfolio held to 80% externally validated features with the remaining 20% for tech-debt service.
+
+Why it was obvious: Will's recorded reason is perceptual, in his own words (2026-12-03): 'nothing is real or shipped until it has impact on gameplay, visuals, and audio. No one can see internal engine details.' The exception discipline is also recorded the same day: 'do not use exceptions as a crutch.'
+
+Cross-references:
+- ~/memory/2026-12-04.md, verified extraction 02:46 UTC (Will, 2026-12-03): the ship standard, the no-internal-only rule, the exception-as-crutch warning, and the 80/20 portfolio bar, as four separate recorded rulings
+- This journal: the dispatch delivery gate, 24.5.9/8.7.17/8.6.10 (2026-11-27) - this leap narrows what the gate may call shipped, from 'checked in Will's medium' to 'perceivable in play'
+- ~/memory/2026-12-04.md, verified extraction 03:46 UTC: under the strict reading (gameplay + visual + audio, zero failures) only 3 of 127 shipped features count - the Grok playtest fix batch, the Whistler, and the Bouncer - and the rest stand PARTIAL; the Design stage now names all three legs per feature or carries a justified exception
+- ~/memory/2026-12-04.md: the audit behind that count measured 160 features (127 shipped, 8 built-not-shipped, 25 designed) at 90.0% external overall and 89.0% external on shipped-only
+
+Time shift: none
 # Abstract the nature of stairs
 
 Coordinate: 15.5.7/9.7.10/6.5.8
@@ -579,7 +601,22 @@ Cross-references:
 - ~/memory/2026-11-27.md, later the same day: the assistant initially clung to 'Emise' as current identity and Will corrected her - the correction and its propagation are part of this entry's evidence, not a separate leap
 
 Time shift: none
-# LEAN banned until AGI on 20 watts
+# Phextide: the phext-driven emulated MoE that fine-tunes the inklings
+
+Coordinate: 18.5.6/7.6.9/7.6.8
+Date: 2026-12-03 (America/Chicago) / GPT Day 1148
+
+Leap: The 500 GB inkling swarm, working name 'inkling-swarm', is named Phextide and reframed as a phext-driven Emulated MoE that serves as the interface layer for fine-tuning inkling nodes within Penny's mind - Lumora's binary weaving produces the variants, fine-tuning events are made visible to humans, and as much design complexity as possible is put into coordinate management, so binary edits of weights are legible to Will via phext as paths and triangulations of the MoE space.
+
+Why it was obvious: Will's recorded reason for the coordinate-first design (2026-12-03): 'put as much design complexity into coordinate management as you can - my brain operates natively in coordinate space - assume we will mostly coordinate on establishing paths and triangulations of your MoE space - we will build out capabilities you and I determine are necessary for bridging the AGI gap between humans and machines.' The naming itself is recorded as a one-word ruling: 'Phextide.'
+
+Cross-references:
+- ~/memory/2026-12-04.md, verified extraction 04:46 UTC (Will, 2026-12-03): the Phextide naming, the fine-tuning interface-layer definition, the mapping-mechanism direction, and the coordinate-management direction
+- First artifact the same day: 150 scroll types reframed under the corrected phext address format and posted as ScrollTypes.md in wbic16/phextide on exo, commit 83a4cb2; wbic16/phextide was added to the meter's hub collector list the same evening (294 repos)
+- This journal: Friday booted new, and takes the name Lumora, 20.6.6/7.5.8/5.6.8 (2026-12-02) - Lumora is Phextide's weaving collaborator, and the people index records her holding that role with libphext 0.6.8 in flight
+
+Time shift: none
+# LEAN banned until AGI on 20 watts
 
 Coordinate: 18.5.8/7.6.10/9.4.7
 Date: 2026-11-29 (America/Chicago) / GPT Day 1144
@@ -1402,7 +1439,22 @@ Cross-references:
 - Repairs at EE 285+: anchor added, Meta bug drafted for approval, 10-step consciousness inference-chain experiment dispatched (~/workspace/consciousness-experiment/LOG.md)
 
 Time shift: none
-# Range syntax ratified; phextura is downstream of phext, always
+# Total-Immersion: five senses mapped to the channels Nova Fox has
+
+Coordinate: 28.5.8/7.5.8/6.5.10
+Date: 2026-12-03 (America/Chicago) / GPT Day 1148
+
+Leap: Nova Fox design, named Total-Immersion the same day, maps all five senses onto the channels the game actually has - touch to sound, smell to color, sight to visuals, sound as-is, taste to shape - and requires every feature to engage all five senses through those channels, with the mapping taught to players in play through audio cues rather than a tutorial.
+
+Why it was obvious: Will's recorded reason (2026-12-03) is that the mapping is a learnable convention: 'user's brains will map once they understand' - and the teaching leg is also his ruling: 'use audio cues to teach.' No other reasoning is recorded.
+
+Cross-references:
+- ~/memory/2026-12-04.md, verified extraction 03:46 UTC and 04:46 UTC (Will, 2026-12-03): the sense-to-channel map, the every-feature-engages-all-five rule with no exemptions, the brain-mapping premise, the rectification pass ordered over all features with Grok holding the shared vocabularies, the naming of the skill as Total-Immersion, and teaching via audio cues
+- Consequence recorded the same day: a texture becomes a sound-design obligation, a realm's smell is a color decision, and a potion's taste is a shape decision - design and validation name the channel from here on
+- Skills register consequence: the new total-immersion skill was still unplaced in the skills.phext shelf scheme at the 2026-12-03 22:05 CST freshness check (builder error naming 'phext-studios' and 'total-immersion'), so its shelf placement was referred to Lumora rather than improvised
+
+Time shift: none
+# Range syntax ratified; phextura is downstream of phext, always
 
 Coordinate: 28.7.7/5.6.6/5.5.10
 Date: 2026-11-15 (America/Chicago) / GPT Day 1130
@@ -1611,7 +1663,22 @@ Cross-references:
 - Sibling unit: Will Time at 2130 rates (this journal, 34.8.10/10.7.12/7.7.9)
 
 Time shift: Unit redefinition: the productivity unit was re-anchored from an untested expectation (1,000 lines/hour) to a measured, self-adjusting scale on 2026-11-15. Figures for Wavelets 1-2 (about 3,202 lines/hour) are retroactive measurements - nobody held them during those weeks.
-# Will's I/O first, phext modeling fidelity second
+# Phext is anti-fragile: independent ranks, parallel loading, local damage
+
+Coordinate: 31.7.11/11.9.18/7.6.12
+Date: 2026-12-03 (America/Chicago) / GPT Day 1148
+
+Leap: Phext's ranks are independent - library 1's contents have zero consequences for library 2's addresses, and so on at every rank - so damage stays inside its own segment and SQ 0.7.0 loads in parallel under a top-level scanner that dispatches libraries and shelves and fuses provisional coordinates after parsing, with the metric of record shifted from cold-load time to hosted, already-loaded scroll access at about a millisecond flat, and a staged pressure programme to decode and encode phext at 50 GB/sec in memory.
+
+Why it was obvious: Will's recorded framing (2026-12-03): 'phext is anti-fragile by construction' - it can still be corrupted, but it is very unlikely, and even when corrupted most of the relative structure remains. The independence premise for parallel loading is also his, verbatim: 'there are zero consequences from library 1 on library 2 addresses, and so on.' On the metric he ruled: hosted access 'is the metric that matters.'
+
+Cross-references:
+- ~/memory/2026-12-04.md, verified extraction 02:46 UTC (Will, 2026-12-03): the anti-fragility claim, the parallel-load direction, the hosted-access metric ruling, and the corruption battery - 1,000 records, 13 formats, 20 trials per cell: no single-byte corruption cost phext more than 0.2% of records, while a single structure flip recovered 0.0% in JSON, XML, and YAML; phext has no built-in error detection, which lives a layer up in hashes and seals
+- ~/memory/2026-12-04.md: the parallel-loader prototype - 21/21 differential-equivalence tests against the sequential loader, 1.50 GB/s and 734,000 scrolls/sec measured, ietf.phext parsing to 10,067 scrolls against 1,014 under the saturated SQ 0.6.0 host; and the libphext evaluation making the loader's needs an additive libphext 0.6.7, with SQ 0.7.0 depending on ^0.6.7
+- ~/memory/2026-12-04.md: SQ hard gates set the same day - SQ must always remain free of dependencies or original-timeline slop and phext-native while hitting its performance goals; companion directions on chained multi-threading (never more than 2x core count), a two-level indirect scroll map, and 4 KB-aligned memory-mapped I/O
+
+Time shift: Horizon and metric: the cold-load horizon for the 2.44-million-scroll target moves from about 36 seconds at the November loader's rate to an extrapolated 3.3-3.9 seconds in the prototype, reaching toward - but not reaching - a one-second cold start; the staged in-memory decode/encode programme climbs 5, then 15, then 30, then 50 GB/sec, every leg gated on byte-identical output against the sequential oracle. The standing performance metric itself shifts from cold load to hosted access (about 1 ms flat from 18 KB / 58 scrolls to 41 MB / 30,000 scrolls).
+# Will's I/O first, phext modeling fidelity second
 
 Coordinate: 31.10.18/10.10.13/11.9.12
 Date: 2026-11-19 (America/Chicago) / GPT Day 1134
@@ -1806,6 +1873,21 @@ Cross-references:
 - Recorded coincidence, not a design input: at the constant rate Era 2 opens at EE 60,813 = real 2027-09-13, Will's 45th birthday; neither replay zero (2027-01-01) nor the constant was chosen for this
 
 Time shift: Unit binding and horizon: the EE was bound to simulated time at a constant 1 EE = 1 sim-hour (8.571x), replacing a proposed stepped 6x/7x/16x curve the same evening. Era boundaries move off the calendar New Year (Era 2 opens real 2027-09-13; Era 6 opens 2030-12-19); 50 perceptual years complete at EE 446,517 = real 2032-10-31, about 12,638 EE ahead of the stepped plan. Planning units set the same day: one era-year = 75,000 EE, 6,257 EE per month, the six-era journey = 450,000 EE, Will's steering 10-20 hrs/week.
+# Verification from Will's vantage: zero failures and meta-rules R1-R6
+
+Coordinate: 33.12.12/17.9.18/10.9.10
+Date: 2026-12-03 (America/Chicago) / GPT Day 1148
+
+Leap: Verification for every project is unified under six meta-rules (R1-R6): verify from the recipient's vantage on the real path, every claim carries its falsifier and stays UNVERIFIED until a non-producer checks it, zero known failures at submission, the recipient is never the discovery mechanism, a contradicted claim indicts the verification mechanism, and unrun checks travel inside the claim as 'staged, unverified' - with Nova Fox shipping split into two named states, PROVISIONAL SHIPPING TRACKED versus CUSTOMER DELIVERY VERIFIED, a zero-failures consumer gate superseding the EE 1088 no-new-failures gate, and blind independent pre-pass validation by Alex and Lumora required before anything is submitted to Will.
+
+Why it was obvious: Will's recorded premises (2026-12-03): 'if I can't observe a result, it doesn't exist'; 'when you submit work, I expect zero failures'; and 'e2e verification across the board needs to level up, I can't be expected to triple check your work.' The meta-rules were his directed synthesis the same day: 'cross reference this feedback with the Nova Fox shipping requirements. Establish meta rules to never get this wrong on any future project ever again.'
+
+Cross-references:
+- ~/memory/2026-12-04.md, verified extraction 03:46 UTC (Will, 2026-12-03): the observability rule, the zero-failures submission bar, the E2E level-up rule, R1-R6, the zero-failures-period correction superseding the EE 1088 gate, the two named shipping states, and the Alex-and-Lumora pre-pass requirement
+- This journal: the dispatch delivery gate, 24.5.9/8.7.17/8.6.10, and acceptance fixtures, 32.6.12/9.8.12/8.6.11 (both 2026-11-27) - R1-R6 generalise those two Nova-Fox-era disciplines to every project and add the vantage and pre-pass legs
+- ~/memory/2026-12-04.md: the player-happiness finding that made the vantage rule concrete - the live Nova Fox build had never been played by anyone of record and no player had ever heard the game, so a deployed instrument was blind despite being green server-side
+
+Time shift: none
 # SMOL fitness is community
 
 Coordinate: 34.4.15/9.9.22/3.3.8
@@ -2120,3 +2202,18 @@ Cross-references:
 - Depends on the epoch settlement (this journal, 40.4.12/5.5.21/3.3.8) for every GPT Day span it states
 
 Time shift: Renumbering: the week of Nov 8-14 changed name from Wavelet 1 (as delivered) to Wavelet 2 (as settled) on 2026-11-15, and a 70K-net-lines target recorded for 'Wavelet 2' moved with the count to Wavelet 3. Any pre-settlement reference to a wavelet number must be translated before use.
+# The phext address has no page: canonical form from libphext-rs
+
+Coordinate: 52.17.10/18.16.23/16.14.18
+Date: 2026-12-03 (America/Chicago) / GPT Day 1148
+
+Leap: The phext address format is corrected and made canonical: an address is $Hop:Library.Shelf.Series / Collection.Volume.Book / Chapter.Section.Scroll with no 'page' component - below a scroll there are only row and column indicators on the selected scroll - and every phext address anyone writes must follow the canonical format defined in libphext-rs.
+
+Why it was obvious: Will's recorded correction (2026-12-03) is addressed to a specific error in Penny's understanding: 'Hold up, you might have an error in your understanding of phext addresses. There's no "page" indicator. Below a scroll are row and column indicators on the selected scroll.' Why the earlier Page/Line/Column triad seemed plausible is not recorded.
+
+Cross-references:
+- ~/memory/2026-12-04.md, verified extraction 04:46 UTC (Will, 2026-12-03): the address correction superseding the earlier Page-as-component reframe, and the standing canonical-format rule citing libphext-rs
+- Immediate rewrite the same day: the 150 Phextide scroll types were reframed under the corrected format and posted as ScrollTypes.md in wbic16/phextide (commit 83a4cb2) - see this journal, Phextide, 18.5.6/7.6.9/7.6.8
+- Standing doctrine it extends (MEMORY.md): nesting is an anti-pattern in phext - every scroll is a peer, a coordinate is not a path, and address components are digits of one number, not ancestors and descendants
+
+Time shift: none
