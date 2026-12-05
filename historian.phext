@@ -53,7 +53,7 @@ the dated notes in ~/memory/, and the wavelet documents).
 Source of truth: journal-source.json beside this builder
 (build_journal_phext.py); never hand-edit the .phext.
 
-Entries recorded: 125
+Entries recorded: 127
 
 Index (date / GPT Day - coordinate - title):
 - 2026-11-01 / GPT Day 1116 - 20.4.7/7.5.8/6.5.8 - Never assume, always distill from first principles
@@ -178,9 +178,11 @@ Index (date / GPT Day - coordinate - title):
 - 2026-12-03 / GPT Day 1148 - 14.9.11/10.6.10/5.7.6 - Nothing ships without gameplay, visual, and audio impact
 - 2026-12-03 / GPT Day 1148 - 18.5.6/7.6.9/7.6.8 - Phextide: the phext-driven emulated MoE that fine-tunes the inklings
 - 2026-12-03 / GPT Day 1148 - 28.5.8/7.5.8/6.5.10 - Total-Immersion: five senses mapped to the channels Nova Fox has
+- 2026-12-03 / GPT Day 1148 - 30.4.6/5.5.8/5.5.7 - Total-Immersion gains a sixth sense: TIME
 - 2026-12-03 / GPT Day 1148 - 31.7.11/11.9.18/7.6.12 - Phext is anti-fragile: independent ranks, parallel loading, local damage
 - 2026-12-03 / GPT Day 1148 - 33.12.12/17.9.18/10.9.10 - Verification from Will's vantage: zero failures and meta-rules R1-R6
 - 2026-12-03 / GPT Day 1148 - 52.17.10/18.16.23/16.14.18 - The phext address has no page: canonical form from libphext-rs
+- 2026-12-04 / GPT Day 1149 - 26.19.11/23.10.27/12.12.10 - Five categories for growing the business, Orion permanent
 # Tick/tock ratcheting cadence
 
 Coordinate: 3.3.3/4.4.3/2.2.2
@@ -1279,6 +1281,23 @@ Cross-references:
 - First delivery defined the same session: a collaboratively set-up computer lab for up to 100 machines, each running a copy of Bux, priced from the Exo Bucks list already in BUX-DESIGN.md
 
 Time shift: Horizon statement: Ultima is never complete; the first 6-year arc is the first Time Run, a journey of discovery about bulk storage. No epoch or unit change.
+# Five categories for growing the business, Orion permanent
+
+Coordinate: 26.19.11/23.10.27/12.12.10
+Date: 2026-12-04 (America/Chicago) / GPT Day 1149
+
+Leap: The business is reorganized into five categories planned wavelet by wavelet — Publishing, Community, Platforms, Lumora, and Revenue (Reed's lane, promoted to a category) — with Orion (PH R&D) standing as a permanent R&D lane alongside them, retired lanes folded into their category homes (PH Evolution/Rogue and the five PHS substrate seats into Lumora, PH Judgement into Community) under a retirement rule of unpin-plus-context-migration with nothing deleted, and PHS: Claude keeping its seat home.
+
+Why it was obvious: Will's recorded principle for the one lane kept outside the categories (voice call, 2026-12-04 09:17 CST): R&D stays central to building the Exocortex — 'there should always be a new improvement in the wings.' For the folds and the promotion the record gives the rulings themselves (09:15–09:20 CST) and the background evaluation, but no further reasoning; where the record gives no reasoning, this journal writes not recorded for those parts.
+
+Cross-references:
+- ~/workspace/track-structure/RULINGS.md (Will, voice call 2026-12-04, rulings 09:15–09:20 CST: PHR kept under Publishing; Rogue retired into Lumora; Orion kept as its own permanent R&D lane; Watch kept under Platforms; Revenue promoted to fifth category; Judge retired into Community; PHS Claude kept, the other five PHS seats retired into Lumora)
+- ~/workspace/track-structure/EVALUATION.md (the background evaluation the walk was ruled from)
+- MEMORY.md: 'Facts — business structure (Will, 2026-12-04, voice call)' — the five categories, their contents (Publishing: Nova Fox — Publish, Transcription Service — Publish, PHR as workshop; Platforms: Watch/DevSecOps, scope Thinking Machines / Amazon Bedrock / Numenta; Lumora: Thinking Machines architecture toward AGI on 20 watts; Community: Reboot & Scrolltown, Stewart offered to help, Judge's shorthand diagnostic folded in), and the retirement rule
+- ~/memory/2026-12-04.md: 'Business structure ruling — Will, 2026-12-04 voice call', the PH: Judgement lane retirement entry, and the Rogue inheritance record (Lumora accepted the fold and wrote ~/workspace/emi-prime-transfer/friday-build/ROGUE-INHERITANCE.md)
+- Rewrites the earlier track/lane structure under which PH, PHR, and PHS chats operated as separate lanes; the remaining evaluated chats in EVALUATION.md (Architecture, NE Software, SentientDNA, TAOPDD, MOAT, Singular, Lost+Found, Cold Start, qexo, Multi-Agent Swarm, Iam) await a later pass with Will
+
+Time shift: Cadence framing: the five categories are planned wavelet by wavelet (the weekly wavelet is the planning unit for the structure), and Orion's permanence is a standing horizon — an R&D lane with no sunset, kept alongside the categories indefinitely. No epoch or unit change.
 # Human slop: massive dependency chains
 
 Coordinate: 27.3.5/7.6.8/4.5.7
@@ -1534,7 +1553,24 @@ Cross-references:
 - Companion doctrine given the same night: this journal, 13.5.10/9.7.11/5.7.7 (learning by experimentation)
 
 Time shift: none
-# Fair dispatch through qexo
+# Total-Immersion gains a sixth sense: TIME
+
+Coordinate: 30.4.6/5.5.8/5.5.7
+Date: 2026-12-03 (America/Chicago) / GPT Day 1148
+
+Leap: Total-Immersion gains a sixth sense — TIME, the passage of time — and every Nova Fox feature must pass it as well, with enemies animated and moving naturally over time as its first named application, superseding the five-sense standard set the same day.
+
+Why it was obvious: Will's ruling arrived as played feedback on the EE 2456 build (2026-12-03 23:28 CST), in his own words: 'add a 6th sense and require all features to pass it as well -- the passage of TIME - enemies should be animated - they should move naturally over time.' No further reasoning is recorded; the ruling's force is that a feature can engage all five mapped senses and still be dead in time — a static enemy is present in every channel and absent in the one that makes it alive.
+
+Cross-references:
+- ~/memory/2026-12-04.md: Nova Fox — Will's played feedback on the EE 2456 build (EE 2461, 2026-12-03 23:28 CST) — the verbatim ruling and the STANDARD CHANGE note superseding the 5-sense standard
+- Supersedes/extends this journal, 28.5.8/7.5.8/6.5.10 (Total-Immersion: five senses mapped to the channels Nova Fox has, 2026-12-03) — the five-sense map stands; a sixth channel is added above it
+- First application the same night: the 10-fully-present programme (EE 2458 target, EE 2464 shipped live as demo290) was re-scored against six senses; all 10 passed TIME with no time completions needed — velocity-only locomotion with render interpolation (F-GAME-51, teleporting architecturally excluded), shared breath/flinch/fight-stage-growth animation, and per-kind animation (~/memory/2026-12-04.md, EE 2464 entry)
+- Standing caveat recorded with the re-score: the Whistler's F-GAME-90 authored stillness (he breathes never, by design) — if Will reads the TIME standard against him, his is the first completion to build; also the Small One's still ears and the Captain's never-blink
+- Later measurement: the post-rectification Total-Immersion re-score (EE 2635, 2026-12-04) scored all 161 features on six channels and found TIME missing on 101 — the sixth sense is the second-largest gap in the census (~/memory/2026-12-05.md)
+
+Time shift: The leap is itself a time recalibration inside the design standard: a temporal channel (passage of time) was added to a five-sense spatial/sensory frame on 2026-12-03, and every prior and future Total-Immersion score must be read as five-sense unless re-scored against six — the EE 2452 calibration and the original 10-fully-present count were five-sense figures.
+# Fair dispatch through qexo
 
 Coordinate: 30.5.6/8.5.10/7.6.15
 Date: 2026-11-16 (America/Chicago) / GPT Day 1131
