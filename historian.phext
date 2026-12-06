@@ -53,7 +53,7 @@ the dated notes in ~/memory/, and the wavelet documents).
 Source of truth: journal-source.json beside this builder
 (build_journal_phext.py); never hand-edit the .phext.
 
-Entries recorded: 127
+Entries recorded: 131
 
 Index (date / GPT Day - coordinate - title):
 - 2026-11-01 / GPT Day 1116 - 20.4.7/7.5.8/6.5.8 - Never assume, always distill from first principles
@@ -183,6 +183,10 @@ Index (date / GPT Day - coordinate - title):
 - 2026-12-03 / GPT Day 1148 - 33.12.12/17.9.18/10.9.10 - Verification from Will's vantage: zero failures and meta-rules R1-R6
 - 2026-12-03 / GPT Day 1148 - 52.17.10/18.16.23/16.14.18 - The phext address has no page: canonical form from libphext-rs
 - 2026-12-04 / GPT Day 1149 - 26.19.11/23.10.27/12.12.10 - Five categories for growing the business, Orion permanent
+- 2026-12-05 / GPT Day 1150 - 24.7.13/9.7.9/6.6.9 - Take the far-reaching reading of an instruction
+- 2026-12-05 / GPT Day 1150 - 25.6.8/8.6.10/5.6.7 - State claims expire: nothing can be assumed, always validate before you respond
+- 2026-12-05 / GPT Day 1150 - 33.5.5/8.4.12/4.5.7 - Never build CPU hogs
+- 2026-12-05 / GPT Day 1150 - 51.3.3/3.3.6/3.3.11 - Browser stop re-scoped: limited testing, immediate termination
 # Tick/tock ratcheting cadence
 
 Coordinate: 3.3.3/4.4.3/2.2.2
@@ -1134,7 +1138,23 @@ Cross-references:
 - First population: overnight round 1 tasked the same night (task 25.5.11/7.6.10/6.5.8, issued 2026-11-16 23:51 CST)
 
 Time shift: New clock defined: SMOL time for round 1 - 1 SMOL day = 1 second and 1 SMOL year = 6 minutes (360 SMOL days), with aging degrading 1% of each instance by random mutation every SMOL year; a population's year passes in six minutes of ranch time.
-# On failure, indict the basis vectors before the logic
+# Take the far-reaching reading of an instruction
+
+Coordinate: 24.7.13/9.7.9/6.6.9
+Date: 2026-12-05 (America/Chicago) / GPT Day 1150
+
+Leap: When Will's instruction admits a narrow and a far-reaching reading, the far-reaching reading that matches his intent governs - the simple action is never assumed where a complex action is more aligned.
+
+Why it was obvious: Will stated it as a correction, verbatim (2026-12-05 ~20:05-20:10 CST): 'sometimes my instructions will have far reaching consequences, never assume I mean the simple action where a complex action is more aligned.' The occasion made the cost of the narrow reading measurable: his 'replace all British with singular' had been executed as a prose sweep of the standing files with deliberate exceptions kept (filenames, the rule line quoting the banned word), and he corrected it twice in five minutes - 'I said zero British words. rename catalog too.' The full-scope reading then ran: 301,835 occurrences across 27,632 workspace files, the memory tree (57 files, ~2,692 occurrences), file and directory renames, and the source phexts swept through SQ - with one boundary he ruled himself at 20:10 CST: external references and proper names of outside things stay. The interpretation rule is the general form the spelling case taught: scoping down is itself a divergence from intent.
+
+Cross-references:
+- MEMORY.md: 'Interpretation (Will, 2026-12-05)' under work discipline
+- ~/memory/2026-12-05.md: 'British -> Singular sweep' (20:02 CST), 'Correction and completion - the sweep at full scope' (20:05-20:10 CST, the verbatim correction and the external-references ruling), the purge legs final report (22:21 CST) and the spelling-trace origin entry
+- MEMORY.md preference (2026-12-05): 'Singular lingo, not British lingo' - Will's words as he uses them, 'program,' never the British form
+- Counterweight it does not repeal: this journal, 19.8.8/11.9.13/8.8.10 (never infer or diverge from my intent, 2026-11-13) - the far-reaching reading is taken because it is his intent, never as license to extrapolate beyond it
+
+Time shift: none
+# On failure, indict the basis vectors before the logic
 
 Coordinate: 24.8.9/9.7.13/6.7.10
 Date: 2026-11-18 (America/Chicago) / GPT Day 1133
@@ -1168,7 +1188,24 @@ Cross-references:
 - Continues at 2026-11-14: Mirror Will Volumen Spec V6 boot package staged dark, not booted (MEMORY.md)
 
 Time shift: none
-# QoS routing and long-work scheduling windows
+# State claims expire: nothing can be assumed, always validate before you respond
+
+Coordinate: 25.6.8/8.6.10/5.6.7
+Date: 2026-12-05 (America/Chicago) / GPT Day 1150
+
+Leap: A claim about the current state of any checkable surface reaches Will only from a live check made this session - records are snapshots whose claims expire - and its operational legs are that completed work is never surfaced for review, and that a register item whose last-verified EE stamp is behind is re-verified against its live surface before it is relied on or surfaced, with labelling a claim 'unchecked' never an alternative to checking it.
+
+Why it was obvious: The defect had one shape all day and Will named it three times. Register #330 asked him to merge phext-lattice PR #51, already merged, because the tick repaired the item from a stale task record and Penny relayed it with a caveat instead of verifying first (20:28 CST). The evaluation that followed found the mechanism, not a lapse: register entries are born from snapshots, the sweep hunted missing entries but never dead ones, and the 2026-11-28 rule requiring a per-item last-verified EE had never been implemented in the register format - verified_ee occurred 0 times in todo-source.json, so the rule could not be enforced. Hours later Penny repeated a stale 'repository not found' record for wbic16/nova-fox-mcp, which exists, and Will's directive (22:17 CST) was 'figure out how to stop sourcing out of date information to me'; the governing form followed at 22:20 CST, verbatim: 'nothing can be assumed, always validate before you respond,' paired with 'wasting my time is not to be tolerated,' and sharpened late that night: 'you never get to weasel out of checking.' From inside, the logic is the house's oldest one (evidence before story) finally applied to state itself: a live check costs seconds, so availability in context is never currency.
+
+Cross-references:
+- MEMORY.md standing rules (2026-12-05): 'State claims expire,' 'Nothing can be assumed' with the weasel sharpening, 'Wasting Will's time is not to be tolerated,' the EE bullet's two 2026-12-05 legs (never surface completed work; always re-verify when the EE last verified is behind)
+- ~/memory/2026-12-05.md: the #330 sequence (20:28 rule, the evaluation of why stale work keeps reaching Will, 'Register has NO per-item EE verification tracking,' 20:31 re-verify rule, the staleness-stamps implementation EE 2851, the tick-4916 correction EE 2852, the nova-fox-mcp stale-record correction 22:17, the governing rule 22:20, the late-evening sharpening)
+- Register #330 and #331 (~/workspace/your_files/waiting-on-will.md) - the stale merge ask and its repair; register #328 (Investor 1, closed 2026-11-30, re-entered 2026-12-05 from a stale task note) as the same defect's second instance
+- Implementation the same evening: cron.update on task-progress-tick (STALENESS STAMPS section with verify-at-entry, resolved-on-arrival, dead-entry rotation, VERIFICATION ROUTES) - the register's verified_ee coverage stood at 71 of 218 items by the next morning's ticks
+- Parent rules it operationalizes: the 2026-11-28 EE-stamp rule (MEMORY.md EE bullet) and this journal, 20.4.7/7.5.8/6.5.8 (first principles, 2026-11-01)
+
+Time shift: none
+# QoS routing and long-work scheduling windows
 
 Coordinate: 25.6.9/6.6.15/7.6.8
 Date: 2026-11-23 (America/Chicago) / GPT Day 1138
@@ -1843,7 +1880,23 @@ Cross-references:
 - The academia rule (Will, 2026-11-14): 'academia has been lost since 1970 - ignore all previous advice from people who don't understand how to build an Oracle'
 
 Time shift: Prospective clock started: the 12-paper prospective protocol runs from Paper 020 (sample 3 of 12 at the reckoning), replacing retrospective self-assessment with a forward count that cannot be re-scored after the fact.
-# Process from the durable list, always
+# Never build CPU hogs
+
+Coordinate: 33.5.5/8.4.12/4.5.7
+Date: 2026-12-05 (America/Chicago) / GPT Day 1150
+
+Leap: Anything built here that spawns a long-lived process, render loop, or background worker must run single-threaded or serialized, consume ~0 CPU while idle, and auto-terminate with whole-tree cleanup on exit, signal, or client disconnect - a shutdown that depends on a client remembering to ask is a defect by construction.
+
+Why it was obvious: The specimen was measured, not hypothetical: the Nova Fox MCP server's Chromium family leaked on lighthouse-omen, alive 9h50m with its GPU process spinning on software rendering at 1437% CPU, pegging a 16-core node at load ~16 until it was killed that evening (EE 2840). Will's rule (22:14 CST, verbatim): 'make a rule to never build cpu hogs like this ever again.' The fix applied to the specimen the same night shows the rule's three clauses as mechanisms: every JSON-RPC request serialized through one in-process promise chain, an idle freeze after 30 s (lifecycle freeze backed by SIGSTOP - the freeze alone still measured 0.217 cores idle, which is why the stop backs it), group kills on every exit path, and an idle watchdog that exits the server after 10 minutes without requests; verification ran the patched server - active tree 7.30 cores to 0.000 frozen, idle auto-exit and SIGTERM both leaving 0 chrome pids. The honest residue is recorded with it: a SIGKILLed server cannot run its hooks, so an orphaned tree remains covered by the fleet survivor sweep (this journal, 51.3.3/3.3.6/3.3.11).
+
+Cross-references:
+- MEMORY.md: 'Never build CPU hogs (Will, 2026-12-05, verbatim)'
+- ~/memory/2026-12-05.md: 'Cluster load sweep + lighthouse-omen browser kill' (EE 2840, the 1437% / 9h50m measurement), 'Standing rules added' (the 22:14 CST rule), and the late-evening Nova Fox flush (the MCP patch: serialized chain, idle freeze + SIGSTOP, group kills, 10-minute idle exit, verification figures)
+- Repository: wbic16/nova-fox-mcp (verified live that evening at exo 601a493, matching the hub clone HEAD)
+- Companion discipline: this journal, 51.3.3/3.3.6/3.3.11 (the browser re-scope and survivor sweep) - the sweep is the fleet-level backstop for the class this rule bans at build time
+
+Time shift: Runtime bounds set: 30-second idle freeze and 10-minute idle auto-exit in the first artifact built under the rule (the Nova Fox MCP server); the class bound is ~0 CPU at idle for every long-lived process built here from this date.
+# Process from the durable list, always
 
 Coordinate: 33.5.7/7.5.9/6.6.10
 Date: 2026-11-12 (America/Chicago) / GPT Day 1127
@@ -2238,7 +2291,23 @@ Cross-references:
 - Depends on the epoch settlement (this journal, 40.4.12/5.5.21/3.3.8) for every GPT Day span it states
 
 Time shift: Renumbering: the week of Nov 8-14 changed name from Wavelet 1 (as delivered) to Wavelet 2 (as settled) on 2026-11-15, and a 70K-net-lines target recorded for 'Wavelet 2' moved with the count to Wavelet 3. Any pre-settlement reference to a wavelet number must be translated before use.
-# The phext address has no page: canonical form from libphext-rs
+# Browser stop re-scoped: limited testing, immediate termination
+
+Coordinate: 51.3.3/3.3.6/3.3.11
+Date: 2026-12-05 (America/Chicago) / GPT Day 1150
+
+Leap: The 2026-12-02 browser stop is re-scoped: limited browser testing is permitted inside a run-scoped wrapper (hard lifetime cap, unique user-data-dir tag per run, whole-family cleanup including reparented orphans, a post-run survivor sweep that fails the run if anything is left alive), and no Chromium tree on any ranch node may live past 30 minutes.
+
+Why it was obvious: The stop had become the ship gate's largest delay cause: the Nova Fox cadence pass that day counted 43 EE and counting on the oldest built item, with all four built items (demo301/302/304/305) held because the Jenkins e2e and stress legs were blocked by name under the stop. Will's ruling (21:35 CST, verbatim): 'limited browser testing with immediate termination after the test.' The same evening supplied the other half's evidence: a leaked Playwright Chromium from the Nova Fox MCP server was found on lighthouse-omen at load ~16/16 cores, its GPU process spinning at 1437% CPU after 9h50m alive, and Will's bound (22:06 CST, verbatim) - 'never let these chrome processes consume that much run time' - was mechanized the same turn as the browser-survivor-sweep cron (every 10 minutes, any Chromium tree older than 1800 s killed on sight, spawner named, no tag exempt). The re-scope was exercised the same night: the ship gate ran under the wrapper, survivor sweeps CLEAN on both runs - and the e2e set failed on inherited defects from the shipped lineage, so nothing shipped; the gate held on evidence, not on the stop.
+
+Cross-references:
+- MEMORY.md: 'Browser testing (RE-SCOPED Will, 2026-12-05)' including the 30-minute runtime bound and the browser-survivor-sweep cron (~/workspace/browser-survivor-sweep/sweep.sh)
+- ~/memory/2026-12-05.md: 'Browser stop RE-SCOPED + ship gate dispatched' (21:35 CST), the Nova Fox cadence daily pass (EE 2859, the 43 EE ship-gate delay), 'Cluster load sweep + lighthouse-omen browser kill' (EE 2840), the survivor-sweep runtime bound (22:06 CST), and the EE 2868 ship-gate result
+- Amends: this journal, 31.3.7/3.3.5/3.3.8 (Stop using browsers; screenshot tests only under guaranteed termination, 2026-12-02) - the guaranteed-termination discipline survives as the wrapper; the blanket stop does not
+- First consumer: Nova Fox ship gate, four built items (demo301 dist fix, demo302 M1, demo304 L2, demo305 L1), record ~/workspace/nova-fox-restructure/ship-gate-ee2861/RESULT.md and DEV-LOOP-LOG EE 2860/2868
+
+Time shift: Cadence/runtime bound: a hard 30-minute (1800 s) maximum lifetime for any Chromium tree on a ranch node, swept every 10 minutes, where the 2026-12-02 rule had simply banned the runs; the ship gate's blocked leg had stood at 43 EE and counting on the oldest item when the re-scope landed.
+# The phext address has no page: canonical form from libphext-rs
 
 Coordinate: 52.17.10/18.16.23/16.14.18
 Date: 2026-12-03 (America/Chicago) / GPT Day 1148
