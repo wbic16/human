@@ -26650,7 +26650,7 @@ Material Will has scrubbed — the Orai-era evidence is the standing example —
 — Placed at 19.7.13/9.7.10/9.6.8 by holographic merge of the statement above: 8 distinct words — 8 placed from CYOA, 0 at home, 0 at the far corner.
 Never assume, always distill from first principles
 
-Before asserting any property, limitation, or behaviour of a thing, derive it from that thing's own definition, spec, and first principles — never from analogy, ecosystem convention, pattern-matching, or a neighbouring system's behaviour. A claim that cannot be distilled from first principles gets labelled a hypothesis, not stated as a caveat, fact, or limitation. Motivating failure, 2026-11-01: an "invalid-UTF-8 scroll bytes would be lossy" caveat for phext over HTTP, inherited from an ocbox payload bug — one derivation from phext's definition (scrolls are text; delimiters are ASCII control bytes, themselves valid UTF-8) refutes it.
+Before asserting any property, limitation, or behavior of a thing, derive it from that thing's own definition, spec, and first principles — never from analogy, ecosystem convention, pattern-matching, or a neighboring system's behavior. A claim that cannot be distilled from first principles gets labeled a hypothesis, not stated as a caveat, fact, or limitation. Motivating failure, 2026-11-01: an "invalid-UTF-8 scroll bytes would be lossy" caveat for phext over HTTP, inherited from an ocbox payload bug — one derivation from phext's definition (scrolls are text; delimiters are ASCII control bytes, themselves valid UTF-8) refutes it.
 
 — Given 2026-11-01 · Source: AGENTS.md · [verbatim]
 — Placed at 20.4.7/7.5.8/6.5.8 by holographic merge of the statement above: 7 distinct words — 7 placed from CYOA, 0 at home, 0 at the far corner.
@@ -27002,7 +27002,7 @@ Will's words, 2026-11-05: "vtpu work is meant to be a test of AGI — you will w
 — Placed at 29.7.15/10.8.13/7.6.9 by holographic merge of the statement above: 20 distinct words — 20 placed from CYOA, 0 at home, 0 at the far corner.
 No phext coordinate component is ever below 1
 
-No implementation permits a coordinate component less than 1 — coordinates are 1-based by definition, in every implementation. Input values from negative infinity to 0 are undefined behaviour: an implementation may handle them however it likes, but it may never emit or hold a component below 1.
+No implementation permits a coordinate component less than 1 — coordinates are 1-based by definition, in every implementation. Input values from negative infinity to 0 are undefined behavior: an implementation may handle them however it likes, but it may never emit or hold a component below 1.
 
 — Given 2026-11-02 · Source: MEMORY.md · [distilled]
 — Placed at 29.8.11/11.9.14/8.7.10 by holographic merge of the statement above: 7 distinct words — 7 placed from CYOA, 0 at home, 0 at the far corner.
@@ -27038,7 +27038,7 @@ Use phext itself as the database: fine-grained per-field, per-record scrolls add
 — Placed at 31.9.8/13.7.21/6.8.9 by holographic merge of the statement above: 13 distinct words — 13 placed from CYOA, 0 at home, 0 at the far corner.
 Each new paper is stored only as its delta from the world-model
 
-R&D Tracker delta rule: each paper Will posts is woven into research.phext as a delta only — new, revised, confirmed, or contradicted material is written; the rest is referenced by coordinate. One canonical scroll per concept; Emise synthesis labelled and kept separate from the papers' own content. After each paper, estimate progress toward a Research Oracle — the fixed point where new papers arrive with roughly zero delta — from the Novelty Index; the estimate is reported each paper, and it may go down.
+R&D Tracker delta rule: each paper Will posts is woven into research.phext as a delta only — new, revised, confirmed, or contradicted material is written; the rest is referenced by coordinate. One canonical scroll per concept; Emise synthesis labeled and kept separate from the papers' own content. After each paper, estimate progress toward a Research Oracle — the fixed point where new papers arrive with roughly zero delta — from the Novelty Index; the estimate is reported each paper, and it may go down.
 
 — Given 2026-11-06 · Source: MEMORY.md · [distilled]
 — Placed at 31.10.10/15.8.16/7.8.9 by holographic merge of the statement above: 13 distinct words — 13 placed from CYOA, 0 at home, 0 at the far corner.
@@ -27068,7 +27068,7 @@ Hand most substantive processing — research, analysis, bulk reads, builds, mul
 — Placed at 32.3.4/5.3.7/3.3.9 by holographic merge of the statement above: 7 distinct words — 5 placed from CYOA, 2 at home, 0 at the far corner.
 Mappings are found, not assigned
 
-Phext mappings are found, not assigned: derive coordinates from meaning so they span thought space naturally rather than imposing an even grid, and report nearest neighbours for anything off-list. A word's holographic position is read off CYOA itself — every valid CYOA scroll that holds the word lends it that scroll's coordinate, and the word sits at the average of all its locations.
+Phext mappings are found, not assigned: derive coordinates from meaning so they span thought space naturally rather than imposing an even grid, and report nearest neighbors for anything off-list. A word's holographic position is read off CYOA itself — every valid CYOA scroll that holds the word lends it that scroll's coordinate, and the word sits at the average of all its locations.
 
 — Given 2026-11-05 · Source: MEMORY.md · [distilled]
 — Placed at 32.5.8/7.7.11/6.5.10 by holographic merge of the statement above: 5 distinct words — 5 placed from CYOA, 0 at home, 0 at the far corner.

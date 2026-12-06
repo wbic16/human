@@ -41,18 +41,18 @@ against the words whose places are already known:
      it keeps company with there: the names in its word-sets and its
      kinds, and the placed words its WordNet definitions are written
      in. New placements ring outward round by round until no word
-     gains a new neighbour.
+     gains a new neighbor.
   P4 definition — a coined word with a written definition stands at
      the merge of the Singular words its definition is written in.
   P6 form — a word no dictionary knows still has a shape. Its letter
      trigrams — the three-letter pieces of the word, ends marked —
      are compared with the trigrams of every placed word, and the
-     word stands at the merge of its closest form-neighbours,
+     word stands at the merge of its closest form-neighbors,
      weighted by how much shape they share. Names and new coinages
      carry the stems and endings of their kin, so form leads them
      to the ground their kin already hold. Round follows round —
-     each newly placed word can neighbour for the next — until no
-     word gains a neighbour close enough to trust.
+     each newly placed word can neighbor for the next — until no
+     word gains a neighbor close enough to trust.
   P6 rank — what form cannot reach still has a frequency. Every
      word here stands somewhere in the general counts of English.
      The last words were set along a spine beside the far shelf,
@@ -2963,7 +2963,7 @@ tiers: 2,3 · placed: P1 home · rank: 12361 · singular: read
 tiers: 3,4 · placed: P1 home · rank: 292965 · singular: read
 — attestations —amoeba
 tiers: 3,4 · placed: P1 home · rank: 44610 · singular: read
-— attestations —amongst
+— attestations —among
 tiers: 2,3 · placed: P1 home · rank: 4206 · singular: read
 — attestations —amor
 tiers: 2,3 · placed: P1 home · rank: 23453 · singular: read
@@ -5719,9 +5719,9 @@ tiers: 2,3 · placed: P1 home · rank: 13100 · singular: read
 tiers: 2,3 · placed: P1 home · rank: 14701 · singular: read
 — attestations —behavio
 tiers: 3 · placed: P1 home · singular: read
-— attestations —behaviour
+— attestations —behavior
 tiers: 2,3 · placed: P1 home · rank: 3864 · singular: read
-— attestations —behaviours
+— attestations —behaviors
 tiers: 2,3 · placed: P1 home · rank: 18764 · singular: read
 — attestations —beheld
 tiers: 3,4 · placed: P1 home · rank: 52177 · singular: read
@@ -8925,7 +8925,7 @@ tiers: 3,4 · placed: P1 home · rank: 25700 · singular: read
 tiers: 3,4 · placed: P1 home · rank: 33559 · singular: read
 — attestations —categorically
 tiers: 3,4 · placed: P1 home · rank: 27766 · singular: written+read
-— attestations —categorised
+— attestations —categorized
 tiers: 3,4 · placed: P1 home · rank: 40166 · singular: read
 — attestations —catered
 tiers: 3,4 · placed: P1 home · rank: 25314 · singular: read
@@ -9131,11 +9131,11 @@ tiers: 3,4 · placed: P1 home · rank: 275460 · singular: read
 tiers: 3 · placed: P1 home · singular: read
 — attestations —centrally
 tiers: 2,3 · placed: P1 home · rank: 18783 · singular: written+read
-— attestations —centre
+— attestations —center
 tiers: 2,3 · placed: P1 home · rank: 1180 · singular: read
 — attestations —centred
 tiers: 2,3 · placed: P1 home · rank: 14915 · singular: read
-— attestations —centres
+— attestations —centers
 tiers: 2,3 · placed: P1 home · rank: 6033 · singular: read
 — attestations —centrism
 tiers: 3,4 · placed: P1 home · rank: 87124 · singular: read
@@ -9571,7 +9571,7 @@ tiers: 2,3 · placed: P1 home · rank: 18036 · singular: read
 tiers: 3,4 · placed: P1 home · rank: 33173 · singular: read
 — attestations —chennai
 tiers: 2,3 · placed: P1 home · rank: 14489 · singular: read
-— attestations —cheques
+— attestations —checks
 tiers: 3,4 · placed: P1 home · rank: 25319 · singular: read
 — attestations —cherenkov
 tiers: 3,4 · placed: P1 home · rank: 114148 · singular: read
@@ -10823,7 +10823,7 @@ tiers: 3,4 · placed: P1 home · rank: 35225 · singular: read
 tiers: 3 · placed: P1 home · singular: read
 — attestations —colossus
 tiers: 3,4 · placed: P1 home · rank: 26728 · singular: written+read
-— attestations —colour
+— attestations —color
 tiers: 2,3 · placed: P1 home · rank: 3049 · singular: read
 — attestations —coloured
 tiers: 2,3 · placed: P1 home · rank: 8017 · singular: read
@@ -10837,7 +10837,7 @@ tiers: 3 · placed: P1 home · singular: read
 tiers: 3,4 · placed: P1 home · rank: 146561 · singular: read
 — attestations —colourisers
 tiers: 3 · placed: P1 home · singular: read
-— attestations —colours
+— attestations —colors
 tiers: 2,3 · placed: P1 home · rank: 5586 · singular: read
 — attestations —colts
 tiers: 2,3 · placed: P1 home · rank: 12743 · singular: read
@@ -14061,9 +14061,9 @@ tiers: 2,3 · placed: P1 home · rank: 5412 · singular: written+read
 tiers: 3,4 · placed: P1 home · rank: 54114 · singular: read
 — attestations —defects
 tiers: 2,3 · placed: P1 home · rank: 10032 · singular: read
-— attestations —defence
+— attestations —defense
 tiers: 2,3 · placed: P1 home · rank: 2940 · singular: read
-— attestations —defences
+— attestations —defenses
 tiers: 2,3 · placed: P1 home · rank: 16209 · singular: read
 — attestations —defenders
 tiers: 2,3 · placed: P1 home · rank: 7672 · singular: written+read
@@ -19505,11 +19505,11 @@ tiers: 3,4 · placed: P1 home · rank: 214611 · singular: written+read
 tiers: 3,4 · placed: P1 home · rank: 37926 · singular: read
 — attestations —favour
 tiers: 2,3 · placed: P1 home · rank: 4235 · singular: read
-— attestations —favourite
+— attestations —favorite
 tiers: 2,3 · placed: P1 home · rank: 2624 · singular: read
 — attestations —favourited
 tiers: 3,4 · placed: P1 home · rank: 133407 · singular: read
-— attestations —favourites
+— attestations —favorites
 tiers: 2,3 · placed: P1 home · rank: 12238 · singular: read
 — attestations —favours
 tiers: 2,3 · placed: P1 home · rank: 19084 · singular: read
@@ -19805,7 +19805,7 @@ tiers: 3,4 · placed: P1 home · rank: 130246 · singular: read
 tiers: 2,3 · placed: P1 home · rank: 12239 · singular: written+read
 — attestations —fibrations
 tiers: 3 · placed: P1 home · singular: read
-— attestations —fibre
+— attestations —fiber
 tiers: 2,3 · placed: P1 home · rank: 11694 · singular: read
 — attestations —fibs
 tiers: 3,4 · placed: P1 home · rank: 90444 · singular: read
@@ -25232,13 +25232,13 @@ tiers: 3,4 · placed: P1 home · rank: 57435 · singular: written+read
 tiers: 3,4 · placed: P1 home · rank: 35342 · singular: written+read
 — attestations —honorable
 tiers: 2,3 · placed: P1 home · rank: 9480 · singular: read
-— attestations —honour
+— attestations —honor
 tiers: 2,3 · placed: P1 home · rank: 3815 · singular: read
-— attestations —honoured
+— attestations —honored
 tiers: 2,3 · placed: P1 home · rank: 11230 · singular: read
 — attestations —honouring
 tiers: 3,4 · placed: P1 home · rank: 34112 · singular: read
-— attestations —honours
+— attestations —honors
 tiers: 2,3 · placed: P1 home · rank: 12069 · singular: read
 — attestations —hoo
 tiers: 2,3 · placed: P1 home · rank: 17631 · singular: written+read
@@ -30168,7 +30168,7 @@ tiers: 3,4 · placed: P1 home · rank: 48313 · singular: read
 tiers: 3 · placed: P1 home · singular: read
 — attestations —labeling
 tiers: 2,3 · placed: P1 home · rank: 13946 · singular: read
-— attestations —labelling
+— attestations —labeling
 tiers: 2,3 · placed: P1 home · rank: 23885 · singular: read
 — attestations —laboratories
 tiers: 2,3 · placed: P1 home · rank: 10878 · singular: read
@@ -30178,7 +30178,7 @@ tiers: 2,3 · placed: P1 home · rank: 4247 · singular: read
 tiers: 3 · placed: P1 home · singular: read
 — attestations —laborious
 tiers: 3,4 · placed: P1 home · rank: 37060 · singular: read
-— attestations —labour
+— attestations —labor
 tiers: 2,3 · placed: P1 home · rank: 2046 · singular: read
 — attestations —labrador
 tiers: 2,3 · placed: P1 home · rank: 19632 · singular: read
@@ -31048,7 +31048,7 @@ tiers: 3 · placed: P1 home · singular: read
 tiers: 3 · placed: P1 home · singular: written
 — attestations —lice
 tiers: 2,3 · placed: P1 home · rank: 22140 · singular: read
-— attestations —licence
+— attestations —license
 tiers: 2,3 · placed: P1 home · rank: 7469 · singular: read
 — attestations —licencing
 tiers: 3,4 · placed: P1 home · rank: 85453 · singular: read
@@ -31364,7 +31364,7 @@ tiers: 3,4 · placed: P1 home · rank: 49464 · singular: read
 tiers: 3,4 · placed: P1 home · rank: 66048 · singular: read
 — attestations —litigious
 tiers: 3,4 · placed: P1 home · rank: 58154 · singular: written
-— attestations —litre
+— attestations —liter
 tiers: 2,3 · placed: P1 home · rank: 14987 · singular: read
 — attestations —littel
 tiers: 3,4 · placed: P1 home · rank: 166153 · singular: read
@@ -33058,7 +33058,7 @@ tiers: 3,4 · placed: P1 home · rank: 88591 · singular: read
 tiers: 3,4 · placed: P1 home · rank: 180851 · singular: read
 — attestations —maximalization
 tiers: 3 · placed: P1 home · singular: read
-— attestations —maximise
+— attestations —maximize
 tiers: 3,4 · placed: P1 home · rank: 25468 · singular: read
 — attestations —maximising
 tiers: 3,4 · placed: P1 home · rank: 48890 · singular: read
@@ -33920,7 +33920,7 @@ tiers: 3,4 · placed: P1 home · rank: 202289 · singular: read
 tiers: 3,4 · placed: P1 home · rank: 187727 · singular: read
 — attestations —metoo
 tiers: 3,4 · placed: P1 home · rank: 39426 · singular: read
-— attestations —metres
+— attestations —meters
 tiers: 2,3 · placed: P1 home · rank: 5438 · singular: read
 — attestations —metro
 tiers: 2,3 · placed: P1 home · rank: 5338 · singular: written+read
@@ -36352,9 +36352,9 @@ tiers: 3,4 · placed: P1 home · rank: 30151 · singular: read
 tiers: 2,3 · placed: P1 home · rank: 21878 · singular: read
 — attestations —neighborhoods
 tiers: 2,3 · placed: P1 home · rank: 7945 · singular: written+read
-— attestations —neighbour
+— attestations —neighbor
 tiers: 2,3 · placed: P1 home · rank: 11430 · singular: read
-— attestations —neighbours
+— attestations —neighbors
 tiers: 2,3 · placed: P1 home · rank: 8699 · singular: read
 — attestations —neil
 tiers: 2,3 · placed: P1 home · rank: 5525 · singular: written+read
@@ -38650,17 +38650,17 @@ tiers: 2,3 · placed: P1 home · rank: 5719 · singular: read
 tiers: 3,4 · placed: P1 home · rank: 54368 · singular: read
 — attestations —organics
 tiers: 3,4 · placed: P1 home · rank: 37129 · singular: read
-— attestations —organisation
+— attestations —organization
 tiers: 2,3 · placed: P1 home · rank: 3897 · singular: read
-— attestations —organisations
+— attestations —organizations
 tiers: 2,3 · placed: P1 home · rank: 5526 · singular: read
-— attestations —organise
+— attestations —organize
 tiers: 2,3 · placed: P1 home · rank: 15015 · singular: read
 — attestations —organiser
 tiers: 3,4 · placed: P1 home · rank: 25156 · singular: read
 — attestations —organisers
 tiers: 2,3 · placed: P1 home · rank: 22163 · singular: read
-— attestations —organising
+— attestations —organizing
 tiers: 2,3 · placed: P1 home · rank: 15236 · singular: read
 — attestations —organization's
 tiers: 2,3 · placed: P1 home · rank: 16986 · singular: written
@@ -42096,7 +42096,7 @@ tiers: 3,4 · placed: P1 home · rank: 103204 · singular: read
 tiers: 2,3 · placed: P1 home · rank: 9382 · singular: written+read
 — attestations —practicing
 tiers: 2,3 · placed: P1 home · rank: 7264 · singular: written+read
-— attestations —practise
+— attestations —practice
 tiers: 2,3 · placed: P1 home · rank: 14615 · singular: read
 — attestations —practises
 tiers: 3,4 · placed: P1 home · rank: 47835 · singular: read
@@ -44418,11 +44418,11 @@ tiers: 3,4 · placed: P1 home · rank: 34252 · singular: read
 tiers: 3,4 · placed: P1 home · rank: 215809 · singular: read
 — attestations —realisation
 tiers: 2,3 · placed: P1 home · rank: 22479 · singular: read
-— attestations —realise
+— attestations —realize
 tiers: 2,3 · placed: P1 home · rank: 4625 · singular: read
-— attestations —realised
+— attestations —realized
 tiers: 2,3 · placed: P1 home · rank: 6290 · singular: read
-— attestations —realising
+— attestations —realizing
 tiers: 2,3 · placed: P1 home · rank: 17011 · singular: read
 — attestations —realism
 tiers: 2,3 · placed: P1 home · rank: 11449 · singular: read
@@ -44612,7 +44612,7 @@ tiers: 3,4 · placed: P1 home · rank: 78993 · singular: read
 tiers: 3,4 · placed: P1 home · rank: 109620 · singular: read
 — attestations —recognisable
 tiers: 3,4 · placed: P1 home · rank: 30194 · singular: read
-— attestations —recognise
+— attestations —recognize
 tiers: 2,3 · placed: P1 home · rank: 8080 · singular: read
 — attestations —recognizably
 tiers: 3,4 · placed: P1 home · rank: 86683 · singular: read
@@ -50898,9 +50898,9 @@ tiers: 3,4 · placed: P1 home · rank: 35951 · singular: read
 tiers: 2,3 · placed: P1 home · rank: 11973 · singular: read
 — attestations —specialisation
 tiers: 3,4 · placed: P1 home · rank: 48501 · singular: read
-— attestations —specialise
+— attestations —specialize
 tiers: 3,4 · placed: P1 home · rank: 35952 · singular: read
-— attestations —specialised
+— attestations —specialized
 tiers: 2,3 · placed: P1 home · rank: 16135 · singular: read
 — attestations —specialises
 tiers: 3,4 · placed: P1 home · rank: 26610 · singular: read
@@ -52748,7 +52748,7 @@ tiers: 3,4 · placed: P1 home · rank: 42927 · singular: read
 tiers: 2,3 · placed: P1 home · rank: 19479 · singular: written+read
 — attestations —summarisation
 tiers: 3 · placed: P1 home · singular: read
-— attestations —summarised
+— attestations —summarized
 tiers: 3,4 · placed: P1 home · rank: 35968 · singular: read
 — attestations —summarizations
 tiers: 3 · placed: P1 home · singular: read
@@ -54604,7 +54604,7 @@ tiers: 3 · placed: P1 home · singular: written
 tiers: 3 · placed: P1 home · singular: written
 — attestations —theaters
 tiers: 2,3 · placed: P1 home · rank: 8733 · singular: written+read
-— attestations —theatres
+— attestations —theaters
 tiers: 2,3 · placed: P1 home · rank: 14235 · singular: written+read
 — attestations —theatrical
 tiers: 2,3 · placed: P1 home · rank: 11624 · singular: written+read
@@ -56052,13 +56052,13 @@ tiers: 2,3 · placed: P1 home · rank: 9832 · singular: read
 tiers: 2,3 · placed: P1 home · rank: 23418 · singular: read
 — attestations —traveling
 tiers: 2,3 · placed: P1 home · rank: 4561 · singular: written+read
-— attestations —travelled
+— attestations —traveled
 tiers: 2,3 · placed: P1 home · rank: 7405 · singular: read
 — attestations —traveller
 tiers: 2,3 · placed: P1 home · rank: 15298 · singular: read
 — attestations —travellers
 tiers: 2,3 · placed: P1 home · rank: 11626 · singular: read
-— attestations —travelling
+— attestations —traveling
 tiers: 2,3 · placed: P1 home · rank: 5561 · singular: read
 — attestations —traversals
 tiers: 3,4 · placed: P1 home · rank: 257613 · singular: read
@@ -60284,7 +60284,7 @@ tiers: 2,3 · placed: P1 home · rank: 11324 · singular: read
 tiers: 2,3 · placed: P1 home · rank: 21978 · singular: read
 — attestations —whil
 tiers: 3,4 · placed: P1 home · rank: 134417 · singular: read
-— attestations —whilst
+— attestations —while
 tiers: 2,3 · placed: P1 home · rank: 3794 · singular: written+read
 — attestations —whim
 tiers: 2,3 · placed: P1 home · rank: 20266 · singular: written+read
@@ -69057,7 +69057,7 @@ tiers: 4 · placed: P2 family · rank: 66548
 tiers: 4 · placed: P2 family · rank: 293382
 — attestations —centralis
 tiers: 4 · placed: P2 family · rank: 161368
-— attestations —centre's
+— attestations —center's
 tiers: 4 · placed: P2 family · rank: 39730
 — attestations —centredness
 tiers: 4 · placed: P2 family · rank: 175673
@@ -69223,9 +69223,9 @@ tiers: 4 · placed: P2 family · rank: 198728
 tiers: 4 · placed: P2 family · rank: 33170
 — attestations —characterisations
 tiers: 4 · placed: P2 family · rank: 122478
-— attestations —characterise
+— attestations —characterize
 tiers: 4 · placed: P2 family · rank: 44682
-— attestations —characterised
+— attestations —characterized
 tiers: 2 · placed: P2 family · rank: 17099
 — attestations —characterises
 tiers: 4 · placed: P2 family · rank: 64977
@@ -69361,7 +69361,7 @@ tiers: 4 · placed: P2 family · rank: 248982
 tiers: 4 · placed: P2 family · rank: 282480
 — attestations —chennai's
 tiers: 4 · placed: P2 family · rank: 153777
-— attestations —cheque
+— attestations —check
 tiers: 2 · placed: P2 family · rank: 15124
 — attestations —chequer
 tiers: 4 · placed: P2 family · rank: 146538
@@ -70381,7 +70381,7 @@ tiers: 4 · placed: P2 family · rank: 282559
 tiers: 4 · placed: P2 family · rank: 108915
 — attestations —colossi
 tiers: 4 · placed: P2 family · rank: 111517
-— attestations —colour's
+— attestations —color's
 tiers: 4 · placed: P2 family · rank: 155664
 — attestations —colouration
 tiers: 4 · placed: P2 family · rank: 77545
@@ -72955,7 +72955,7 @@ tiers: 4 · placed: P2 family · rank: 268786
 tiers: 4 · placed: P2 family · rank: 141585
 — attestations —defelice
 tiers: 4 · placed: P2 family · rank: 201470
-— attestations —defence's
+— attestations —defense's
 tiers: 4 · placed: P2 family · rank: 128614
 — attestations —defenestrate
 tiers: 4 · placed: P2 family · rank: 305073
@@ -77269,7 +77269,7 @@ tiers: 4 · placed: P2 family · rank: 140032
 tiers: 2 · placed: P2 family · rank: 13915
 — attestations —favouring
 tiers: 4 · placed: P2 family · rank: 35289
-— attestations —favourite's
+— attestations —favorite's
 tiers: 4 · placed: P2 family · rank: 228402
 — attestations —favouritest
 tiers: 4 · placed: P2 family · rank: 317070
@@ -77581,7 +77581,7 @@ tiers: 4 · placed: P2 family · rank: 133419
 tiers: 4 · placed: P2 family · rank: 217357
 — attestations —fibred
 tiers: 4 · placed: P2 family · rank: 262269
-— attestations —fibres
+— attestations —fibers
 tiers: 2 · placed: P2 family · rank: 22672
 — attestations —fictionalised
 tiers: 4 · placed: P2 family · rank: 84246
@@ -81839,7 +81839,7 @@ tiers: 4 · placed: P2 family · rank: 146977
 tiers: 4 · placed: P2 family · rank: 121395
 — attestations —honks
 tiers: 4 · placed: P2 family · rank: 72398
-— attestations —honour's
+— attestations —honor's
 tiers: 4 · placed: P2 family · rank: 176204
 — attestations —honourees
 tiers: 4 · placed: P2 family · rank: 234485
@@ -85897,9 +85897,9 @@ tiers: 4 · placed: P2 family · rank: 310006
 tiers: 4 · placed: P2 family · rank: 102966
 — attestations —laboriously
 tiers: 4 · placed: P2 family · rank: 68375
-— attestations —labour's
+— attestations —labor's
 tiers: 2 · placed: P2 family · rank: 24811
-— attestations —laboured
+— attestations —labored
 tiers: 4 · placed: P2 family · rank: 42738
 — attestations —labourer
 tiers: 4 · placed: P2 family · rank: 31235
@@ -85909,7 +85909,7 @@ tiers: 4 · placed: P2 family · rank: 290873
 tiers: 2 · placed: P2 family · rank: 22721
 — attestations —labouring
 tiers: 4 · placed: P2 family · rank: 50031
-— attestations —labours
+— attestations —labors
 tiers: 4 · placed: P2 family · rank: 42229
 — attestations —labrador's
 tiers: 4 · placed: P2 family · rank: 174252
@@ -86643,7 +86643,7 @@ tiers: 4 · placed: P2 family · rank: 53662
 tiers: 4 · placed: P2 family · rank: 70038
 — attestations —licencees
 tiers: 4 · placed: P2 family · rank: 306169
-— attestations —licences
+— attestations —licenses
 tiers: 2 · placed: P2 family · rank: 18873
 — attestations —lich's
 tiers: 4 · placed: P2 family · rank: 240861
@@ -86889,7 +86889,7 @@ tiers: 4 · placed: P2 family · rank: 54908
 tiers: 4 · placed: P2 family · rank: 273210
 — attestations —litigiousness
 tiers: 4 · placed: P2 family · rank: 298494
-— attestations —litres
+— attestations —liters
 tiers: 2 · placed: P2 family · rank: 21851
 — attestations —litt
 tiers: 4 · placed: P2 family · rank: 42244
@@ -88863,7 +88863,7 @@ tiers: 4 · placed: P2 family · rank: 187725
 tiers: 4 · placed: P2 family · rank: 273390
 — attestations —metr
 tiers: 4 · placed: P2 family · rank: 170375
-— attestations —metre
+— attestations —meter
 tiers: 2 · placed: P2 family · rank: 10237
 — attestations —metro's
 tiers: 4 · placed: P2 family · rank: 57558
@@ -90901,9 +90901,9 @@ tiers: 4 · placed: P2 family · rank: 45537
 tiers: 4 · placed: P2 family · rank: 56313
 — attestations —negotiator
 tiers: 2 · placed: P2 family · rank: 24531
-— attestations —neighbour's
+— attestations —neighbor's
 tiers: 4 · placed: P2 family · rank: 42788
-— attestations —neighbouring
+— attestations —neighboring
 tiers: 2 · placed: P2 family · rank: 10092
 — attestations —neighbourly
 tiers: 4 · placed: P2 family · rank: 82588
@@ -95058,7 +95058,7 @@ tiers: 4 · placed: P2 family · rank: 137322
 tiers: 4 · placed: P2 family · rank: 134015
 — attestations —practi
 tiers: 4 · placed: P2 family · rank: 154789
-— attestations —practised
+— attestations —practiced
 tiers: 2 · placed: P2 family · rank: 18924
 — attestations —practising
 tiers: 2 · placed: P2 family · rank: 17213
@@ -102202,9 +102202,9 @@ tiers: 4 · placed: P2 family · rank: 53274
 tiers: 4 · placed: P2 family · rank: 197932
 — attestations —standardisation
 tiers: 4 · placed: P2 family · rank: 53275
-— attestations —standardise
+— attestations —standardize
 tiers: 4 · placed: P2 family · rank: 84780
-— attestations —standardised
+— attestations —standardized
 tiers: 4 · placed: P2 family · rank: 32603
 — attestations —standardising
 tiers: 4 · placed: P2 family · rank: 122028
@@ -106912,9 +106912,9 @@ tiers: 4 · placed: P2 family · rank: 248274
 tiers: 4 · placed: P2 family · rank: 188620
 — attestations —utilisation
 tiers: 4 · placed: P2 family · rank: 39632
-— attestations —utilise
+— attestations —utilize
 tiers: 4 · placed: P2 family · rank: 30638
-— attestations —utilised
+— attestations —utilized
 tiers: 2 · placed: P2 family · rank: 24049
 — attestations —utilises
 tiers: 4 · placed: P2 family · rank: 61197
@@ -248592,7 +248592,7 @@ tiers: 4 · placed: P1 atlas · rank: 107089
 tiers: 4 · placed: P6 form · rank: 112982
 — attestations —recalibrate
 tiers: 3,4 · placed: P1 atlas · rank: 63185 · singular: read
-— attestations —summarise
+— attestations —summarize
 tiers: 4 · placed: P2 family · rank: 47359
 — attestations —summariser
 tiers: 4 · placed: P2 family · rank: 267491
@@ -255742,7 +255742,7 @@ tiers: 4 · placed: P6 form · rank: 161410
 tiers: 4 · placed: P6 form · rank: 252150
 — attestations —clouzot
 tiers: 4 · placed: P6 form · rank: 196276
-— attestations —prioritise
+— attestations —prioritize
 tiers: 4 · placed: P2 family · rank: 37640
 — attestations —reprioritize
 tiers: 4 · placed: P2 family · rank: 205335
@@ -258298,7 +258298,7 @@ tiers: 4 · placed: P6 form · rank: 135494
 tiers: 4 · placed: P6 form · rank: 72583
 — attestations —maximisation
 tiers: 4 · placed: P2 family · rank: 142125
-— attestations —maximised
+— attestations —maximized
 tiers: 4 · placed: P2 family · rank: 93964
 — attestations —maximises
 tiers: 4 · placed: P2 family · rank: 104249
@@ -261426,7 +261426,7 @@ tiers: 4 · placed: P6 form · rank: 255023
 tiers: 4 · placed: P6 form · rank: 218488
 — attestations —prioritisation
 tiers: 4 · placed: P2 family · rank: 100887
-— attestations —prioritised
+— attestations —prioritized
 tiers: 4 · placed: P2 family · rank: 59639
 — attestations —prioritises
 tiers: 4 · placed: P2 family · rank: 106968
@@ -277264,7 +277264,7 @@ tiers: 4 · placed: P6 form · rank: 222015
 tiers: 4 · placed: P6 form · rank: 212489
 — attestations —allyson
 tiers: 4 · placed: P6 form · rank: 47458
-— attestations —theatre's
+— attestations —theater's
 tiers: 4 · placed: P2 family · rank: 41423
 — attestations —theatreland
 tiers: 4 · placed: P6 form · rank: 203127
@@ -285101,7 +285101,7 @@ tiers: 4 · placed: P2 family · rank: 162828
 tiers: 4 · placed: P6 form · rank: 27001
 — attestations —turnhouse
 tiers: 4 · placed: P6 form · rank: 303736
-— attestations —emphasised
+— attestations —emphasized
 tiers: 2 · placed: P2 family · rank: 22961
 — attestations —emphasises
 tiers: 4 · placed: P2 family · rank: 36125
@@ -302620,7 +302620,7 @@ tiers: 4 · placed: P2 family · rank: 201466
 tiers: 4 · placed: P2 family · rank: 209135
 — attestations —deemphasizing
 tiers: 4 · placed: P2 family · rank: 279245
-— attestations —emphasise
+— attestations —emphasize
 tiers: 4 · placed: P2 family · rank: 26410
 — attestations —overemphasize
 tiers: 4 · placed: P2 family · rank: 130769
@@ -312444,7 +312444,7 @@ tiers: 4 · placed: P6 form · rank: 74811
 tiers: 4 · placed: P6 form · rank: 246563
 — attestations —homeguard
 tiers: 4 · placed: P6 form · rank: 217623
-— attestations —theatre
+— attestations —theater
 tiers: 2,3 · placed: P1 atlas · rank: 2923 · singular: written+read
 — attestations —guajardo
 tiers: 4 · placed: P6 form · rank: 171980
@@ -334421,7 +334421,7 @@ tiers: 4 · placed: P2 family · rank: 65057
 tiers: 4 · placed: P2 family · rank: 182338
 — attestations —disorganizing
 tiers: 4 · placed: P2 family · rank: 211821
-— attestations —organised
+— attestations —organized
 tiers: 2 · placed: P2 family · rank: 6273
 — attestations —organises
 tiers: 4 · placed: P2 family · rank: 44384
@@ -347870,7 +347870,7 @@ tiers: 4 · placed: P6 form · rank: 192607
 tiers: 4 · placed: P2 family · rank: 176736
 — attestations —olding
 tiers: 4 · placed: P2 family · rank: 130741
-— attestations —organisation's
+— attestations —organization's
 tiers: 4 · placed: P2 family · rank: 37608
 — attestations —organiser's
 tiers: 4 · placed: P2 family · rank: 263419
@@ -372026,7 +372026,7 @@ since — 47.5.2/4.9.16/18.2.74
 line — 47.13.6/15.15.15/12.12.405
 empty — 48.2.2/3.3.6/3.2.224
 hi — 48.4.2/3.2.4/2.5.170
-grey — 48.4.4/5.1.4/3.3.379
+gray — 48.4.4/5.1.4/3.3.379
 true — 48.4.11/5.4.8/3.3.170
 key — 48.20.33/23.20.22/22.21.435
 position — 49.2.2/3.3.6/3.4.117
@@ -372838,7 +372838,7 @@ amish — 1.1.1/1.1.1/1.2.819
 ammo — 1.1.1/1.1.1/1.2.823
 ammunition — 1.1.1/1.1.1/1.2.824
 amnesty — 1.1.1/1.1.1/1.2.826
-amongst — 1.1.1/1.1.1/1.2.829
+among — 1.1.1/1.1.1/1.2.829
 amor — 1.1.1/1.1.1/1.2.830
 amos — 1.1.1/1.1.1/1.2.836
 amounts — 1.1.1/1.1.1/1.2.837
@@ -373388,8 +373388,8 @@ beginners — 1.1.1/1.1.1/1.4.202
 begs — 1.1.1/1.1.1/1.4.204
 behaved — 1.1.1/1.1.1/1.4.206
 behaving — 1.1.1/1.1.1/1.4.207
-behaviour — 1.1.1/1.1.1/1.4.209
-behaviours — 1.1.1/1.1.1/1.4.210
+behavior — 1.1.1/1.1.1/1.4.209
+behaviors — 1.1.1/1.1.1/1.4.210
 beige — 1.1.1/1.1.1/1.4.218
 beijing — 1.1.1/1.1.1/1.4.219
 belgium — 1.1.1/1.1.1/1.4.222
@@ -374033,9 +374033,9 @@ cent — 1.1.1/1.1.1/1.5.899
 centennial — 1.1.1/1.1.1/1.5.904
 centimeters — 1.1.1/1.1.1/1.5.905
 centrally — 1.1.1/1.1.1/1.5.915
-centre — 1.1.1/1.1.1/1.5.916
+center — 1.1.1/1.1.1/1.5.916
 centred — 1.1.1/1.1.1/1.5.917
-centres — 1.1.1/1.1.1/1.5.918
+centers — 1.1.1/1.1.1/1.5.918
 centrist — 1.1.1/1.1.1/1.5.920
 cents — 1.1.1/1.1.1/1.5.922
 ceo — 1.1.1/1.1.1/1.5.925
@@ -374352,10 +374352,10 @@ colored — 1.1.1/1.1.1/1.6.753
 colorful — 1.1.1/1.1.1/1.6.754
 coloring — 1.1.1/1.1.1/1.6.755
 colossal — 1.1.1/1.1.1/1.6.759
-colour — 1.1.1/1.1.1/1.6.763
+color — 1.1.1/1.1.1/1.6.763
 coloured — 1.1.1/1.1.1/1.6.764
 colourful — 1.1.1/1.1.1/1.6.765
-colours — 1.1.1/1.1.1/1.6.770
+colors — 1.1.1/1.1.1/1.6.770
 colts — 1.1.1/1.1.1/1.6.771
 columbia — 1.1.1/1.1.1/1.6.772
 columbus — 1.1.1/1.1.1/1.6.773
@@ -374958,8 +374958,8 @@ deem — 1.1.1/1.1.1/1.8.351
 deer — 1.1.1/1.1.1/1.8.372
 defeated — 1.1.1/1.1.1/1.8.381
 defects — 1.1.1/1.1.1/1.8.383
-defence — 1.1.1/1.1.1/1.8.384
-defences — 1.1.1/1.1.1/1.8.385
+defense — 1.1.1/1.1.1/1.8.384
+defenses — 1.1.1/1.1.1/1.8.385
 defenders — 1.1.1/1.1.1/1.8.386
 defending — 1.1.1/1.1.1/1.8.387
 defends — 1.1.1/1.1.1/1.8.388
@@ -375937,8 +375937,8 @@ favorable — 1.1.1/1.1.1/1.11.101
 favored — 1.1.1/1.1.1/1.11.102
 favorites — 1.1.1/1.1.1/1.11.105
 favour — 1.1.1/1.1.1/1.11.108
-favourite — 1.1.1/1.1.1/1.11.109
-favourites — 1.1.1/1.1.1/1.11.111
+favorite — 1.1.1/1.1.1/1.11.109
+favorites — 1.1.1/1.1.1/1.11.111
 favours — 1.1.1/1.1.1/1.11.112
 fax — 1.1.1/1.1.1/1.11.117
 fay — 1.1.1/1.1.1/1.11.119
@@ -375991,7 +375991,7 @@ fiancée — 1.1.1/1.1.1/1.11.252
 fiasco — 1.1.1/1.1.1/1.11.253
 fiat — 1.1.1/1.1.1/1.11.254
 fibers — 1.1.1/1.1.1/1.11.257
-fibre — 1.1.1/1.1.1/1.11.259
+fiber — 1.1.1/1.1.1/1.11.259
 fictional — 1.1.1/1.1.1/1.11.261
 fiddle — 1.1.1/1.1.1/1.11.264
 fide — 1.1.1/1.1.1/1.11.266
@@ -376884,9 +376884,9 @@ honduras — 1.1.1/1.1.1/1.13.959
 hone — 1.1.1/1.1.1/1.13.960
 honeymoon — 1.1.1/1.1.1/1.13.966
 honorable — 1.1.1/1.1.1/1.13.973
-honour — 1.1.1/1.1.1/1.13.974
-honoured — 1.1.1/1.1.1/1.13.975
-honours — 1.1.1/1.1.1/1.13.977
+honor — 1.1.1/1.1.1/1.13.974
+honored — 1.1.1/1.1.1/1.13.975
+honors — 1.1.1/1.1.1/1.13.977
 hoo — 1.1.1/1.1.1/1.13.978
 hood — 1.1.1/1.1.1/1.13.980
 hooded — 1.1.1/1.1.1/1.13.981
@@ -377685,10 +377685,10 @@ kv — 1.1.1/1.1.1/1.16.423
 kw — 1.1.1/1.1.1/1.16.425
 kyle — 1.1.1/1.1.1/1.16.433
 labeling — 1.1.1/1.1.1/1.16.444
-labelling — 1.1.1/1.1.1/1.16.445
+labeling — 1.1.1/1.1.1/1.16.445
 laboratories — 1.1.1/1.1.1/1.16.446
 laboratory — 1.1.1/1.1.1/1.16.447
-labour — 1.1.1/1.1.1/1.16.450
+labor — 1.1.1/1.1.1/1.16.450
 labrador — 1.1.1/1.1.1/1.16.451
 laces — 1.1.1/1.1.1/1.16.454
 lacrosse — 1.1.1/1.1.1/1.16.460
@@ -377848,7 +377848,7 @@ liberating — 1.1.1/1.1.1/1.16.856
 libertarian — 1.1.1/1.1.1/1.16.859
 librarians — 1.1.1/1.1.1/1.16.870
 lice — 1.1.1/1.1.1/1.16.884
-licence — 1.1.1/1.1.1/1.16.885
+license — 1.1.1/1.1.1/1.16.885
 licenses — 1.1.1/1.1.1/1.16.887
 lick — 1.1.1/1.1.1/1.16.890
 licked — 1.1.1/1.1.1/1.16.891
@@ -377897,7 +377897,7 @@ literate — 1.1.1/1.1.1/1.17.36
 literature — 1.1.1/1.1.1/1.17.37
 liters — 1.1.1/1.1.1/1.17.38
 lithium — 1.1.1/1.1.1/1.17.40
-litre — 1.1.1/1.1.1/1.17.44
+liter — 1.1.1/1.1.1/1.17.44
 litter — 1.1.1/1.1.1/1.17.46
 liu — 1.1.1/1.1.1/1.17.52
 liv — 1.1.1/1.1.1/1.17.53
@@ -378307,7 +378307,7 @@ meter — 1.1.1/1.1.1/1.18.312
 meters — 1.1.1/1.1.1/1.18.313
 methane — 1.1.1/1.1.1/1.18.315
 methodologies — 1.1.1/1.1.1/1.18.319
-metres — 1.1.1/1.1.1/1.18.323
+meters — 1.1.1/1.1.1/1.18.323
 metro — 1.1.1/1.1.1/1.18.324
 metropolis — 1.1.1/1.1.1/1.18.326
 metropolitan — 1.1.1/1.1.1/1.18.327
@@ -378687,8 +378687,8 @@ negligent — 1.1.1/1.1.1/1.19.534
 negotiating — 1.1.1/1.1.1/1.19.536
 neighbor's — 1.1.1/1.1.1/1.19.538
 neighborhoods — 1.1.1/1.1.1/1.19.539
-neighbour — 1.1.1/1.1.1/1.19.540
-neighbours — 1.1.1/1.1.1/1.19.541
+neighbor — 1.1.1/1.1.1/1.19.540
+neighbors — 1.1.1/1.1.1/1.19.541
 neil — 1.1.1/1.1.1/1.19.542
 nelson — 1.1.1/1.1.1/1.19.550
 nemesis — 1.1.1/1.1.1/1.19.554
@@ -378987,11 +378987,11 @@ ordinances — 1.1.1/1.1.1/1.20.680
 ore — 1.1.1/1.1.1/1.20.681
 oregon — 1.1.1/1.1.1/1.20.682
 organ — 1.1.1/1.1.1/1.20.687
-organisation — 1.1.1/1.1.1/1.20.690
-organisations — 1.1.1/1.1.1/1.20.691
-organise — 1.1.1/1.1.1/1.20.692
+organization — 1.1.1/1.1.1/1.20.690
+organizations — 1.1.1/1.1.1/1.20.691
+organize — 1.1.1/1.1.1/1.20.692
 organisers — 1.1.1/1.1.1/1.20.694
-organising — 1.1.1/1.1.1/1.20.695
+organizing — 1.1.1/1.1.1/1.20.695
 organization's — 1.1.1/1.1.1/1.20.696
 organizational — 1.1.1/1.1.1/1.20.697
 organizations — 1.1.1/1.1.1/1.20.699
@@ -379611,7 +379611,7 @@ powerpoint — 1.1.1/1.1.1/1.22.403
 ppl — 1.1.1/1.1.1/1.22.409
 practiced — 1.1.1/1.1.1/1.22.413
 practicing — 1.1.1/1.1.1/1.22.414
-practise — 1.1.1/1.1.1/1.22.415
+practice — 1.1.1/1.1.1/1.22.415
 prague — 1.1.1/1.1.1/1.22.419
 prairie — 1.1.1/1.1.1/1.22.420
 praise — 1.1.1/1.1.1/1.22.421
@@ -380023,9 +380023,9 @@ readily — 1.1.1/1.1.1/1.23.562
 readings — 1.1.1/1.1.1/1.23.564
 reagan — 1.1.1/1.1.1/1.23.571
 realisation — 1.1.1/1.1.1/1.23.576
-realise — 1.1.1/1.1.1/1.23.577
-realised — 1.1.1/1.1.1/1.23.578
-realising — 1.1.1/1.1.1/1.23.579
+realize — 1.1.1/1.1.1/1.23.577
+realized — 1.1.1/1.1.1/1.23.578
+realizing — 1.1.1/1.1.1/1.23.579
 realism — 1.1.1/1.1.1/1.23.580
 realistically — 1.1.1/1.1.1/1.23.581
 reaper — 1.1.1/1.1.1/1.23.598
@@ -380050,7 +380050,7 @@ reciting — 1.1.1/1.1.1/1.23.662
 reckless — 1.1.1/1.1.1/1.23.663
 reckon — 1.1.1/1.1.1/1.23.664
 reclaimed — 1.1.1/1.1.1/1.23.666
-recognise — 1.1.1/1.1.1/1.23.674
+recognize — 1.1.1/1.1.1/1.23.674
 recommending — 1.1.1/1.1.1/1.23.682
 recorder — 1.1.1/1.1.1/1.23.694
 recorders — 1.1.1/1.1.1/1.23.695
@@ -381167,7 +381167,7 @@ sparrow — 1.1.1/1.1.1/1.26.802
 spartans — 1.1.1/1.1.1/1.26.805
 spear — 1.1.1/1.1.1/1.26.816
 spears — 1.1.1/1.1.1/1.26.818
-specialised — 1.1.1/1.1.1/1.26.821
+specialized — 1.1.1/1.1.1/1.26.821
 specialising — 1.1.1/1.1.1/1.26.823
 specialists — 1.1.1/1.1.1/1.26.824
 specialization — 1.1.1/1.1.1/1.26.825
@@ -381828,7 +381828,7 @@ that'll — 1.1.1/1.1.1/1.28.662
 thatcher — 1.1.1/1.1.1/1.28.663
 thats — 1.1.1/1.1.1/1.28.667
 theaters — 1.1.1/1.1.1/1.28.674
-theatres — 1.1.1/1.1.1/1.28.675
+theaters — 1.1.1/1.1.1/1.28.675
 theatrical — 1.1.1/1.1.1/1.28.676
 thee — 1.1.1/1.1.1/1.28.684
 themed — 1.1.1/1.1.1/1.28.699
@@ -382050,10 +382050,10 @@ trashed — 1.1.1/1.1.1/1.29.392
 traumatic — 1.1.1/1.1.1/1.29.397
 traumatized — 1.1.1/1.1.1/1.29.398
 traveling — 1.1.1/1.1.1/1.29.399
-travelled — 1.1.1/1.1.1/1.29.400
+traveled — 1.1.1/1.1.1/1.29.400
 traveller — 1.1.1/1.1.1/1.29.401
 travellers — 1.1.1/1.1.1/1.29.402
-travelling — 1.1.1/1.1.1/1.29.403
+traveling — 1.1.1/1.1.1/1.29.403
 travis — 1.1.1/1.1.1/1.29.406
 tray — 1.1.1/1.1.1/1.29.412
 treacherous — 1.1.1/1.1.1/1.29.414
@@ -382668,7 +382668,7 @@ wherein — 1.1.1/1.1.1/1.31.509
 whew — 1.1.1/1.1.1/1.31.512
 whichever — 1.1.1/1.1.1/1.31.515
 whiff — 1.1.1/1.1.1/1.31.516
-whilst — 1.1.1/1.1.1/1.31.518
+while — 1.1.1/1.1.1/1.31.518
 whim — 1.1.1/1.1.1/1.31.519
 whining — 1.1.1/1.1.1/1.31.523
 whip — 1.1.1/1.1.1/1.31.525
@@ -383049,12 +383049,12 @@ cereals — 1.1.1/1.1.1/1.35.919
 certifications — 1.1.1/1.1.1/1.35.926
 championships — 1.1.1/1.1.1/1.35.968
 channing — 1.1.1/1.1.1/1.35.977
-characterised — 1.1.1/1.1.1/1.35.992
+characterized — 1.1.1/1.1.1/1.35.992
 chastity — 1.1.1/1.1.1/1.36.19
 chauffeur — 1.1.1/1.1.1/1.36.23
 cheerleaders — 1.1.1/1.1.1/1.36.44
 cheerleading — 1.1.1/1.1.1/1.36.45
-cheque — 1.1.1/1.1.1/1.36.61
+check — 1.1.1/1.1.1/1.36.61
 cherries — 1.1.1/1.1.1/1.36.67
 chilled — 1.1.1/1.1.1/1.36.99
 chopper — 1.1.1/1.1.1/1.36.147
@@ -383231,7 +383231,7 @@ feminists — 1.1.1/1.1.1/1.40.89
 fenced — 1.1.1/1.1.1/1.40.96
 ferries — 1.1.1/1.1.1/1.40.119
 festivities — 1.1.1/1.1.1/1.40.136
-fibres — 1.1.1/1.1.1/1.40.175
+fibers — 1.1.1/1.1.1/1.40.175
 figurative — 1.1.1/1.1.1/1.40.204
 finch — 1.1.1/1.1.1/1.40.218
 firefighters — 1.1.1/1.1.1/1.40.239
@@ -383386,7 +383386,7 @@ kilometer — 1.1.1/1.1.1/1.44.168
 kilos — 1.1.1/1.1.1/1.44.169
 kim's — 1.1.1/1.1.1/1.44.173
 knicks — 1.1.1/1.1.1/1.44.237
-labour's — 1.1.1/1.1.1/1.44.336
+labor's — 1.1.1/1.1.1/1.44.336
 labourers — 1.1.1/1.1.1/1.44.340
 lagos — 1.1.1/1.1.1/1.44.359
 lakh — 1.1.1/1.1.1/1.44.364
@@ -383402,7 +383402,7 @@ lesbians — 1.1.1/1.1.1/1.44.648
 lessen — 1.1.1/1.1.1/1.44.651
 lester — 1.1.1/1.1.1/1.44.655
 levy — 1.1.1/1.1.1/1.44.676
-licences — 1.1.1/1.1.1/1.44.709
+licenses — 1.1.1/1.1.1/1.44.709
 lien — 1.1.1/1.1.1/1.44.724
 lifeboat — 1.1.1/1.1.1/1.44.729
 lighten — 1.1.1/1.1.1/1.44.737
@@ -383410,7 +383410,7 @@ likened — 1.1.1/1.1.1/1.44.750
 lilies — 1.1.1/1.1.1/1.44.757
 lily — 1.1.1/1.1.1/1.44.764
 lipid — 1.1.1/1.1.1/1.44.805
-litres — 1.1.1/1.1.1/1.44.832
+liters — 1.1.1/1.1.1/1.44.832
 lodge — 1.1.1/1.1.1/1.44.912
 london's — 1.1.1/1.1.1/1.44.948
 looted — 1.1.1/1.1.1/1.44.976
@@ -383445,7 +383445,7 @@ mercenary — 1.1.1/1.1.1/1.45.755
 messengers — 1.1.1/1.1.1/1.45.785
 messi — 1.1.1/1.1.1/1.45.786
 meth — 1.1.1/1.1.1/1.45.812
-metre — 1.1.1/1.1.1/1.45.820
+meter — 1.1.1/1.1.1/1.45.820
 mexican — 1.1.1/1.1.1/1.45.835
 mexico's — 1.1.1/1.1.1/1.45.837
 migrants — 1.1.1/1.1.1/1.45.953
@@ -383483,7 +383483,7 @@ navy's — 1.1.1/1.1.1/1.46.765
 nbc's — 1.1.1/1.1.1/1.46.777
 ned — 1.1.1/1.1.1/1.46.828
 negotiator — 1.1.1/1.1.1/1.46.839
-neighbouring — 1.1.1/1.1.1/1.46.841
+neighboring — 1.1.1/1.1.1/1.46.841
 neonatal — 1.1.1/1.1.1/1.46.864
 newcomer — 1.1.1/1.1.1/1.46.913
 nic — 1.1.1/1.1.1/1.46.952
@@ -383586,7 +383586,7 @@ potts — 1.1.1/1.1.1/1.48.888
 pounded — 1.1.1/1.1.1/1.48.895
 powdered — 1.1.1/1.1.1/1.48.903
 powders — 1.1.1/1.1.1/1.48.906
-practised — 1.1.1/1.1.1/1.48.920
+practiced — 1.1.1/1.1.1/1.48.920
 practising — 1.1.1/1.1.1/1.48.921
 predominant — 1.1.1/1.1.1/1.48.980
 predominantly — 1.1.1/1.1.1/1.48.981
@@ -383823,7 +383823,7 @@ unfavorable — 1.1.1/1.1.1/1.54.501
 unmarried — 1.1.1/1.1.1/1.54.605
 unprofessional — 1.1.1/1.1.1/1.54.667
 upheaval — 1.1.1/1.1.1/1.54.792
-utilised — 1.1.1/1.1.1/1.54.854
+utilized — 1.1.1/1.1.1/1.54.854
 utilizes — 1.1.1/1.1.1/1.54.858
 vacated — 1.1.1/1.1.1/1.54.866
 vandalism — 1.1.1/1.1.1/1.54.913
@@ -385559,7 +385559,7 @@ borrower — 3.5.4/4.5.7/10.16.435
 sides — 3.5.4/4.6.9/10.14.416
 fragmentation — 3.5.4/7.4.6/3.5.26
 completing — 3.5.4/8.5.5/8.5.44
-emphasised — 3.5.5/3.3.4/3.2.224
+emphasized — 3.5.5/3.3.4/3.2.224
 delicate — 3.5.5/4.1.3/6.6.224
 leap — 3.5.5/4.3.3/5.4.117
 solitude — 3.5.5/5.2.3/8.8.170
@@ -386821,7 +386821,7 @@ coordination — 5.3.5/9.8.19/7.10.389
 ordination — 5.3.5/9.8.19/7.10.416
 wouldn't — 5.3.6/4.1.5/3.6.26
 twins — 5.3.6/4.4.4/4.5.44
-theatre — 5.3.6/6.6.6/3.4.74
+theater — 5.3.6/6.6.6/3.4.74
 guard — 5.3.6/6.6.11/4.3.117
 casual — 5.3.6/8.9.39/5.7.44
 feeding — 5.3.6/9.8.6/6.3.74
@@ -387990,7 +387990,7 @@ bette — 7.2.2/2.2.2/2.2.170
 stefan — 7.2.2/2.3.7/3.3.74
 naturalist — 7.2.2/3.2.3/2.3.170
 supernatural — 7.2.2/3.2.3/2.3.367
-organised — 7.2.2/3.3.2/2.2.170
+organized — 7.2.2/3.3.2/2.2.170
 reorganization — 7.2.2/3.3.2/2.2.367
 divided — 7.2.2/3.6.3/6.7.170
 musical — 7.2.2/5.5.5/3.4.74
@@ -391042,7 +391042,7 @@ blvd — 17.1.1/1.1.7/2.1.721
 foreigner — 17.2.1/2.2.3/2.1.224
 reigning — 17.2.1/2.2.3/2.1.421
 brows — 17.2.2/2.1.2/2.2.117
-programmes — 17.2.2/2.2.2/2.2.170
+programs — 17.2.2/2.2.2/2.2.170
 abstract — 17.2.2/2.3.2/5.3.170
 treated — 17.2.2/5.4.3/5.7.44
 subjected — 17.2.3/3.3.4/4.4.379
@@ -391669,7 +391669,7 @@ cater — 19.1.1/1.1.2/1.2.26
 catering — 19.1.1/1.1.2/1.2.117
 getty — 19.1.1/1.1.6/2.1.592
 sino — 19.1.1/1.1.7/1.1.170
-programme — 19.2.2/2.2.2/2.2.74
+program — 19.2.2/2.2.2/2.2.74
 protracted — 19.2.2/7.6.4/1.2.332
 tracts — 19.2.2/7.6.4/1.2.405
 rebound — 19.2.3/2.2.3/3.3.270
@@ -392032,7 +392032,7 @@ well — 20.4.5/4.3.4/4.4.224
 returning — 20.4.5/5.4.5/4.4.74
 dominic — 20.4.5/5.4.7/4.4.117
 samoa — 20.4.5/5.4.7/4.4.170
-aluminium — 20.4.5/5.4.8/4.4.117
+aluminum — 20.4.5/5.4.8/4.4.117
 anita — 20.4.5/5.5.10/4.5.571
 fickle — 20.4.5/6.4.7/4.3.74
 nigga — 20.4.5/6.4.7/4.5.582
@@ -394247,7 +394247,7 @@ maintained — 37.2.1/2.2.4/3.3.170
 vertical — 37.2.2/2.2.3/3.3.26
 quality — 37.2.2/3.3.3/5.3.170
 computing — 37.2.3/2.3.7/8.12.443
-minimise — 37.2.50/2.3.5/3.3.117
+minimize — 37.2.50/2.3.5/3.3.117
 external — 37.3.2/3.3.5/2.3.44
 steele — 37.3.2/4.2.4/6.8.305
 queue — 37.3.3/1.3.5/3.2.332
@@ -394271,7 +394271,7 @@ predictable — 37.5.12/2.6.3/5.4.411
 calling — 37.6.5/4.3.6/3.4.170
 changes — 37.6.5/12.6.5/7.5.332
 summary — 37.6.6/4.4.5/3.3.117
-catalogue — 37.6.7/7.6.9/6.6.540
+catalog — 37.6.7/7.6.9/6.6.540
 uncanny — 37.6.8/4.3.3/4.5.14
 point — 37.6.18/7.8.14/5.6.224
 alias — 37.8.4/5.15.24/31.2.305
@@ -394869,7 +394869,7 @@ engines — 48.4.4/3.3.6/3.3.74
 accessing — 48.4.4/5.1.4/3.2.332
 delayed — 48.4.4/5.1.4/3.2.351
 jumping — 48.4.4/5.1.4/3.3.351
-grey — 48.4.4/5.1.4/3.3.379
+gray — 48.4.4/5.1.4/3.3.379
 tabs — 48.4.4/5.5.6/2.2.44
 hosting — 48.4.5/2.3.4/4.3.74
 strongly — 48.4.6/5.2.5/2.3.117
@@ -396534,7 +396534,7 @@ italics — 90.1.1/1.1.7/2.2.786
 jp — 90.1.1/1.1.7/2.2.796
 jumps — 90.1.1/1.1.7/2.2.888
 kinds — 90.1.1/1.1.7/2.2.890
-labelled — 90.1.1/1.1.7/2.2.893
+labeled — 90.1.1/1.1.7/2.2.893
 lex — 90.1.1/1.1.7/2.2.897
 lim — 90.1.1/1.1.7/2.2.899
 lists — 90.1.1/1.1.7/2.2.903
@@ -396564,7 +396564,7 @@ purposely — 90.1.1/1.1.7/2.3.52
 putting — 90.1.1/1.1.7/2.3.54
 pv — 90.1.1/1.1.7/2.3.55
 qualifier — 90.1.1/1.1.7/2.3.59
-recognised — 90.1.1/1.1.7/2.3.79
+recognized — 90.1.1/1.1.7/2.3.79
 redo — 90.1.1/1.1.7/2.3.88
 registered — 90.1.1/1.1.7/2.3.96
 relocated — 90.1.1/1.1.7/2.3.99
@@ -398181,7 +398181,7 @@ ammusings — 1.1.1/1.1.1/1.2.825
 amnesty — 1.1.1/1.1.1/1.2.826
 amodei — 1.1.1/1.1.1/1.2.827
 amoeba — 1.1.1/1.1.1/1.2.828
-amongst — 1.1.1/1.1.1/1.2.829
+among — 1.1.1/1.1.1/1.2.829
 amor — 1.1.1/1.1.1/1.2.830
 amoral — 1.1.1/1.1.1/1.2.831
 amore — 1.1.1/1.1.1/1.2.832
@@ -399559,8 +399559,8 @@ behav — 1.1.1/1.1.1/1.4.205
 behaved — 1.1.1/1.1.1/1.4.206
 behaving — 1.1.1/1.1.1/1.4.207
 behavio — 1.1.1/1.1.1/1.4.208
-behaviour — 1.1.1/1.1.1/1.4.209
-behaviours — 1.1.1/1.1.1/1.4.210
+behavior — 1.1.1/1.1.1/1.4.209
+behaviors — 1.1.1/1.1.1/1.4.210
 beheld — 1.1.1/1.1.1/1.4.211
 behemoth — 1.1.1/1.1.1/1.4.212
 behindthetech — 1.1.1/1.1.1/1.4.213
@@ -401162,7 +401162,7 @@ catchy — 1.1.1/1.1.1/1.5.809
 cate — 1.1.1/1.1.1/1.5.810
 categorical — 1.1.1/1.1.1/1.5.811
 categorically — 1.1.1/1.1.1/1.5.812
-categorised — 1.1.1/1.1.1/1.5.813
+categorized — 1.1.1/1.1.1/1.5.813
 catered — 1.1.1/1.1.1/1.5.814
 caterpillar — 1.1.1/1.1.1/1.5.815
 catgirl — 1.1.1/1.1.1/1.5.816
@@ -401265,9 +401265,9 @@ centralize — 1.1.1/1.1.1/1.5.912
 centralizers — 1.1.1/1.1.1/1.5.913
 centrall — 1.1.1/1.1.1/1.5.914
 centrally — 1.1.1/1.1.1/1.5.915
-centre — 1.1.1/1.1.1/1.5.916
+center — 1.1.1/1.1.1/1.5.916
 centred — 1.1.1/1.1.1/1.5.917
-centres — 1.1.1/1.1.1/1.5.918
+centers — 1.1.1/1.1.1/1.5.918
 centrism — 1.1.1/1.1.1/1.5.919
 centrist — 1.1.1/1.1.1/1.5.920
 centrists — 1.1.1/1.1.1/1.5.921
@@ -401485,7 +401485,7 @@ chemists — 1.1.1/1.1.1/1.6.133
 cheney — 1.1.1/1.1.1/1.6.134
 chengdu — 1.1.1/1.1.1/1.6.135
 chennai — 1.1.1/1.1.1/1.6.136
-cheques — 1.1.1/1.1.1/1.6.137
+checks — 1.1.1/1.1.1/1.6.137
 cherenkov — 1.1.1/1.1.1/1.6.138
 cherished — 1.1.1/1.1.1/1.6.139
 chernobyl — 1.1.1/1.1.1/1.6.140
@@ -402110,14 +402110,14 @@ colossal — 1.1.1/1.1.1/1.6.759
 colosseum — 1.1.1/1.1.1/1.6.760
 colosseums — 1.1.1/1.1.1/1.6.761
 colossus — 1.1.1/1.1.1/1.6.762
-colour — 1.1.1/1.1.1/1.6.763
+color — 1.1.1/1.1.1/1.6.763
 coloured — 1.1.1/1.1.1/1.6.764
 colourful — 1.1.1/1.1.1/1.6.765
 colourisation — 1.1.1/1.1.1/1.6.766
 colourise — 1.1.1/1.1.1/1.6.767
 colourised — 1.1.1/1.1.1/1.6.768
 colourisers — 1.1.1/1.1.1/1.6.769
-colours — 1.1.1/1.1.1/1.6.770
+colors — 1.1.1/1.1.1/1.6.770
 colts — 1.1.1/1.1.1/1.6.771
 columbia — 1.1.1/1.1.1/1.6.772
 columbus — 1.1.1/1.1.1/1.6.773
@@ -403729,8 +403729,8 @@ defcon — 1.1.1/1.1.1/1.8.380
 defeated — 1.1.1/1.1.1/1.8.381
 defecting — 1.1.1/1.1.1/1.8.382
 defects — 1.1.1/1.1.1/1.8.383
-defence — 1.1.1/1.1.1/1.8.384
-defences — 1.1.1/1.1.1/1.8.385
+defense — 1.1.1/1.1.1/1.8.384
+defenses — 1.1.1/1.1.1/1.8.385
 defenders — 1.1.1/1.1.1/1.8.386
 defending — 1.1.1/1.1.1/1.8.387
 defends — 1.1.1/1.1.1/1.8.388
@@ -406450,9 +406450,9 @@ favorites — 1.1.1/1.1.1/1.11.105
 favoriting — 1.1.1/1.1.1/1.11.106
 favoritism — 1.1.1/1.1.1/1.11.107
 favour — 1.1.1/1.1.1/1.11.108
-favourite — 1.1.1/1.1.1/1.11.109
+favorite — 1.1.1/1.1.1/1.11.109
 favourited — 1.1.1/1.1.1/1.11.110
-favourites — 1.1.1/1.1.1/1.11.111
+favorites — 1.1.1/1.1.1/1.11.111
 favours — 1.1.1/1.1.1/1.11.112
 favs — 1.1.1/1.1.1/1.11.113
 favtng — 1.1.1/1.1.1/1.11.114
@@ -406600,7 +406600,7 @@ fiberhood — 1.1.1/1.1.1/1.11.255
 fiberoptic — 1.1.1/1.1.1/1.11.256
 fibers — 1.1.1/1.1.1/1.11.257
 fibrations — 1.1.1/1.1.1/1.11.258
-fibre — 1.1.1/1.1.1/1.11.259
+fiber — 1.1.1/1.1.1/1.11.259
 fibs — 1.1.1/1.1.1/1.11.260
 fictional — 1.1.1/1.1.1/1.11.261
 fictionalized — 1.1.1/1.1.1/1.11.262
@@ -409313,10 +409313,10 @@ honk — 1.1.1/1.1.1/1.13.970
 honked — 1.1.1/1.1.1/1.13.971
 honking — 1.1.1/1.1.1/1.13.972
 honorable — 1.1.1/1.1.1/1.13.973
-honour — 1.1.1/1.1.1/1.13.974
-honoured — 1.1.1/1.1.1/1.13.975
+honor — 1.1.1/1.1.1/1.13.974
+honored — 1.1.1/1.1.1/1.13.975
 honouring — 1.1.1/1.1.1/1.13.976
-honours — 1.1.1/1.1.1/1.13.977
+honors — 1.1.1/1.1.1/1.13.977
 hoo — 1.1.1/1.1.1/1.13.978
 hoobastank — 1.1.1/1.1.1/1.13.979
 hood — 1.1.1/1.1.1/1.13.980
@@ -411781,12 +411781,12 @@ laas — 1.1.1/1.1.1/1.16.441
 lab's — 1.1.1/1.1.1/1.16.442
 labed — 1.1.1/1.1.1/1.16.443
 labeling — 1.1.1/1.1.1/1.16.444
-labelling — 1.1.1/1.1.1/1.16.445
+labeling — 1.1.1/1.1.1/1.16.445
 laboratories — 1.1.1/1.1.1/1.16.446
 laboratory — 1.1.1/1.1.1/1.16.447
 laborday — 1.1.1/1.1.1/1.16.448
 laborious — 1.1.1/1.1.1/1.16.449
-labour — 1.1.1/1.1.1/1.16.450
+labor — 1.1.1/1.1.1/1.16.450
 labrador — 1.1.1/1.1.1/1.16.451
 labradors — 1.1.1/1.1.1/1.16.452
 labyrinths — 1.1.1/1.1.1/1.16.453
@@ -412221,7 +412221,7 @@ libvips — 1.1.1/1.1.1/1.16.881
 libvlc — 1.1.1/1.1.1/1.16.882
 libwebkit — 1.1.1/1.1.1/1.16.883
 lice — 1.1.1/1.1.1/1.16.884
-licence — 1.1.1/1.1.1/1.16.885
+license — 1.1.1/1.1.1/1.16.885
 licencing — 1.1.1/1.1.1/1.16.886
 licenses — 1.1.1/1.1.1/1.16.887
 lich — 1.1.1/1.1.1/1.16.888
@@ -412379,7 +412379,7 @@ lithium — 1.1.1/1.1.1/1.17.40
 lithograph — 1.1.1/1.1.1/1.17.41
 litigating — 1.1.1/1.1.1/1.17.42
 litigious — 1.1.1/1.1.1/1.17.43
-litre — 1.1.1/1.1.1/1.17.44
+liter — 1.1.1/1.1.1/1.17.44
 littel — 1.1.1/1.1.1/1.17.45
 litter — 1.1.1/1.1.1/1.17.46
 litterally — 1.1.1/1.1.1/1.17.47
@@ -413226,7 +413226,7 @@ maximal — 1.1.1/1.1.1/1.17.887
 maximalist — 1.1.1/1.1.1/1.17.888
 maximalists — 1.1.1/1.1.1/1.17.889
 maximalization — 1.1.1/1.1.1/1.17.890
-maximise — 1.1.1/1.1.1/1.17.891
+maximize — 1.1.1/1.1.1/1.17.891
 maximising — 1.1.1/1.1.1/1.17.892
 maximization — 1.1.1/1.1.1/1.17.893
 maximized — 1.1.1/1.1.1/1.17.894
@@ -413657,7 +413657,7 @@ methodologies — 1.1.1/1.1.1/1.18.319
 metonym — 1.1.1/1.1.1/1.18.320
 metonymic — 1.1.1/1.1.1/1.18.321
 metoo — 1.1.1/1.1.1/1.18.322
-metres — 1.1.1/1.1.1/1.18.323
+meters — 1.1.1/1.1.1/1.18.323
 metro — 1.1.1/1.1.1/1.18.324
 metroid — 1.1.1/1.1.1/1.18.325
 metropolis — 1.1.1/1.1.1/1.18.326
@@ -414873,8 +414873,8 @@ negotiating — 1.1.1/1.1.1/1.19.536
 negotiators — 1.1.1/1.1.1/1.19.537
 neighbor's — 1.1.1/1.1.1/1.19.538
 neighborhoods — 1.1.1/1.1.1/1.19.539
-neighbour — 1.1.1/1.1.1/1.19.540
-neighbours — 1.1.1/1.1.1/1.19.541
+neighbor — 1.1.1/1.1.1/1.19.540
+neighbors — 1.1.1/1.1.1/1.19.541
 neil — 1.1.1/1.1.1/1.19.542
 neil's — 1.1.1/1.1.1/1.19.543
 neilatindi — 1.1.1/1.1.1/1.19.544
@@ -416022,12 +416022,12 @@ oreos — 1.1.1/1.1.1/1.20.686
 organ — 1.1.1/1.1.1/1.20.687
 organelles — 1.1.1/1.1.1/1.20.688
 organics — 1.1.1/1.1.1/1.20.689
-organisation — 1.1.1/1.1.1/1.20.690
-organisations — 1.1.1/1.1.1/1.20.691
-organise — 1.1.1/1.1.1/1.20.692
+organization — 1.1.1/1.1.1/1.20.690
+organizations — 1.1.1/1.1.1/1.20.691
+organize — 1.1.1/1.1.1/1.20.692
 organiser — 1.1.1/1.1.1/1.20.693
 organisers — 1.1.1/1.1.1/1.20.694
-organising — 1.1.1/1.1.1/1.20.695
+organizing — 1.1.1/1.1.1/1.20.695
 organization's — 1.1.1/1.1.1/1.20.696
 organizational — 1.1.1/1.1.1/1.20.697
 organizationnightmare — 1.1.1/1.1.1/1.20.698
@@ -417744,7 +417744,7 @@ pprenticeship — 1.1.1/1.1.1/1.22.411
 pr's — 1.1.1/1.1.1/1.22.412
 practiced — 1.1.1/1.1.1/1.22.413
 practicing — 1.1.1/1.1.1/1.22.414
-practise — 1.1.1/1.1.1/1.22.415
+practice — 1.1.1/1.1.1/1.22.415
 practises — 1.1.1/1.1.1/1.22.416
 pragmatically — 1.1.1/1.1.1/1.22.417
 pragmatics — 1.1.1/1.1.1/1.22.418
@@ -418905,9 +418905,9 @@ realcodersuseroot — 1.1.1/1.1.1/1.23.573
 realignment — 1.1.1/1.1.1/1.23.574
 realigns — 1.1.1/1.1.1/1.23.575
 realisation — 1.1.1/1.1.1/1.23.576
-realise — 1.1.1/1.1.1/1.23.577index — tier 3 singular — scroll 12
-realised — 1.1.1/1.1.1/1.23.578
-realising — 1.1.1/1.1.1/1.23.579
+realize — 1.1.1/1.1.1/1.23.577index — tier 3 singular — scroll 12
+realized — 1.1.1/1.1.1/1.23.578
+realizing — 1.1.1/1.1.1/1.23.579
 realism — 1.1.1/1.1.1/1.23.580
 realistically — 1.1.1/1.1.1/1.23.581
 reality's — 1.1.1/1.1.1/1.23.582
@@ -419002,7 +419002,7 @@ recluse — 1.1.1/1.1.1/1.23.670
 reco — 1.1.1/1.1.1/1.23.671
 recog — 1.1.1/1.1.1/1.23.672
 recognisable — 1.1.1/1.1.1/1.23.673
-recognise — 1.1.1/1.1.1/1.23.674
+recognize — 1.1.1/1.1.1/1.23.674
 recognizably — 1.1.1/1.1.1/1.23.675
 recombinant — 1.1.1/1.1.1/1.23.676
 recombination — 1.1.1/1.1.1/1.23.677
@@ -422143,8 +422143,8 @@ spear — 1.1.1/1.1.1/1.26.816
 spearhead — 1.1.1/1.1.1/1.26.817
 spears — 1.1.1/1.1.1/1.26.818
 specialisation — 1.1.1/1.1.1/1.26.819
-specialise — 1.1.1/1.1.1/1.26.820
-specialised — 1.1.1/1.1.1/1.26.821
+specialize — 1.1.1/1.1.1/1.26.820
+specialized — 1.1.1/1.1.1/1.26.821
 specialises — 1.1.1/1.1.1/1.26.822
 specialising — 1.1.1/1.1.1/1.26.823
 specialists — 1.1.1/1.1.1/1.26.824
@@ -423068,7 +423068,7 @@ sulu — 1.1.1/1.1.1/1.27.742
 sumerian — 1.1.1/1.1.1/1.27.743
 summaries — 1.1.1/1.1.1/1.27.744
 summarisation — 1.1.1/1.1.1/1.27.745
-summarised — 1.1.1/1.1.1/1.27.746
+summarized — 1.1.1/1.1.1/1.27.746
 summarizations — 1.1.1/1.1.1/1.27.747
 summarized — 1.1.1/1.1.1/1.27.748
 summarizer — 1.1.1/1.1.1/1.27.749
@@ -423996,7 +423996,7 @@ theaiwedontdeserve — 1.1.1/1.1.1/1.28.671
 theandromedastrain — 1.1.1/1.1.1/1.28.672
 theapplewatch — 1.1.1/1.1.1/1.28.673
 theaters — 1.1.1/1.1.1/1.28.674
-theatres — 1.1.1/1.1.1/1.28.675
+theaters — 1.1.1/1.1.1/1.28.675
 theatrical — 1.1.1/1.1.1/1.28.676
 theatrically — 1.1.1/1.1.1/1.28.677
 thebadguys — 1.1.1/1.1.1/1.28.678
@@ -424719,10 +424719,10 @@ traumas — 1.1.1/1.1.1/1.29.396
 traumatic — 1.1.1/1.1.1/1.29.397
 traumatized — 1.1.1/1.1.1/1.29.398
 traveling — 1.1.1/1.1.1/1.29.399
-travelled — 1.1.1/1.1.1/1.29.400
+traveled — 1.1.1/1.1.1/1.29.400
 traveller — 1.1.1/1.1.1/1.29.401
 travellers — 1.1.1/1.1.1/1.29.402
-travelling — 1.1.1/1.1.1/1.29.403
+traveling — 1.1.1/1.1.1/1.29.403
 traversals — 1.1.1/1.1.1/1.29.404
 travesty — 1.1.1/1.1.1/1.29.405
 travis — 1.1.1/1.1.1/1.29.406
@@ -426835,7 +426835,7 @@ whic — 1.1.1/1.1.1/1.31.514
 whichever — 1.1.1/1.1.1/1.31.515
 whiff — 1.1.1/1.1.1/1.31.516
 whil — 1.1.1/1.1.1/1.31.517
-whilst — 1.1.1/1.1.1/1.31.518
+while — 1.1.1/1.1.1/1.31.518
 whim — 1.1.1/1.1.1/1.31.519
 whimp — 1.1.1/1.1.1/1.31.520
 whimper — 1.1.1/1.1.1/1.31.521
@@ -430461,7 +430461,7 @@ experiment — 5.3.5/7.6.13/4.5.170
 coordination — 5.3.5/9.8.19/7.10.389
 wouldn't — 5.3.6/4.1.5/3.6.26
 twins — 5.3.6/4.4.4/4.5.44
-theatre — 5.3.6/6.6.6/3.4.74
+theater — 5.3.6/6.6.6/3.4.74
 guard — 5.3.6/6.6.11/4.3.117
 casual — 5.3.6/8.9.39/5.7.44
 feeding — 5.3.6/9.8.6/6.3.74
@@ -435748,7 +435748,7 @@ threading — 48.4.4/3.4.6/5.3.26
 accessing — 48.4.4/5.1.4/3.2.332
 delayed — 48.4.4/5.1.4/3.2.351
 jumping — 48.4.4/5.1.4/3.3.351
-grey — 48.4.4/5.1.4/3.3.379
+gray — 48.4.4/5.1.4/3.3.379
 unstructured — 48.4.4/5.5.5/2.1.26
 tabs — 48.4.4/5.5.6/2.2.44
 crt — 48.4.5/2.1.6/3.11.270
@@ -437780,7 +437780,7 @@ jp — 90.1.1/1.1.7/2.2.796
 jumps — 90.1.1/1.1.7/2.2.888
 kinds — 90.1.1/1.1.7/2.2.890
 kludge — 90.1.1/1.1.7/2.2.891
-labelled — 90.1.1/1.1.7/2.2.893
+labeled — 90.1.1/1.1.7/2.2.893
 lex — 90.1.1/1.1.7/2.2.897
 lists — 90.1.1/1.1.7/2.2.903
 lor — 90.1.1/1.1.7/2.2.912
@@ -437821,7 +437821,7 @@ pv — 90.1.1/1.1.7/2.3.55
 reallocating — 90.1.1/1.1.7/2.3.75
 realtime — 90.1.1/1.1.7/2.3.76
 rebalance — 90.1.1/1.1.7/2.3.77
-recognised — 90.1.1/1.1.7/2.3.79
+recognized — 90.1.1/1.1.7/2.3.79
 redefine — 90.1.1/1.1.7/2.3.84
 redefines — 90.1.1/1.1.7/2.3.86
 redo — 90.1.1/1.1.7/2.3.88
@@ -440074,7 +440074,7 @@ catchup — 1.1.1/1.1.1/1.5.808
 cate — 1.1.1/1.1.1/1.5.810
 categorical — 1.1.1/1.1.1/1.5.811
 categorically — 1.1.1/1.1.1/1.5.812
-categorised — 1.1.1/1.1.1/1.5.813
+categorized — 1.1.1/1.1.1/1.5.813
 catered — 1.1.1/1.1.1/1.5.814
 catgirl — 1.1.1/1.1.1/1.5.816
 catgirls — 1.1.1/1.1.1/1.5.817
@@ -440217,7 +440217,7 @@ cheezy — 1.1.1/1.1.1/1.6.123
 chef's — 1.1.1/1.1.1/1.6.125
 chell — 1.1.1/1.1.1/1.6.127
 chengdu — 1.1.1/1.1.1/1.6.135
-cheques — 1.1.1/1.1.1/1.6.137
+checks — 1.1.1/1.1.1/1.6.137
 cherenkov — 1.1.1/1.1.1/1.6.138
 chernobyl — 1.1.1/1.1.1/1.6.140
 chesky — 1.1.1/1.1.1/1.6.143
@@ -445736,7 +445736,7 @@ maxima — 1.1.1/1.1.1/1.17.886
 maximal — 1.1.1/1.1.1/1.17.887
 maximalist — 1.1.1/1.1.1/1.17.888
 maximalists — 1.1.1/1.1.1/1.17.889
-maximise — 1.1.1/1.1.1/1.17.891
+maximize — 1.1.1/1.1.1/1.17.891
 maximising — 1.1.1/1.1.1/1.17.892
 maximization — 1.1.1/1.1.1/1.17.893
 maximized — 1.1.1/1.1.1/1.17.894
@@ -449998,7 +449998,7 @@ spdy — 1.1.1/1.1.1/1.26.813
 spea — 1.1.1/1.1.1/1.26.814
 spearhead — 1.1.1/1.1.1/1.26.817
 specialisation — 1.1.1/1.1.1/1.26.819
-specialise — 1.1.1/1.1.1/1.26.820
+specialize — 1.1.1/1.1.1/1.26.820
 specialises — 1.1.1/1.1.1/1.26.822
 speciation — 1.1.1/1.1.1/1.26.831
 specie — 1.1.1/1.1.1/1.26.832
@@ -450434,7 +450434,7 @@ sully — 1.1.1/1.1.1/1.27.738
 sultry — 1.1.1/1.1.1/1.27.741
 sulu — 1.1.1/1.1.1/1.27.742
 sumerian — 1.1.1/1.1.1/1.27.743
-summarised — 1.1.1/1.1.1/1.27.746
+summarized — 1.1.1/1.1.1/1.27.746
 summarizer — 1.1.1/1.1.1/1.27.749
 summarizing — 1.1.1/1.1.1/1.27.751
 summation — 1.1.1/1.1.1/1.27.752
@@ -455673,7 +455673,7 @@ centr — 1.1.1/1.1.1/1.35.904
 centrale — 1.1.1/1.1.1/1.35.905
 centrali — 1.1.1/1.1.1/1.35.906
 centralis — 1.1.1/1.1.1/1.35.907
-centre's — 1.1.1/1.1.1/1.35.908
+center's — 1.1.1/1.1.1/1.35.908
 centredness — 1.1.1/1.1.1/1.35.909
 centring — 1.1.1/1.1.1/1.35.910
 centur — 1.1.1/1.1.1/1.35.911
@@ -455752,7 +455752,7 @@ chappies — 1.1.1/1.1.1/1.35.987
 chapping — 1.1.1/1.1.1/1.35.988
 characterisation — 1.1.1/1.1.1/1.35.989
 characterisations — 1.1.1/1.1.1/1.35.990
-characterise — 1.1.1/1.1.1/1.35.991
+characterize — 1.1.1/1.1.1/1.35.991
 characterises — 1.1.1/1.1.1/1.35.993
 characterising — 1.1.1/1.1.1/1.35.994
 characteristically — 1.1.1/1.1.1/1.35.995
@@ -456305,7 +456305,7 @@ colorfully — 1.1.1/1.1.1/1.36.567
 colorfulness — 1.1.1/1.1.1/1.36.568
 colossally — 1.1.1/1.1.1/1.36.569
 colossi — 1.1.1/1.1.1/1.36.570
-colour's — 1.1.1/1.1.1/1.36.571
+color's — 1.1.1/1.1.1/1.36.571
 colouration — 1.1.1/1.1.1/1.36.572
 coloureds — 1.1.1/1.1.1/1.36.573
 colourfully — 1.1.1/1.1.1/1.36.574
@@ -457521,7 +457521,7 @@ defectively — 1.1.1/1.1.1/1.37.855
 defectiveness — 1.1.1/1.1.1/1.37.856
 defectives — 1.1.1/1.1.1/1.37.857
 defelice — 1.1.1/1.1.1/1.37.858
-defence's — 1.1.1/1.1.1/1.37.859
+defense's — 1.1.1/1.1.1/1.37.859
 defenestrate — 1.1.1/1.1.1/1.37.860
 defenestrated — 1.1.1/1.1.1/1.37.861
 defenselessness — 1.1.1/1.1.1/1.37.862
@@ -459598,7 +459598,7 @@ faver — 1.1.1/1.1.1/1.40.14
 favorables — 1.1.1/1.1.1/1.40.15
 favorit — 1.1.1/1.1.1/1.40.16
 favouring — 1.1.1/1.1.1/1.40.18
-favourite's — 1.1.1/1.1.1/1.40.19
+favorite's — 1.1.1/1.1.1/1.40.19
 favouritest — 1.1.1/1.1.1/1.40.20
 favouriting — 1.1.1/1.1.1/1.40.21
 favouritism — 1.1.1/1.1.1/1.40.22
@@ -461788,7 +461788,7 @@ honeymoons — 1.1.1/1.1.1/1.42.301
 honker — 1.1.1/1.1.1/1.42.302
 honkers — 1.1.1/1.1.1/1.42.303
 honks — 1.1.1/1.1.1/1.42.304
-honour's — 1.1.1/1.1.1/1.42.305
+honor's — 1.1.1/1.1.1/1.42.305
 honourees — 1.1.1/1.1.1/1.42.306
 hoo's — 1.1.1/1.1.1/1.42.307
 hood's — 1.1.1/1.1.1/1.42.308
@@ -463750,11 +463750,11 @@ labe — 1.1.1/1.1.1/1.44.332
 laboratori — 1.1.1/1.1.1/1.44.333
 laboratory's — 1.1.1/1.1.1/1.44.334
 laboriously — 1.1.1/1.1.1/1.44.335
-laboured — 1.1.1/1.1.1/1.44.337
+labored — 1.1.1/1.1.1/1.44.337
 labourer — 1.1.1/1.1.1/1.44.338
 labourer's — 1.1.1/1.1.1/1.44.339
 labouring — 1.1.1/1.1.1/1.44.341
-labours — 1.1.1/1.1.1/1.44.342
+labors — 1.1.1/1.1.1/1.44.342
 labrador's — 1.1.1/1.1.1/1.44.343
 lacher — 1.1.1/1.1.1/1.44.344
 laches — 1.1.1/1.1.1/1.44.345
@@ -466155,7 +466155,7 @@ negativ — 1.1.1/1.1.1/1.46.835
 negativism — 1.1.1/1.1.1/1.46.836
 neglects — 1.1.1/1.1.1/1.46.837
 negligently — 1.1.1/1.1.1/1.46.838
-neighbour's — 1.1.1/1.1.1/1.46.840
+neighbor's — 1.1.1/1.1.1/1.46.840
 neighbourly — 1.1.1/1.1.1/1.46.842
 neill's — 1.1.1/1.1.1/1.46.843
 neilly — 1.1.1/1.1.1/1.46.844
@@ -471554,8 +471554,8 @@ stallone's — 1.1.1/1.1.1/1.52.492
 stan's — 1.1.1/1.1.1/1.52.493
 standalones — 1.1.1/1.1.1/1.52.494
 standardisation — 1.1.1/1.1.1/1.52.495
-standardise — 1.1.1/1.1.1/1.52.496
-standardised — 1.1.1/1.1.1/1.52.497
+standardize — 1.1.1/1.1.1/1.52.496
+standardized — 1.1.1/1.1.1/1.52.497
 standardising — 1.1.1/1.1.1/1.52.498
 standoffs — 1.1.1/1.1.1/1.52.499
 standpoints — 1.1.1/1.1.1/1.52.500
@@ -473820,7 +473820,7 @@ utahs — 1.1.1/1.1.1/1.54.849
 utili — 1.1.1/1.1.1/1.54.850
 utilis — 1.1.1/1.1.1/1.54.851
 utilisation — 1.1.1/1.1.1/1.54.852
-utilise — 1.1.1/1.1.1/1.54.853
+utilize — 1.1.1/1.1.1/1.54.853
 utilises — 1.1.1/1.1.1/1.54.855
 utilitarians — 1.1.1/1.1.1/1.54.856
 utilizations — 1.1.1/1.1.1/1.54.857
@@ -544023,7 +544023,7 @@ sarcastically — 1.1.1/1.2.1/1.2.26
 shallowest — 1.1.1/1.2.1/1.2.44
 elastically — 1.1.1/1.2.1/1.2.117
 recalibrate — 1.1.1/1.2.1/1.2.170
-summarise — 1.1.1/1.2.1/2.1.2
+summarize — 1.1.1/1.2.1/2.1.2
 summariser — 1.1.1/1.2.1/2.1.7
 summarises — 1.1.1/1.2.1/2.1.14
 summarising — 1.1.1/1.2.1/2.1.26
@@ -547238,7 +547238,7 @@ fema's — 2.1.1/1.2.2/1.1.170
 clou — 2.1.1/1.2.2/1.3.2
 clouet — 2.1.1/1.2.2/1.3.7
 clouzot — 2.1.1/1.2.2/1.3.14
-prioritise — 2.1.1/1.2.2/2.2.44
+prioritize — 2.1.1/1.2.2/2.2.44
 reprioritize — 2.1.1/1.2.2/2.2.74
 turmel — 2.1.1/1.2.2/2.2.117
 acupuncturist — 2.1.1/1.2.2/2.2.170
@@ -548465,7 +548465,7 @@ suco — 2.1.2/4.2.4/3.3.117
 netsuke — 2.1.2/4.2.6/5.3.170
 netaji — 2.1.2/4.2.6/5.3.305
 maximisation — 2.1.2/4.3.3/2.2.26
-maximised — 2.1.2/4.3.3/2.2.44
+maximized — 2.1.2/4.3.3/2.2.44
 maximises — 2.1.2/4.3.3/2.2.74
 maximizers — 2.1.2/4.3.3/2.2.117
 maximilian — 2.1.2/4.3.3/2.2.170
@@ -549942,7 +549942,7 @@ bangon — 2.2.2/2.2.2/2.3.74
 bangor's — 2.2.2/2.2.2/2.3.117
 pritikin — 2.2.2/2.2.2/3.1.44
 prioritisation — 2.2.2/2.2.2/3.2.26
-prioritised — 2.2.2/2.2.2/3.2.44
+prioritized — 2.2.2/2.2.2/3.2.44
 prioritises — 2.2.2/2.2.2/3.2.74
 prioritising — 2.2.2/2.2.2/3.2.117
 condensor — 2.2.2/2.2.2/3.2.170
@@ -557328,7 +557328,7 @@ dunite — 3.2.4/4.3.3/5.4.224
 alunite — 3.2.4/4.3.3/5.5.224
 lasi — 3.2.4/4.3.4/2.3.74
 allyson — 3.2.4/4.3.4/3.4.170
-theatre's — 3.2.4/4.4.4/2.3.26
+theater's — 3.2.4/4.4.4/2.3.26
 theatreland — 3.2.4/4.4.4/2.3.74
 mitochondria — 3.2.4/4.4.4/5.6.44
 consp — 3.2.4/4.4.5/2.2.26
@@ -568827,7 +568827,7 @@ fanmeeting — 4.6.6/2.5.5/5.4.74
 deemphasize — 4.6.6/3.3.4/3.2.224
 deemphasized — 4.6.6/3.3.4/3.2.270
 deemphasizing — 4.6.6/3.3.4/3.2.305
-emphasise — 4.6.6/3.3.4/3.2.332
+emphasize — 4.6.6/3.3.4/3.2.332
 overemphasize — 4.6.6/3.3.4/3.2.351
 overemphasized — 4.6.6/3.3.4/3.2.367
 overemphasizes — 4.6.6/3.3.4/3.2.379
@@ -589025,7 +589025,7 @@ densetsu — 8.2.2/3.2.6/2.2.224
 netw — 8.2.2/3.2.6/5.3.270
 olders — 8.2.2/3.3.3/2.1.44
 olding — 8.2.2/3.3.3/2.1.74
-organisation's — 8.2.2/3.3.3/2.3.14
+organization's — 8.2.2/3.3.3/2.3.14
 organiser's — 8.2.2/3.3.3/2.3.26
 organizer's — 8.2.2/3.3.3/2.3.44
 red's — 8.2.2/3.3.3/2.3.74
@@ -658884,7 +658884,7 @@ caere — 19.2.2/2.1.6/3.5.351
 funen — 19.2.2/2.1.7/2.4.224
 subvertical — 19.2.2/2.2.2/2.2.14
 verticale — 19.2.2/2.2.2/2.2.26
-programme's — 19.2.2/2.2.2/2.2.117
+program's — 19.2.2/2.2.2/2.2.117
 reprogramme — 19.2.2/2.2.2/2.2.170
 verticality — 19.2.2/2.2.2/2.2.224
 verticals — 19.2.2/2.2.2/2.2.270
@@ -697744,7 +697744,7 @@ toslink — 26.1.2/5.4.7/3.2.305
 eataly — 26.1.3/1.1.7/2.2.270
 signficantly — 26.1.3/1.2.6/1.1.117
 categorisations — 26.1.3/3.3.5/2.3.26
-categorise — 26.1.3/3.3.5/2.3.44
+categorize — 26.1.3/3.3.5/2.3.44
 categorization — 26.1.3/3.3.5/2.3.74
 categorizations — 26.1.3/3.3.5/2.3.117
 categorizes — 26.1.3/3.3.5/2.3.170
@@ -711363,7 +711363,7 @@ minimi — 37.2.8/2.3.5/3.3.170
 minimix — 37.2.8/2.3.5/3.3.224
 procedurals — 37.2.10/41.3.4/16.4.117
 minimisation — 37.2.50/2.3.5/3.3.74
-minimised — 37.2.50/2.3.5/3.3.170
+minimized — 37.2.50/2.3.5/3.3.170
 minimises — 37.2.50/2.3.5/3.3.224
 minimising — 37.2.50/2.3.5/3.3.270
 minimization — 37.2.50/2.3.5/3.3.305
@@ -711554,7 +711554,7 @@ anglia — 37.6.6/7.5.10/5.6.270
 solfa — 37.6.6/7.5.13/5.5.270
 hypothermia — 37.6.7/6.3.7/8.3.117
 catalogued — 37.6.7/7.6.9/6.6.541
-catalogues — 37.6.7/7.6.9/6.6.542
+catalogs — 37.6.7/7.6.9/6.6.542
 cataloguing — 37.6.7/7.6.9/6.6.543
 catalogus — 37.6.7/7.6.9/6.6.544
 uncatalogued — 37.6.7/7.6.9/6.6.545
@@ -715277,7 +715277,7 @@ newstar — 48.4.4/1.4.7/1.3.170
 adderal — 48.4.4/2.3.7/2.5.351
 threading — 48.4.4/3.4.6/5.3.26
 newsnet — 48.4.4/4.4.6/3.3.170
-grey's — 48.4.4/5.1.4/3.3.389
+gray's — 48.4.4/5.1.4/3.3.389
 greyed — 48.4.4/5.1.4/3.3.398
 greyer — 48.4.4/5.1.4/3.3.405
 greying — 48.4.4/5.1.4/3.3.411
@@ -715718,8 +715718,8 @@ elderberries — 50.41.12/54.15.51/9.25.556
 elderberry — 50.41.12/54.15.51/9.25.557
 terl — 51.1.1/1.1.1/1.4.534
 normalisation — 51.1.1/1.1.4/1.1.270
-normalise — 51.1.1/1.1.4/1.1.305
-normalised — 51.1.1/1.1.4/1.1.332
+normalize — 51.1.1/1.1.4/1.1.305
+normalized — 51.1.1/1.1.4/1.1.332
 normalises — 51.1.1/1.1.4/1.1.351
 normalising — 51.1.1/1.1.4/1.1.367
 renormalization — 51.1.1/1.1.4/1.1.379
@@ -715883,8 +715883,8 @@ ignota — 52.1.1/2.1.5/2.1.170
 igno — 52.1.1/2.1.5/2.1.270
 ignou — 52.1.1/2.1.5/2.1.305
 finalisation — 52.1.1/2.2.4/3.1.332
-finalise — 52.1.1/2.2.4/3.1.351
-finalised — 52.1.1/2.2.4/3.1.367
+finalize — 52.1.1/2.2.4/3.1.351
+finalized — 52.1.1/2.2.4/3.1.367
 finalises — 52.1.1/2.2.4/3.1.379
 finalising — 52.1.1/2.2.4/3.1.389
 finalis — 52.1.1/2.2.4/3.1.398
@@ -716373,8 +716373,8 @@ tabbed — 56.2.2/2.2.5/2.2.270
 gbb — 56.2.2/2.2.5/3.2.170
 stringer's — 56.2.2/3.1.5/2.3.270
 initialisation — 56.2.2/3.2.6/2.1.305
-initialise — 56.2.2/3.2.6/2.1.332
-initialised — 56.2.2/3.2.6/2.1.351
+initialize — 56.2.2/3.2.6/2.1.332
+initialized — 56.2.2/3.2.6/2.1.351
 initialising — 56.2.2/3.2.6/2.1.367
 format's — 56.2.2/3.3.5/2.2.74
 formated — 56.2.2/3.3.5/2.2.117
@@ -813083,7 +813083,7 @@ tiers: 4 · placed: P2 family · rank: 111617
 tiers: 4 · placed: P2 family · rank: 89799
 — attestations —programmation
 tiers: 4 · placed: P2 family · rank: 267025
-— attestations —programmes
+— attestations —programs
 tiers: 2 · placed: P2 family · rank: 6398
 — attestations —reedie
 tiers: 4 · placed: P2 family · rank: 284530
@@ -848137,9 +848137,9 @@ tiers: 4 · placed: P6 form · rank: 191932
 tiers: 4 · placed: P2 family · rank: 277909
 — attestations —verticale
 tiers: 4 · placed: P6 form · rank: 303830
-— attestations —programme
+— attestations —program
 tiers: 2 · placed: P2 family · rank: 2641
-— attestations —programme's
+— attestations —program's
 tiers: 4 · placed: P2 family · rank: 59641
 — attestations —reprogramme
 tiers: 4 · placed: P2 family · rank: 288186
@@ -866647,7 +866647,7 @@ tiers: 4 · placed: P3 wordnet · rank: 288494
 tiers: 4 · placed: P6 form · rank: 142392
 — attestations —ahlstrom
 tiers: 4 · placed: P6 form · rank: 155372
-— attestations —aluminium
+— attestations —aluminum
 tiers: 2 · placed: P3 wordnet · rank: 10643
 — attestations —alstrom
 tiers: 4 · placed: P6 form · rank: 316069
@@ -929047,7 +929047,7 @@ tiers: 4 · placed: P6 form · rank: 139964
 tiers: 4 · placed: P6 form · rank: 277775
 — attestations —categorisations
 tiers: 4 · placed: P2 family · rank: 219676
-— attestations —categorise
+— attestations —categorize
 tiers: 4 · placed: P2 family · rank: 68082
 — attestations —categorization
 tiers: 4 · placed: P2 family · rank: 36066
@@ -958332,9 +958332,9 @@ tiers: 4 · placed: P6 form · rank: 253412
 tiers: 4 · placed: P2 family · rank: 121822
 — attestations —minimisation
 tiers: 4 · placed: P2 family · rank: 84522
-— attestations —minimise
+— attestations —minimize
 tiers: 2 · placed: P2 family · rank: 23334
-— attestations —minimised
+— attestations —minimized
 tiers: 4 · placed: P2 family · rank: 56288
 — attestations —minimises
 tiers: 4 · placed: P2 family · rank: 84523
@@ -958760,11 +958760,11 @@ tiers: 4 · placed: P3 wordnet · rank: 26680
 tiers: 4 · placed: P3 wordnet · rank: 281291
 — attestations —hypothermia
 tiers: 4 · placed: P3 wordnet · rank: 29689
-— attestations —catalogue
+— attestations —catalog
 tiers: 2 · placed: P3 wordnet · rank: 8126
 — attestations —catalogued
 tiers: 4 · placed: P3 wordnet · rank: 38324
-— attestations —catalogues
+— attestations —catalogs
 tiers: 4 · placed: P3 wordnet · rank: 27084
 — attestations —cataloguing
 tiers: 4 · placed: P3 wordnet · rank: 49816
@@ -967465,9 +967465,9 @@ tiers: 2,3 · placed: P1 atlas · rank: 15317 · singular: read
 tiers: 2,3 · placed: P1 atlas · rank: 5116 · singular: written+read
 — attestations —jumping
 tiers: 2,3 · placed: P1 atlas · rank: 4867 · singular: written+read
-— attestations —grey
+— attestations —gray
 tiers: 1,2,3 · placed: P1 atlas · rank: 3105 · singular: written+read
-— attestations —grey's
+— attestations —gray's
 tiers: 4 · placed: P2 family · rank: 26448
 — attestations —greyed
 tiers: 4 · placed: P2 family · rank: 98179
@@ -968589,9 +968589,9 @@ tiers: 4 · placed: P3 wordnet · rank: 81295
 tiers: 4 · placed: P6 form · rank: 260875
 — attestations —normalisation
 tiers: 4 · placed: P2 family · rank: 66142
-— attestations —normalise
+— attestations —normalize
 tiers: 4 · placed: P2 family · rank: 66143
-— attestations —normalised
+— attestations —normalized
 tiers: 4 · placed: P2 family · rank: 50114
 — attestations —normalises
 tiers: 4 · placed: P2 family · rank: 172513
@@ -968971,9 +968971,9 @@ tiers: 4 · placed: P6 form · rank: 209629
 tiers: 4 · placed: P6 form · rank: 156100
 — attestations —finalisation
 tiers: 4 · placed: P2 family · rank: 121258
-— attestations —finalise
+— attestations —finalize
 tiers: 4 · placed: P2 family · rank: 56121
-— attestations —finalised
+— attestations —finalized
 tiers: 4 · placed: P2 family · rank: 34489
 — attestations —finalises
 tiers: 4 · placed: P2 family · rank: 231267
@@ -970143,9 +970143,9 @@ tiers: 4 · placed: P6 form · rank: 145117
 tiers: 4 · placed: P2 family · rank: 142621
 — attestations —initialisation
 tiers: 4 · placed: P2 family · rank: 168005
-— attestations —initialise
+— attestations —initialize
 tiers: 4 · placed: P2 family · rank: 174118
-— attestations —initialised
+— attestations —initialized
 tiers: 4 · placed: P2 family · rank: 187377
 — attestations —initialising
 tiers: 4 · placed: P2 family · rank: 290618
@@ -985841,7 +985841,7 @@ tiers: 2,3 · placed: P1 atlas · rank: 2951 · singular: written+read
 tiers: 3,4 · placed: P1 atlas · rank: 152487 · singular: read
 — attestations —kpresent
 tiers: none yet · placed: P1 atlas
-— attestations —labelled
+— attestations —labeled
 tiers: 2,3 · placed: P1 atlas · rank: 12626 · singular: read
 — attestations —labelslot
 tiers: none yet · placed: P1 atlas
@@ -986211,7 +986211,7 @@ tiers: 3,4 · placed: P1 atlas · rank: 35041 · singular: read
 tiers: 3,4 · placed: P1 atlas · rank: 45618 · singular: read
 — attestations —rebalancee
 tiers: none yet · placed: P1 atlas
-— attestations —recognised
+— attestations —recognized
 tiers: 2,3 · placed: P1 atlas · rank: 6405 · singular: read
 — attestations —recompute
 tiers: 4 · placed: P1 atlas · rank: 207868

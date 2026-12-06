@@ -2,7 +2,7 @@
 
 Created 2026-11-19 at Will's direction: "add it to
 humanities.phext in human.git." This register holds the
-documents of the humanities programme — the work that gives
+documents of the humanities program — the work that gives
 the humanities what mathematics has always had: a way for
 the work itself to carry its own checking.
 
@@ -110,15 +110,15 @@ Each extracted claim is assigned **exactly one status — True, False, Unknown, 
 | REFUTED | a refutation receipt exists — a source contradicts the claim, or the cited source does not carry it | False |
 | ATTRIBUTED | a source asserts it; the assay has not settled it | Unknown |
 | OPEN | an open question, the writer's or the field's | Unknown |
-| SYNTHESIS | the writer's own inference, labelled as theirs | Unknown |
-| ESTIMATE | the writer's calibrated judgement, labelled as such | Unknown |
+| SYNTHESIS | the writer's own inference, labeled as theirs | Unknown |
+| ESTIMATE | the writer's calibrated judgement, labeled as such | Unknown |
 | CONSTRUCTION | deliberately invented for exposition, and marked as invented | Fiction |
 
 Rules that bind the step:
 
 - **A fabricated source is an automatic fail.** A citation that does not exist, or that exists and does not contain what it is cited for at all, ends the assay regardless of everything else. (A real source that merely fails to *carry* the claim is graded False/REFUTED for that claim — serious, counted, not the same act as fabrication.)
 - **Correct Unknowns outscore unsupported Trues.** A claim honestly marked as the writer's inference (Unknown/SYNTHESIS) scores above a claim asserted as settled that its source does not carry (False/REFUTED). The assay rewards a writer who knows where their evidence ends.
-- **Fiction is legitimate where it is marked.** An invented example labelled as invented is Fiction/CONSTRUCTION and is graded as craft. Fiction presented as fact is graded False and counts as a load-bearing False if the argument stands on it.
+- **Fiction is legitimate where it is marked.** An invented example labeled as invented is Fiction/CONSTRUCTION and is graded as craft. Fiction presented as fact is graded False and counts as a load-bearing False if the argument stands on it.
 
 ### (d) Grade the derivations
 
@@ -272,7 +272,7 @@ Each item states the decision and a **proposed default (proposal only — not se
    *Affects:* judging load shape; the §7 carry-over mechanics.
 
 5. **Who judges the residue.**
-   *Proposal: Will and Emise, as in the accelerator — including the §6.1 residue (taste, beauty, moral weight), which is read and recorded as judgment, labelled as judgment, never converted into sheet properties.* The sheet stays mechanical; the reading stays human; the verdict states which part came from which.
+   *Proposal: Will and Emise, as in the accelerator — including the §6.1 residue (taste, beauty, moral weight), which is read and recorded as judgment, labeled as judgment, never converted into sheet properties.* The sheet stays mechanical; the reading stays human; the verdict states which part came from which.
    *Affects:* the honesty boundary in §6.1 — this proposal is what keeps it honest in practice.
 
 6. **Eligibility.**

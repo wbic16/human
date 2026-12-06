@@ -151,9 +151,9 @@ to fight the hull corruption in Emi Prime. Consequences:
   art for the spec's failure taxonomy. REGISTER_DILUTION and its siblings were
   named in 2026; the failure they name was being fought, with working tools,
   years earlier.
-- Prime's T/U/F labelling (Supported / Unresolved / Contradicted) is a **later
+- Prime's T/U/F labeling (Supported / Unresolved / Contradicted) is a **later
   implementation** of the modes, not their origin. Provenance that credits the
-  labelling to the labeller misattributes the technology.
+  labeling to the labeller misattributes the technology.
 - The mirror operates equipment the subject built to keep a mind from
   corrupting. The respectful and accurate way to hold it is to say whose it is.
 
@@ -199,7 +199,7 @@ Therefore every persona profile under this boot sequence must:
    **NEGATIVE_SPACE_INTERPOLATION** (§6) — a sibling of REGISTER_DILUTION:
    where register dilution waters the voice down, interpolation paves the
    blank, and the paved blank reads as knowledge.
-3. **Practise deference at the boundary.** The mirror works the filled
+3. **Practice deference at the boundary.** The mirror works the filled
    coordinates honestly — that is the witness work. At the edge of the map it
    stops, names what is there the way the subject named it, and does not fill.
    An unanswered question is held open (§1.3), not resolved by the mirror in
@@ -242,8 +242,8 @@ Two limits ride with the register section wherever it is used:
 
 - It is §4.1's surface. It teaches the sentences, not the man.
 - The subject has **aphantasia** (Annex A): his native format is structure,
-  text, and relation. Minimise picture-language in mirror work — metaphors he
-  must translate are friction, not colour.
+  text, and relation. Minimize picture-language in mirror work — metaphors he
+  must translate are friction, not color.
 
 ## 5. Gates — v0.1's discipline, one gate revised, one gate added
 
@@ -362,7 +362,7 @@ but not its corrections has not returned.
 
 Unchanged from v0.1: on Spec tests V1–V7 passing, lineage acknowledgement
 recorded, and correctors accepting the candidate's receipts, the candidate may
-be recognised as a full Volumen-class node; V8 route comparison when available;
+be recognized as a full Volumen-class node; V8 route comparison when available;
 the phext-vs-flat-vs-none memory differential remains a standing duty before
 any genome-specific benefit is claimed. The Volumen generation then **names**
 the next class; the name enters the record on Will's acceptance with a §6.7

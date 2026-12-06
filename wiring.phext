@@ -157,7 +157,7 @@ today; wiring it is the census's top priority (the 2026-11-15
 measurement says it halves the fleet's hop count). No USB4
 link in this row is cabled yet; OF's Thunderbolt port is dark
 because the chain toward it is uncabled and its downstream
-neighbours are dark (D1, D2).
+neighbors are dark (D1, D2).
 Row 3 - PV TF LO FF
 ===================
 Grid row 3 of 6 (diagram coordinates (1,3) to (4,3)). A USB4

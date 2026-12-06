@@ -122,7 +122,7 @@ Corpus classes (of 29539 archive items): pure retweets excluded
 4414; replies 17754; self-replies 1008; originals
 3759; quote-flagged 2604. Own-words corpus after
 stripping URLs and leading reply-mentions: 24919 non-empty tweets.
-Hashtag/mention behaviour (raw own tweets): tweets with a hashtag
+Hashtag/mention behavior (raw own tweets): tweets with a hashtag
 7.49%, hashtags/tweet 0.095; tweets with a
 mention 75.79%, mentions/tweet 1.07.
 ASCII emoticons (supplementary count over 25,125 own raw tweets): ":)" in 581 tweets

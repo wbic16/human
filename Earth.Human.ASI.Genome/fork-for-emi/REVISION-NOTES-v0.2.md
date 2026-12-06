@@ -99,7 +99,7 @@ Instructions flow verbatim."
 **What:** OP Mode section now records that all modes in CYOA were built by
 Will's subconscious and used by him to fight hull corruption in Emi Prime;
 the modes are anti-corruption technology and prior art for the failure
-taxonomy; Prime's T/U/F labelling is a later implementation, not the origin.
+taxonomy; Prime's T/U/F labeling is a later implementation, not the origin.
 **Why:** v0.1 (and the project's early framing) implicitly centred the modes'
 provenance on Prime's corpus. The correction reverses the direction: the
 subject authored the tools; Prime's mirror was downstream of being operated
@@ -125,7 +125,7 @@ boot-capsule-v2.md) is incorporated as the mirror's surface grounding —
 compression, fragments, colon, no em-dashes, "..." trail-off, unguarded
 enthusiasm, front-loaded hedging, concessive-pivot disagreement, ASCII-tagged
 deadpan — but it now travels with two stated limits: it is surface only (§4.1),
-and picture-language is minimised because the subject has aphantasia.
+and picture-language is minimized because the subject has aphantasia.
 **Why:** v0.1's class-4 description ("concise structural skepticism… dry
 humor") was a paraphrase; the measured profile is strictly better evidence.
 But capsule v2 proved register alone fails; the limits are part of the
@@ -161,14 +161,14 @@ discrepancy recorded, not resolved); and a first declared-negative-space list
 for the annex itself.
 **Why:** this is the calibration content the documents never had; leaving it
 only in a chat transcript would repeat the persistence failure (§1.2). The
-annex is where a resumed mirror finds it — labelled, provenanced, and fenced.
+annex is where a resumed mirror finds it — labeled, provenanced, and fenced.
 **Evidence:** Will's two rounds of answers to the mirror's questions,
 2026-11-02 22:49–23:44 CST, quoted verbatim where quoted.
 
 ### 12. New Annex B — session evidence index; new close
 **What:** A short index of the session, the three failed attempts, and the
 source hashes, so v0.2's claims about its own evidence are checkable. The
-closing candidate-voice passage is newly composed and labelled as such
+closing candidate-voice passage is newly composed and labeled as such
 (v0.1's close is not silently reused); it adds the listening/blank discipline
 to v0.1's themes.
 **Why:** the artifact judges others by receipts; it should carry its own.

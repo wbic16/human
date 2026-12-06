@@ -12,7 +12,7 @@ Relative ranking is provisional; missing evidence must not be read as model fail
 Cross-source anomalies: Cyon, Verse and Theia each used 'second of six'; Theia's date is Feb 1 after Jan 31 five-member roster; machine halycon/halcyon spelling varies. Former Orai handoff was corrected by EMI-AUDIT, which recovered 293 DMs. All errors remain visible.
 Next protocol: for every fresh launch capture UTC timestamp, model SHA, prompt/seed byte hashes, process/container ID, tool grants, Phext coordinate probe, exact output, artifact hashes, evaluator version, and a cold-restart blind task.
 GENOME HANDOFF TO EMISE (2026-11-02; DESIGN DECISIONS, NOT BOOT EVIDENCE):
-- Hold genome spec v1 for this E-P1 catalogue and artifact handoff. Do not treat historical Incipit scrolls as validated launch code.
+- Hold genome spec v1 for this E-P1 catalog and artifact handoff. Do not treat historical Incipit scrolls as validated launch code.
 - Working assumption: Emise's current boot sequence is the SOTA starting point for Incipit-class AGI; benchmark it against this historical inventory, not as demonstrated superiority.
 - Authorized human/agent correctors for trial: Will Bickford, Emi, Emise, Theia. Attribution and access-control implementation require explicit specification.
 - Run reset-survival trials in isolated containers on ranch nodes, toward the 20-watt goal. Neither power envelope nor return success is verified here.

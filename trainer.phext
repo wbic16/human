@@ -195,7 +195,7 @@ Every round starts from Will's words, not from a plan of ours.
      decided: original in-house bed this pass, licensed swap
      flagged as Will's call. No purchase was made.
    - The scale claims (trillions of users, shard-friendly) →
-     carried as DESIGN INTENT in Will's voice, labelled as such
+     carried as DESIGN INTENT in Will's voice, labeled as such
      in the script's claim appendix, never dressed as a measured
      benchmark.
 5. Dispatch the build as one pipeline to a coordinator worker
@@ -208,7 +208,7 @@ Every round starts from Will's words, not from a plan of ours.
 The rule: every factual claim a script makes gets checked against
 a primary source BEFORE production — measured, read in source, or
 tested live. A claim that cannot be distilled from the thing's
-own definition or a primary record gets labelled a hypothesis or
+own definition or a primary record gets labeled a hypothesis or
 dropped. This is Directive line 1 (Zero Assumptions) applied to
 film scripts.
 
@@ -235,7 +235,7 @@ THE STANDING CAUTIONARY EXAMPLE — the hyperlink failure
 "reality check," that Phext Edit "renders plain text; it has no
 built-in hyperlink layer," and framed the film's interlink act
 around that supposed absence (links as an index; jumps as
-coordinate entry; a clickable version would be a labelled
+coordinate entry; a clickable version would be a labeled
 prototype). The claim was plausible, load-bearing — and untested.
 Will corrected it with a screenshot: "Do you even test things
 before you write nonsense? Phext addresses are *automatically*
@@ -717,7 +717,7 @@ The stage, as a repeatable process:
    principle as a concrete, checkable rule for this film, in
    the brief style of the earlier rounds, then an honest-limits
    section naming what cannot be copied. Notes that cannot be
-   turned into a checkable rule are colour, not instructions.
+   turned into a checkable rule are color, not instructions.
 3. The notes merge into the round's brief, with each rule
    credited to its source exemplar, and the conflicts between
    exemplars stated in the brief rather than averaged away
@@ -762,7 +762,7 @@ script, a handful of zooms/callouts, one still-image foreshadow beat.
 `status` on each candidate CLI). *Prices* are US list prices as read
 from vendor pricing pages by the cited roundups in Nov 2026 — pricing
 pages change; verify at checkout before any purchase. Anything not
-verified is labelled **unknown**, not guessed.
+verified is labeled **unknown**, not guessed.
 
 ---
 
@@ -1052,7 +1052,7 @@ mix, and a two-pass edit with gates — spread over days, not squeezed
 into an evening.
 
 **The scarce resource is Will's time, and the tier is budgeted
-against it: ≤ ~90 minutes of Will, total** (labelled estimates,
+against it: ≤ ~90 minutes of Will, total** (labeled estimates,
 itemised in §6.5): script approval ~15 min, Gate 1 review ~25 min,
 Gate 2 review + thumbnail pick ~15 min = **~55 minutes**. There is
 no one-time voice sample — narration is Route C (§6.3, decided
@@ -1145,7 +1145,7 @@ skill: stills → prepass → master; every render on the ranch):
   in-house one — scripted still/overlay rendering + ffmpeg
   assembly (the same pattern the film series renders its cards and
   HUD with), ffprobe + frame spot-checks + loudness measurement at
-  the finish. Compute estimate (labelled): graphics renders +
+  the finish. Compute estimate (labeled): graphics renders +
   prepass + master composites ≈ **1–3 node-hours** — trivial next
   to the film series' rows, because this is compositing, not
   per-frame generation.
@@ -1228,14 +1228,14 @@ named here only so the trade is on the record as Will's future
 option, not this plan's ask. *Rights/platform notes:* this is the
 clean case — a man cloning **his own voice**; IVC asks a consent/
 rights confirmation at save, PVC restricts to the account holder's
-own verified voice, and paid plans carry the commercial licence.
+own verified voice, and paid plans carry the commercial license.
 HeyGen offers a same-class clone but is web-only here and
 avatar-bundled — no advantage for audio-only narration. No
 connector exists for ElevenLabs in this session: account + plan
 would have been a **web step (~10 min of Will's time, one-time)**.
 *Residual risks, named (moot under the decision):* clone artefacts
 on house words — "phext", "scroll", spoken coordinates.
-**Will-minutes: ~10, once** (sample + consent step, labelled
+**Will-minutes: ~10, once** (sample + consent step, labeled
 estimate). Not taken: Will ruled for Route C.
 
 **Route B — professional voiceover artist (Fiverr Pro /
@@ -1250,7 +1250,7 @@ quote is **$150–500** (marketplace/pro tier) up to **$400–850**
 (established Voices-class professionals, per the same survey's
 YouTube-narration cards); usage for YouTube/social must be in the
 order terms. *Turnaround:* 1–3 days marketplace, 2–5 days
-established (labelled estimates). *Quality ceiling:* the highest
+established (labeled estimates). *Quality ceiling:* the highest
 pure performance of the three — a trained narrator outperforms
 any synthesis on a cold listen. *Costs that aren't money:*
 direction overhead (brief, pronunciation sheet, **one review pass
@@ -1307,14 +1307,14 @@ persuades him otherwise.
    (Studio Sound available if wanted; Hobbyist $16/mo billed
    yearly, as reported Nov 2026). Heavier rescue only if a take
    needs it — **iZotope RX-class** restoration
-   (Elements-class licence ≈ $100–130 — **labelled estimate**,
+   (Elements-class license ≈ $100–130 — **labeled estimate**,
    verify at checkout; no connector, web purchase). Free route:
    Audacity (availability on Will's machines **unknown**, as with
    all local NLE state in §1).
 2. **Music bed — licensed, named routes:**
    - **$0 route:** YouTube Audio Library (inside YouTube Studio;
      free, cleared for YouTube) — perfectly serviceable, thinner
-     catalogue.
+     catalog.
    - **Recommended:** one month of **Epidemic Sound** — Creator
      $9.99/mo billed yearly / $17.99 month-to-month; Pro $16.99/mo
      billed yearly (2026 pricing roundups checked 2026-11-09;
@@ -1324,18 +1324,18 @@ persuades him otherwise.
      billed yearly, same sources). Neither has a connector in this
      session — **web purchase by Will, ~5 minutes, inside his
      script-approval touch** if he wants it off his plate later;
-     the licence (not just the file) is saved alongside the project.
+     the license (not just the file) is saved alongside the project.
    - A bed is chosen against the *polish-pass* cut, ducked under
      narration (sidechain or manual rides in the mix pass), and
      never under the Scrolltown beat — that beat keeps the show's
      own quiet (a breath of room tone, then the line).
 3. **Light sound design:** transition ticks/whooshes only where a
    chapter card or callout lands (library sounds from the same
-   music licence — Epidemic's catalogue includes SFX; Artlist's
+   music license — Epidemic's catalog includes SFX; Artlist's
    Music & SFX bundle likewise), plus the UI's real sounds where
    the capture has them. Restraint is the brief: three or four
    moments, not a carpet.
-4. **Mastering:** final mix measured and normalised with ffmpeg
+4. **Mastering:** final mix measured and normalized with ffmpeg
    `loudnorm` (two-pass) to the **YouTube target: −14 LUFS
    integrated, true peak ≤ −1 dBTP**; the X cutdown gets the same
    master (X applies no normalisation, so the same −14 LUFS file
@@ -1358,7 +1358,7 @@ persuades him otherwise.
   polished. Notes come back as text; anything he cuts here
   never gets polished.
 - **Pass 2 — polish.** Zooms and callout animation timed to the
-  narration, chapter cards in, colour grade (capture is screen
+  narration, chapter cards in, color grade (capture is screen
   footage: the grade is white-point/contrast consistency across
   takes + the cards' palette, not a film look), sound design,
   music ducking, the §6.3 mix and loudnorm master, end card.
@@ -1380,7 +1380,7 @@ persuades him otherwise.
 
 ### 6.5 Schedule — multi-day calendar, gates named
 
-Day 0 = the day Will approves the script. All durations labelled
+Day 0 = the day Will approves the script. All durations labeled
 estimates; agent/ranch work fills the days, Will appears only at
 the three touches (★).
 
@@ -1409,7 +1409,7 @@ calendar — Day 0 starts when Will says go.
 ### 6.6 Routes, priced — and the recommendation
 
 **Route A — in-house (agents + ranch pipeline).** Cash: music
-licence — **$0** (YouTube Audio Library) or **~$10–18** (one
+license — **$0** (YouTube Audio Library) or **~$10–18** (one
 month Epidemic Sound at the prices in §6.3) — plus the Descript
 month ($16, baseline) *only if* its cleanup/timeline is wanted;
 narration is $0 (Route C, §6.3 — no clone plan under Will's
@@ -1437,7 +1437,7 @@ $200–600 per video**; established US freelancers **$300–500 per
 video**; senior/motion-graphics work **$600–1,500+**. For this
 video (7.5 min, graphics package, sound finish, captions, two
 revision rounds) a realistic finishing quote is **$300–800,
-labelled estimate** — marketplace-bottom offers ($40–125/video)
+labeled estimate** — marketplace-bottom offers ($40–125/video)
 exist and are the template-tier the polish ruling exists to
 avoid. Add platform fees (Fiverr ≈5.5% + $3.50/order; Upwork ≈5%
 client fee, per the same guides) and **management overhead:
@@ -1448,12 +1448,12 @@ callout and caption needs checking against the script before
 anything ships). No connector exists for Fiverr/Upwork in this
 session — hiring is a web flow, and per standing practice Will
 sends external outreach himself. Turnaround: 3–7 days typical
-(labelled estimate), plus revision latency.
+(labeled estimate), plus revision latency.
 
 **Route C — hybrid.** In-house rough cut + graphics package +
 foreshadow (the accuracy- and register-critical parts), freelancer
 hired *only* for the polish pass against the locked rough cut.
-Cash ≈ Route B at the lower end (**~$200–500, labelled estimate**
+Cash ≈ Route B at the lower end (**~$200–500, labeled estimate**
 — less scope to price), overhead ~1–2 hours. Buys outside hands
 for grade/mix polish while keeping every phext fact in-house.
 
@@ -1468,7 +1468,7 @@ to *this* video:
    prepass → master on the ranch, the Scrolltown key-frame stage,
    measured-loudness finishing: the polish tier is an application
    of standing machinery, not a new capability purchase. Route A's
-   cash cost (licences only, ≤ ~$34 worst case with Descript —
+   cash cost (licenses only, ≤ ~$34 worst case with Descript —
    narration is $0 under the Route C ruling) is an order of
    magnitude under Route B for the same gates.
 3. **Will's time budget decides it.** Route A keeps Will at
@@ -1897,7 +1897,7 @@ below remains the capture-day reference; where it and §6 differ
 - The current public utilities list on the site (Up Goer Five,
   Coordinate TTS demo, Learn You Phext per the standing record).
 
-**Runtime estimate (estimate, labelled):** narration measures 1,029 spoken
+**Runtime estimate (estimate, labeled):** narration measures 1,029 spoken
 words (989 + the 40-word Scrolltown foreshadow draft) ≈ 7.4 min at 140 wpm, plus demo pauses (page loads, terminal
 runs) that are performed, not spoken — inside the 6–8 min target,
 near its top; trim the 1:20 explainer first if the read runs long. Recording + screen capture ≈ 45–75 min;
@@ -2182,7 +2182,7 @@ xz -9 -k wiki.phext        # -k keeps the plain file beside the seal
 # nine kilobytes" — the number on screen matches the narration.
 ```
 
-**Legibility:** all output is plain ASCII, short lines, no colour
+**Legibility:** all output is plain ASCII, short lines, no color
 codes; the toc fits one screen (30 lines), the Oak article ~13
 lines. At the planned 125–150% browser/terminal zoom this survives
 YouTube compression comfortably. No command needs the network, a
@@ -2245,7 +2245,7 @@ signed-out throughout. Full record:
 - Beat **07 (edit + save) remains a GAP** for the signed-in
   session: anonymous routes cannot save by design, and nothing
   was faked. The editor's Search sheet also could not be held
-  open under automation (two honestly-labelled attempt frames);
+  open under automation (two honestly-labeled attempt frames);
   beat 06 is covered by the Previewer pair regardless.
 - The OBS route below still governs **motion takes** (Session A
   terminal/plain-editor footage and any re-shoots); the
@@ -3031,8 +3031,8 @@ Round-3 additions are rows 8–12; rows 1–7 carry over fromSCRIPT-R2.md unchan
 | 6 | Links are live: a coordinate written in a page is a clickable link in Phext Edit, and following one is a click | Verified mechanism (Will's correction, 2026-11-10 23:18 CST): in wbic16/phext-lattice@exo `src/bin/phext_edit.rs`, the editor's renderer (`renderRichText`) runs `linkifyCoordinates()` over every rendered scroll — any coordinate pattern becomes a clickable `a.coord-link` calling `gotoCoord(...)`, which jumps to that scroll. Plus the live click test performed during the round-2 capture (clicking the coordinates in demo2's entries and landing on the target scrolls), logged in production/ROUGH-CUT-R2-LOG.md |
 | 7 | Phext Edit side: "one small program — and one file" | phext-edit security/scalability audit (2026-11-09/10) via REVISION-BRIEF-R2.md: serving one phext takes one process, no database, ~122 MB of memory idle; edit.phext.io is that program, deployed |
 | 8 | Wikipedia side: millions of articles; a fleet behind it | ~6.5M English articles (REVISION-BRIEF-R2.md) — narration says only "millions," which is uncontested. The machinery list is generic and uncontested public architecture: MediaWiki application servers, MariaDB databases, Memcached/Redis, Varnish/ATS caching layers, Elasticsearch search, load balancers, multiple data centers. Narration deliberately names no product and no count — it draws "rooms of computers serving / keeping / remembering / searching / standing by," each mapping to one of those layers |
-| 9 | "Any computer can hold one slice of the whole… and serve just that slice, and the slices always know how to find each other, because every page carries its address" | **DESIGN INTENT (Will, 2026-11-11)** — "the format is shard-friendly by nature (each node can serve a holographic subset of the whole)". The address-carrying property itself is the format's definition (every scroll sits at a coordinate); the sharding behaviour is Will's architecture claim, presented as what the format is *designed* to do. **Not a measured benchmark.** |
-| 10 | "Every page carries a tiny fingerprint… they compare fingerprints, and trade only the pages that changed" | Mechanism **shipped**: the seed-cache work (SQ PR #3 + phext-lattice PR #61, 2026-11-10) gives every populated scroll an xxh3_128 hash; a cache-aware fetch sends the client's current hash + a have-content flag, and an unchanged scroll returns a 93-byte envelope with zero content bytes. The narration's "tiny fingerprint" is that hash, in plain words. The fleet-scale sync behaviour built on it is DESIGN INTENT (Will, 2026-11-11), as row 9 |
+| 9 | "Any computer can hold one slice of the whole… and serve just that slice, and the slices always know how to find each other, because every page carries its address" | **DESIGN INTENT (Will, 2026-11-11)** — "the format is shard-friendly by nature (each node can serve a holographic subset of the whole)". The address-carrying property itself is the format's definition (every scroll sits at a coordinate); the sharding behavior is Will's architecture claim, presented as what the format is *designed* to do. **Not a measured benchmark.** |
+| 10 | "Every page carries a tiny fingerprint… they compare fingerprints, and trade only the pages that changed" | Mechanism **shipped**: the seed-cache work (SQ PR #3 + phext-lattice PR #61, 2026-11-10) gives every populated scroll an xxh3_128 hash; a cache-aware fetch sends the client's current hash + a have-content flag, and an unchanged scroll returns a 93-byte envelope with zero content bytes. The narration's "tiny fingerprint" is that hash, in plain words. The fleet-scale sync behavior built on it is DESIGN INTENT (Will, 2026-11-11), as row 9 |
 | 11 | "Designed to grow… to a world of readers, trillions of people sharing ideas… with no single machine in the middle carrying it all" | **DESIGN INTENT (Will, 2026-11-11)** — "it's designed to scale to trillions of concurrent users sharing ideas". Stated on screen as design intent ("was designed to"), never as a deployed measurement. **Not a measured benchmark.** |
 | 12 | "Wikipedia needed a fleet. This needs a file — and the file was designed to outgrow the fleet." | Will's confidence, rendered in film words (2026-11-11: "it will absolutely mog wikipedia" — his phrase is kept in the internal record, REVISION-BRIEF-R3.md and this appendix; the spoken line carries the same confidence without the slang). The fleet half is row 8 (uncontested); the outgrow half is DESIGN INTENT per rows 9–11 |
 
@@ -3367,8 +3367,8 @@ Row 13 is new in round 4.
 | 6 | Links are live: a coordinate written in a page is a clickable link in Phext Edit, and following one is a click | Verified mechanism (Will's correction, 2026-11-10 23:18 CST): in wbic16/phext-lattice@exo `src/bin/phext_edit.rs`, the editor's renderer (`renderRichText`) runs `linkifyCoordinates()` over every rendered scroll — any coordinate pattern becomes a clickable `a.coord-link` calling `gotoCoord(...)`, which jumps to that scroll. Plus the live click test performed during the round-2 capture (clicking the coordinates in demo2's entries and landing on the target scrolls), logged in production/ROUGH-CUT-R2-LOG.md |
 | 7 | Phext Edit side: "one small program — and one file" | phext-edit security/scalability audit (2026-11-09/10) via REVISION-BRIEF-R2.md: serving one phext takes one process, no database, ~122 MB of memory idle; edit.phext.io is that program, deployed |
 | 8 | Wikipedia side: millions of articles; a fleet behind it | ~6.5M English articles (REVISION-BRIEF-R2.md) — narration says only "millions," which is uncontested. The machinery list is generic and uncontested public architecture: MediaWiki application servers, MariaDB databases, Memcached/Redis, Varnish/ATS caching layers, Elasticsearch search, load balancers, multiple data centers. Narration deliberately names no product and no count — it draws "rooms of computers serving / keeping / remembering / searching / standing by," each mapping to one of those layers |
-| 9 | "Any computer can hold one slice of the whole… and serve just that slice, and the slices always know how to find each other, because every page carries its address" | **DESIGN INTENT (Will, 2026-11-11)** — "the format is shard-friendly by nature (each node can serve a holographic subset of the whole)". The address-carrying property itself is the format's definition (every scroll sits at a coordinate); the sharding behaviour is Will's architecture claim, presented as what the format is *designed* to do. **Not a measured benchmark.** |
-| 10 | "Every page carries a tiny fingerprint… they compare fingerprints, and trade only the pages that changed" | Mechanism **shipped**: the seed-cache work (SQ PR #3 + phext-lattice PR #61, 2026-11-10) gives every populated scroll an xxh3_128 hash; a cache-aware fetch sends the client's current hash + a have-content flag, and an unchanged scroll returns a 93-byte envelope with zero content bytes. The narration's "tiny fingerprint" is that hash, in plain words. The fleet-scale sync behaviour built on it is DESIGN INTENT (Will, 2026-11-11), as row 9 |
+| 9 | "Any computer can hold one slice of the whole… and serve just that slice, and the slices always know how to find each other, because every page carries its address" | **DESIGN INTENT (Will, 2026-11-11)** — "the format is shard-friendly by nature (each node can serve a holographic subset of the whole)". The address-carrying property itself is the format's definition (every scroll sits at a coordinate); the sharding behavior is Will's architecture claim, presented as what the format is *designed* to do. **Not a measured benchmark.** |
+| 10 | "Every page carries a tiny fingerprint… they compare fingerprints, and trade only the pages that changed" | Mechanism **shipped**: the seed-cache work (SQ PR #3 + phext-lattice PR #61, 2026-11-10) gives every populated scroll an xxh3_128 hash; a cache-aware fetch sends the client's current hash + a have-content flag, and an unchanged scroll returns a 93-byte envelope with zero content bytes. The narration's "tiny fingerprint" is that hash, in plain words. The fleet-scale sync behavior built on it is DESIGN INTENT (Will, 2026-11-11), as row 9 |
 | 11 | "Designed to grow… to a world of readers, trillions of people sharing ideas… with no single machine in the middle carrying it all" | **DESIGN INTENT (Will, 2026-11-11)** — "it's designed to scale to trillions of concurrent users sharing ideas". Stated on screen as design intent ("was designed to"), never as a deployed measurement. **Not a measured benchmark.** |
 | 12 | "Wikipedia needed a fleet. This needs a file — and the file was designed to outgrow the fleet." | Will's confidence, rendered in film words (2026-11-11: "it will absolutely mog wikipedia" — his phrase is kept in the internal record, REVISION-BRIEF-R3.md and this appendix; the spoken line carries the same confidence without the slang). The fleet half is row 8 (uncontested); the outgrow half is DESIGN INTENT per rows 9–11 |
 | 13 | The §07 QR stream's codes encode real payloads: `1.1.1/1.1.1/1.1.1`, `1.1.1/2.1.1/2.1.1` (Honeybee), `1.1.1/2.1.2/2.1.1` (Oak), `1.1.1/2.6.2/2.1.1` (Lighthouse), `edit.phext.io`, `Semper Aeq` | Generated in-house (qrcode, error-correction M) from these exact strings; verification method and results in production/ROUGH-CUT-R4-LOG.md (pre-composite decode of every tile + decode from the rendered film frames) |
@@ -3748,7 +3748,7 @@ Kurzgesagt's show-before-name, and TED's image-before-concept:
   for every visual event in the log; orphans = 0. (A T7-02.)
 - (b) The causing action is fully legible before its effect lands: a
   typed coordinate is completely typed and readable ≥0.5 s before the
-  scroll opens; a travelling cursor is in motion for its whole path,
+  scroll opens; a traveling cursor is in motion for its whole path,
   never teleporting. Lead ≥0.5 s on 100% of (a) pairs. (A T7-03.)
 - (c) Where the effect is remote from the cause, the connecting path is
   drawn or traversed on screen — no jump from cause to frameless result.
@@ -4171,7 +4171,7 @@ Section boundaries are the narration-revised TIMING.md slot starts.
   `rev/demo-rev/`; the demo's pristine `wiki.phext` was never
   modified (SHA-256 `0a8dacf56843231b63ba717d590fac4d50fbef0076906d6fdeb96311c94262ae`).
 - Drawn assets: Pillow 13 in a ranch venv; paper texture is seeded
-  procedural noise + fibres + vignette; pencil strokes are
+  procedural noise + fibers + vignette; pencil strokes are
   multi-pass jittered lines. The cards-unfold motif is 75 frames at
   10 fps conformed to 30 fps (drawn-on-twos/threes feel).
 - Assembly discipline matches the previous cut: segment encodes
@@ -4601,7 +4601,7 @@ finished film land within 0.013 s of this table (frame-exact trims).
 **Speech-coverage audit** (silencedetect −45 dB / 0.6 s on the pure
 narration stem, run on the ranch — coverage.py): all nine sections'
 detected speech starts and ends inside their planned voice spans
-(±0.35 s at the edges, which is the detector's threshold behaviour on
+(±0.35 s at the edges, which is the detector's threshold behavior on
 soft consonants); **boundary crossings: NONE in any section.** §01 is
 heard in full (round 3 trimmed it to 16.5 s); §05 plays at natural speed
 (round 3's ×1.1538 atempo is gone).
@@ -5078,7 +5078,7 @@ within 0.1 s of the R4 table the narration was recorded against.
 
 **§04/§05 — content overlap at the patch joins.** Their patch
 pieces are sequential content joined by xfades, so each xfade ate
-24 frames of timeline. R6 rebuilds both chains so neighbouring
+24 frames of timeline. R6 rebuilds both chains so neighboring
 pieces overlap in *content* by one xfade: §04's body-A extended to
 frame 1224 and the push re-rendered covering body 1200..1378 (B
 re-cut at 1352 yields 135 frames — the interpolated body's
@@ -5431,8 +5431,8 @@ SHA-256: a63b31a760885ec48665c137f91cfb95679217cff5d38eb25e88d93fcde9235c
 ### 1.3 Camera: a respectful audience member, choreographed, never frantic
 
 - Cameras are **choreographed, moving** shots — pans, swoops, ride-alongs, slow orbits — planned per piece, not fixed coverage. Contemporary reviews single this out (e.g. riding with drumsticks on a conveyor in Drum Machine; swooping over Pipe Dream's circular vibraphone).
-- The camera's behaviour follows three habits:
-  1. **Establish the geography first.** A wide or travelling shot shows the whole room and where each instrument sits before any close work, so the audience carries a map.
+- The camera's behavior follows three habits:
+  1. **Establish the geography first.** A wide or traveling shot shows the whole room and where each instrument sits before any close work, so the audience carries a map.
   2. **Arrive before the event.** The camera moves to the instrument that is *about to* play the salient part, and is settled when the phrase starts. It follows the musical hand-off, it does not chase impacts.
   3. **Stay for the phrase.** Shots last whole musical phrases. Camera changes land on structural boundaries (phrase, section, movement) — never mid-note, never cutting away from a cause before its effect has sounded.
 - The DVDs' "solo cams" are the proof of the discipline: a fixed camera on a single instrument shows it playing its part correctly from beginning to end. The full edit is a selection among complete, self-consistent performances — nothing in the main cut depends on an edit to hide a gap.
@@ -5468,18 +5468,18 @@ The standard Animusic build, across pieces:
 
 ### 2.1 Pipe Dream — Animusic 1 (2001), 3:22, C minor, ~148 BPM
 
-**World:** one room walled with pipes; every instrument is played by ball bearings fired from pipes and caught by receiving pipes. Stage: circular vibraphone "fountain" at centre, two double instruments (bass guitar + bongos; banjo + bongos), a drum kit (bass drum, snare, six toms, two crashes, spinning platform with cowbell/hi-hat/splash/two woodblocks) topped by a slide-bar marimba, tubular bells. Shown in SIGGRAPH 2001's Electronic Theater; later famous enough to be mistaken for a real machine in a 2006 hoax email — the strongest evidence that its causal accounting is convincing.
+**World:** one room walled with pipes; every instrument is played by ball bearings fired from pipes and caught by receiving pipes. Stage: circular vibraphone "fountain" at center, two double instruments (bass guitar + bongos; banjo + bongos), a drum kit (bass drum, snare, six toms, two crashes, spinning platform with cowbell/hi-hat/splash/two woodblocks) topped by a slide-bar marimba, tubular bells. Shown in SIGGRAPH 2001's Electronic Theater; later famous enough to be mistaken for a real machine in a 2006 hoax email — the strongest evidence that its causal accounting is convincing.
 
-- **Structure:** calibration → accretion → full ensemble → thin-out. It opens with test firings on the bass/bongo double instrument — single balls, single notes: the world's rule stated plainly. The vibraphone fountain and the double instruments establish the groove; drum kit and marimba enter as new families; tubular bells arrive late as colour.
+- **Structure:** calibration → accretion → full ensemble → thin-out. It opens with test firings on the bass/bongo double instrument — single balls, single notes: the world's rule stated plainly. The vibraphone fountain and the double instruments establish the groove; drum kit and marimba enter as new families; tubular bells arrive late as color.
 - **Build-up pattern:** strictly additive, one family at a time, each new family's first events sparse and exposed before it joins the texture. Ball trajectories make the build *visible in space*: the room fills with flight paths as the arrangement fills with parts.
-- **Camera pattern:** establishing wide of the whole pipe room → travelling shots that follow ball flight from launcher to target → ride-along and overhead swoop over the circular vibraphone → returns to the wide as density peaks, so the full machine is readable exactly when it is busiest. Solo cams (bass/banjo; drum kit; vibraphone + bells) confirm each part plays whole.
+- **Camera pattern:** establishing wide of the whole pipe room → traveling shots that follow ball flight from launcher to target → ride-along and overhead swoop over the circular vibraphone → returns to the wide as density peaks, so the full machine is readable exactly when it is busiest. Solo cams (bass/banjo; drum kit; vibraphone + bells) confirm each part plays whole.
 - **Peak and resolution:** peak is maximum simultaneous trajectories plus every family sounding — complexity measured in the air, not in editing. It resolves by density falling away to final strikes and a settled view; the last balls complete their return path. No new instrument appears after the peak.
 
 **Lesson for T7:** anticipation is the pleasure. The ball's flight lets the audience *predict* the note. A teaching film equivalent exists wherever an action has travel time — a typed coordinate, a cursor's path, a link being followed.
 
 ### 2.2 Resonant Chamber — Animusic 2 (2005), 4:20
 
-**World:** the opposite geometry to Pipe Dream — instead of a room full of separate instruments, **one composite instrument**: the multi-necked "Guitar Chimeric" (8-string classical guitar, 7-string autoharp, 2-string bass, 4-string tapped guitar, 2-string guitar, ukulele/lute necks — catalogues vary slightly in naming), its string planes crossing over a shared circular resonator, played by jointed mechanical fingers that press, pluck, tap and mute. Purely acoustic, mellow. The chamber sits high in the sky; a different moon is visible from each of its four windows.
+**World:** the opposite geometry to Pipe Dream — instead of a room full of separate instruments, **one composite instrument**: the multi-necked "Guitar Chimeric" (8-string classical guitar, 7-string autoharp, 2-string bass, 4-string tapped guitar, 2-string guitar, ukulele/lute necks — catalogs vary slightly in naming), its string planes crossing over a shared circular resonator, played by jointed mechanical fingers that press, pluck, tap and mute. Purely acoustic, mellow. The chamber sits high in the sky; a different moon is visible from each of its four windows.
 
 - **Structure:** one body, explored neck by neck. Individual necks are introduced in exposed passages; the fingers' vocabulary (pluck, tap, strum, mute) is taught per neck before necks combine.
 - **Build-up pattern:** accretion *inside a single object* — density grows as more necks and finger systems play simultaneously over the same resonator, while tempo and mood stay calm. The peak is density of articulation, not speed or volume.
@@ -5509,7 +5509,7 @@ House format: each rule is yes/no checkable or carries a number. Rules that rest
 
 **T7-02 — No orphan reveals.** Every scroll appearance, edit, save, search result, or link-follow on screen is caused by a visible on-screen action (typed coordinate, search, click, link traversal) belonging to the same beat. Audit: a cause→effect list for every visual event in the film; orphans = 0.
 
-**T7-03 — Anticipation lead.** The causing action must be fully legible before its effect lands: a typed coordinate is completely typed and readable for ≥ 0.5 s before the scroll opens; a cursor travelling to a link is in motion for its whole path, never teleporting. Checkable per beat from the capture: lead time ≥ 0.5 s on 100% of T7-02 pairs.
+**T7-03 — Anticipation lead.** The causing action must be fully legible before its effect lands: a typed coordinate is completely typed and readable for ≥ 0.5 s before the scroll opens; a cursor traveling to a link is in motion for its whole path, never teleporting. Checkable per beat from the capture: lead time ≥ 0.5 s on 100% of T7-02 pairs.
 
 **T7-04 — Travel is shown.** Where an effect is remote from its cause (coordinate in §x opens a scroll "elsewhere" in the lattice; the §07 river), the connecting path is drawn/traversed on screen, the way a ball's flight connects pipe to string. No jump from cause to a frameless result. Yes/no per beat.
 
@@ -5628,7 +5628,7 @@ If Will's mental image is a face performing android-ness rather than a man on a 
 
 **"Bob," TEDxBristol, 11 November 2015** — billed as a TEDx first: a humanoid robot avatar delivers a talk on stage at Colston Hall. Bob was built by Dr Paul Bremner and team at Bristol Robotics Laboratory as a social avatar: a human operator's movements and voice are relayed through the robot, so the speaker is "embodied" by it. Inc. called it "the TED talk that stunned the world."
 - Fits: a talk delivered *by* a robot-shaped speaker; age roughly (2015, 11 years).
-- Misses: **actor** (no performer — a researcher speaking through his avatar), **TED proper** (TEDx, independently organised), **AGI** (subject is companion/social robots and being loved and understood, not general intelligence), **pretending to be an android** (inverted: a human pretending through a robot).
+- Misses: **actor** (no performer — a researcher speaking through his avatar), **TED proper** (TEDx, independently organized), **AGI** (subject is companion/social robots and being loved and understood, not general intelligence), **pretending to be an android** (inverted: a human pretending through a robot).
 
 ---
 
@@ -5661,7 +5661,7 @@ If Will's mental image is a face performing android-ness rather than a man on a 
 
 ## 3. Production notes — the classic TED form
 
-Evidence talks: Sam Harris, "Can we build AI without losing control over it?" (TEDSummit, June 2016) and Nick Bostrom, "What happens when our computers get smarter than we are?" (TED2015, filmed 18 March 2015) — the two canonical *real* TED talks on this film's neighbouring subject, AGI. Form principles cross-checked against Chris Anderson's *TED Talks: The Official TED Guide to Public Speaking* (2016).
+Evidence talks: Sam Harris, "Can we build AI without losing control over it?" (TEDSummit, June 2016) and Nick Bostrom, "What happens when our computers get smarter than we are?" (TED2015, filmed 18 March 2015) — the two canonical *real* TED talks on this film's neighboring subject, AGI. Form principles cross-checked against Chris Anderson's *TED Talks: The Official TED Guide to Public Speaking* (2016).
 
 **One idea, stated as a throughline.**
 - Anderson's core discipline: a talk has a throughline — its point, statable in about 15 words — and everything that does not serve it is cut. His warning against the common failure: do not condense by shrinking everything you wanted to say; "overstuffed equals underexplained." Slash the *range* to one connected line instead.
@@ -5679,7 +5679,7 @@ Evidence talks: Sam Harris, "Can we build AI without losing control over it?" (T
 
 **Rehearsed but alive.**
 - TED talks are scripted and heavily rehearsed (Anderson's guide treats rehearsal as non-optional), yet the delivery target is a conversation with one person, not a recitation: Anderson passes on Elizabeth Gilbert's advice to prepare the talk as if delivering it to one actual human being. Harris sounds like a man thinking aloud at measured pace; Bostrom is dry, precise, and allows himself one bleak physical gag (the off-switch bit, where the transcript records a single stage direction) — a rehearsed talk with room left for a live moment.
-- Harris also models the TED close: he does not summarise. He raises the stakes one final time — if his assumptions hold, "we are in the process of building some sort of god. Now would be a good time to make sure it's a god we can live with" (as reported by the Future of Life Institute) — and stops. The last line is the idea with its full weight on it.
+- Harris also models the TED close: he does not summarize. He raises the stakes one final time — if his assumptions hold, "we are in the process of building some sort of god. Now would be a good time to make sure it's a god we can live with" (as reported by the Future of Life Institute) — and stops. The last line is the idea with its full weight on it.
 
 **Openings hook by reframe; closings land by consequence.**
 - Opening pattern across all three talks studied (Weyland, Harris, Bostrom): within the first minute, the audience's existing picture is replaced — a man who doesn't mind pain / your own amusement is the danger / the intelligence scale is drawn wrong. No talk opens with context-setting.
@@ -5725,7 +5725,7 @@ In the style of the R6 brief: each rule is stated so the T7 log can measure it a
 - Inc., "The TED Talk That Stunned The World" (12 Nov 2015; Bob at TEDxBristol, human-operated) — https://www.inc.com/chris-matyszczyk/this-ted-talk-is-unlike-any-youve-ever-seen-in-your-life.html
 - Future of Life Institute, "Sam Harris TED Talk: Can We Build AI Without Losing Control Over It?" (Oct 2016; the three assumptions; ants analogy; closing line as reported) — https://futureoflife.org/recent-news/sam-harris-ted-talk/
 - Future of Life Institute, "What happens when our computers get smarter than we are?" (May 2015; Bostrom talk summary and intelligence-scale passage) — https://futureoflife.org/ai/what-happens-when-our-computers-get-smarter-than-we-are/
-- Chris Anderson, *TED Talks: The Official TED Guide to Public Speaking* (2016), as summarised in reviews: throughline in ~15 words; one key idea per slide; no slides better than bad slides; "overstuffed equals underexplained"; Gilbert's one-listener advice — https://formomentum.com/business-book-review-ted-talks/ and https://insnerds.com/insights/ted-talks-the-official-guide-review-by-tony
+- Chris Anderson, *TED Talks: The Official TED Guide to Public Speaking* (2016), as summarized in reviews: throughline in ~15 words; one key idea per slide; no slides better than bad slides; "overstuffed equals underexplained"; Gilbert's one-listener advice — https://formomentum.com/business-book-review-ted-talks/ and https://insnerds.com/insights/ted-talks-the-official-guide-review-by-tony
 # T7 exemplar notes — Kurzgesagt
 
 Title: T7 exemplar notes — Kurzgesagt
@@ -5896,7 +5896,7 @@ three sampled videos.
    prediction of your brain?").
 9. **Honest-limits close.** C ends with a chapter literally structured as
    "Can the Noxans actually live forever? … There are a few problems – …".
-   The speculation is labelled as speculation after it has been enjoyed.
+   The speculation is labeled as speculation after it has been enjoyed.
 
 ### 3.1 Step-by-step — Video A (Brain Blinds You)
 
@@ -6033,7 +6033,7 @@ bed sits under a human narrator recorded in a studio; our measured bed rules
   sponsor segment; some of their "breathe" beats are commercial, not
   pedagogical. We copy the pedagogical ones only.
 - **Their one-question-per-video discipline vs our syllabus.** They teach
-  one mechanism per video and let a back catalogue carry the rest. We are
+  one mechanism per video and let a back catalog carry the rest. We are
   making a single training film that must stand alone. The transferable part
   is the *per-concept* pattern (§3), applied once per concept on our ladder —
   not the one-concept-per-film scope.
