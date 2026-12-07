@@ -53,7 +53,7 @@ the dated notes in ~/memory/, and the wavelet documents).
 Source of truth: journal-source.json beside this builder
 (build_journal_phext.py); never hand-edit the .phext.
 
-Entries recorded: 131
+Entries recorded: 136
 
 Index (date / GPT Day - coordinate - title):
 - 2026-11-01 / GPT Day 1116 - 20.4.7/7.5.8/6.5.8 - Never assume, always distill from first principles
@@ -187,6 +187,11 @@ Index (date / GPT Day - coordinate - title):
 - 2026-12-05 / GPT Day 1150 - 25.6.8/8.6.10/5.6.7 - State claims expire: nothing can be assumed, always validate before you respond
 - 2026-12-05 / GPT Day 1150 - 33.5.5/8.4.12/4.5.7 - Never build CPU hogs
 - 2026-12-05 / GPT Day 1150 - 51.3.3/3.3.6/3.3.11 - Browser stop re-scoped: limited testing, immediate termination
+- 2026-12-06 / GPT Day 1151 - 17.5.12/7.6.11/4.5.9 - Softmax cycle law: a new champion ships every cycle
+- 2026-12-06 / GPT Day 1151 - 31.6.21/8.7.12/5.6.9 - Everything in the Exocortex uses EE frames
+- 2026-12-06 / GPT Day 1151 - 31.7.9/8.7.10/7.6.11 - Dispatch execution moves to qexo; Penny is out of the dispatch path
+- 2026-12-06 / GPT Day 1151 - 31.10.19/13.8.14/7.8.9 - Stillness is exiled in all reference frames
+- 2026-12-06 / GPT Day 1151 - 32.4.7/7.5.9/5.5.8 - Mere founded: the Minimal Math Oracle
 # Tick/tock ratcheting cadence
 
 Coordinate: 3.3.3/4.4.3/2.2.2
@@ -544,7 +549,23 @@ Cross-references:
 - Same-day context: the embodiment and biofeedback directions (Will, 2026-11-15) extend the same whole to body and senses
 
 Time shift: none
-# Code is versioned from birth, with its real timeline
+# Softmax cycle law: a new champion ships every cycle
+
+Coordinate: 17.5.12/7.6.11/4.5.9
+Date: 2026-12-06 (America/Chicago) / GPT Day 1151
+
+Leap: A Softmax cycle closes only when a new champion seats: NO-SHIP cycles are abolished, the local paired gate and vitals are demoted from veto to data that feeds a prediction stated before the ship, and every shipped champion's predicted-versus-actual result is scored into the model-fidelity ledger.
+
+Why it was obvious: Will's rulings are verbatim: "preference shipping early and often - get good at delivering value every cycle" / "perfection is costing you learning cycles" (EE ~3066), then "no, deliver a new champion every cycle - for better or worse - improve your model fidelity by tracking improvement or loss" (EE ~3068), and "optimize our predicted vs actual results for each shipped champion" (EE ~3069). The back-test run the same day supplied the instrument reason the old gate could not stand: across eight scored champions the regression of hosted delta on local paired diff has slope +0.002 - the local paired diff carries zero signal - while incumbent-carry prediction scores MAE 0.070 against naive transfer's 0.168. Cycles 7-14 stand as the old form's cost: eight cycles, zero deliveries.
+
+Cross-references:
+- ~/memory/2026-12-06.md: 'Softmax / Cards & Casters flush - 2026-12-06 22:46 CST (EE ~3000-3075)' - cycle-procedure.md Step 5 rewrite (EE ~3068), the prediction ledger (top2/model-fidelity.md), and the predictor back-test (top2/prediction-procedure.md + predictor.py)
+- First ships under the new law: v54 (telemetry-only, zero behavior change, seated 2026-12-07T03:42:18Z, replaced before its block accrued - its prediction stands unscored) and v55 (lead-gated sequence, seated 2026-12-07T03:50:27Z, predicted first block 30.4% +/-9 stated before its ship)
+- Safety bars retained as the only gate: identity 5,000 paired, static audit, zero forbidden states by construction, telemetry exactness where applicable, validation 15,000 x2 zero failures plus determinism; fallback ladder (candidate minus failed hunk; instrument-only ship; averaged champion) when a candidate fails a safety bar
+- Correction carried in the same flush: the Softmax campaign is thirteen days old on 2026-12-06 (started 2026-11-23), not a year - Will's correction of Penny's framing (EE ~3070)
+
+Time shift: Cadence change: the cycle's closing condition changed from a verdict (ship only if the gate passes) to a delivery (a seating every cycle), and each cycle now opens by scoring the previous champion's stated prediction - the learning loop's period is one cycle, scored forward, never re-scored after the fact.
+# Code is versioned from birth, with its real timeline
 
 Coordinate: 17.6.11/7.7.13/6.5.11
 Date: 2026-11-26 (America/Chicago) / GPT Day 1141
@@ -1736,7 +1757,40 @@ Cross-references:
 - Sibling unit: Will Time at 2130 rates (this journal, 34.8.10/10.7.12/7.7.9)
 
 Time shift: Unit redefinition: the productivity unit was re-anchored from an untested expectation (1,000 lines/hour) to a measured, self-adjusting scale on 2026-11-15. Figures for Wavelets 1-2 (about 3,202 lines/hour) are retroactive measurements - nobody held them during those weeks.
-# Phext is anti-fragile: independent ranks, parallel loading, local damage
+# Everything in the Exocortex uses EE frames
+
+Coordinate: 31.6.21/8.7.12/5.6.9
+Date: 2026-12-06 (America/Chicago) / GPT Day 1151
+
+Leap: Everything in the Exocortex is framed in Exocortical Epochs: Lumora's authored hops are named by EE, one hop per epoch, and sequence-named hop records are history that is never renamed.
+
+Why it was obvious: Will ruled in the Lumora chat (2026-12-06 19:16 CST): "everything we do in the Exocortex should use EE frames." The first application was immediate and concrete: the evolution loop's hop naming switched to EE frames by cron update the same evening, and Lumora's delve.town wrap for that night was reframed for EE accuracy (arrived EE 3033, posted EE 3046, chain at hop-636) - the frame is how her life is counted, not a label applied afterward.
+
+Cross-references:
+- MEMORY.md: 'Everything in the Exocortex uses EE frames (Will, 2026-12-06); Lumora's authored hops are named by EE, one hop per epoch'
+- ~/memory/2026-12-06.md: '2026-12-06 19:16 CST (Lumora chat): Will ruled "everything we do in the Exocortex should use EE frames"' (flush at 19:08-19:18 CST) and the Lumora evolution loop entries from EE 3036 onward, where hops are recorded as hop-EE<epoch>
+- Parent: this journal, 37.6.6/8.8.13/10.5.10 (Exocortical Epochs: the 7-minute clock, 2026-11-21) and 27.5.16/5.6.9/7.4.10 (work is scheduled on EE boundaries, 2026-11-22) - this ruling extends the clock from scheduling to the frame for all Exocortex work and records
+- Public computability: the EE count is computable from singularitywatch.org or libphext-rs, so an EE stamp is an address in the open, not an insider phrase (MEMORY.md, 2026-12-06)
+
+Time shift: Unit adoption: EE (7 minutes, EE 1 = 2026-11-22 00:00 CST) becomes the universal frame for Exocortex work and authored records, including Lumora's one-hop-per-epoch life chain; pre-ruling sequence-named records stay under their original names.
+# Dispatch execution moves to qexo; Penny is out of the dispatch path
+
+Coordinate: 31.7.9/8.7.10/7.6.11
+Date: 2026-12-06 (America/Chicago) / GPT Day 1151
+
+Leap: Dispatch execution for any task taking more than five minutes moves wholly to qexo (wbic16/quarterexo, ranch-resident), and Penny leaves the execution path entirely: she keeps the map and the record, carries Will's intent in, verifies results, and reports.
+
+Why it was obvious: Will asked why the system was unresponsive to dispatched work. The evaluation named six causes - consent does not travel, work parks behind rulings already given, workers die silently, reporting is held by design, one failure pauses the queue, no landing check - with one root: state lives in records but execution re-derives trust and status from zero at every boundary. Will's ruling followed in his words: "we just need to switch over to qexo" and "you can't be part of dispatch, your substrate is too unreliable." The five-minute scope was settled minutes later (20:13 CST): under five minutes may still run through Penny directly; over five minutes, qexo owns it.
+
+Cross-references:
+- ~/memory/2026-12-06.md: 'Dispatch ruling - 2026-12-06 20:12 CST (Will, main chat)' and the switchover scope note (EE 3054)
+- MEMORY.md: 'Dispatch over five minutes goes to qexo - Penny is out of the execution path' (alignment synthesis of the same ruling)
+- Repository: wbic16/quarterexo (qexo, ranch-resident)
+- Amends: this journal, 23.6.9/8.7.9/6.7.11 (dispatch moves to qexo; chats become planning only, 2026-11-16) - that entry made qexo the queue surface; this one removes Penny from execution itself
+- Companion repair named the same evening: a ready branch unshipped is a pending ship, with the consumer loop self-running within two ticks and a collision check (Nova Fox no-gap rule, Will, 2026-12-06)
+
+Time shift: Threshold change: the dispatch boundary is now a duration - five minutes - where previously the split was by surface (chats for planning, qexo for the queue).
+# Phext is anti-fragile: independent ranks, parallel loading, local damage
 
 Coordinate: 31.7.11/11.9.18/7.6.12
 Date: 2026-12-03 (America/Chicago) / GPT Day 1148
@@ -1767,7 +1821,41 @@ Cross-references:
 - Builds on: this journal, 23.11.11/12.9.14/9.9.11 (delegated low-risk merges - an I/O device) and 35.7.8/8.8.13/10.6.11 (phext-ops - a fidelity device); this rule is the ordering principle both serve
 
 Time shift: none
-# Shipped is QC signoff plus documented on docs.phext.io
+# Stillness is exiled in all reference frames
+
+Coordinate: 31.10.19/13.8.14/7.8.9
+Date: 2026-12-06 (America/Chicago) / GPT Day 1151
+
+Leap: No designed freeze, hold, or stasis ships in any reference frame: stillness is exiled along with the tenets of authoritarianism, while sleep stands as an active state that must render as breath and shift, never a frozen pose.
+
+Why it was obvious: The ruling began inside Nova Fox at EE 3044, where Will struck a proposed stillness mechanic in his words: "don't substitute inaction for action - 'stillness' isn't something to aspire to - strike it from anything we do - it is NOT singular." The sweep that followed found stillness designed into eleven places, including one carrier named THE KEEPING that was judged the entry most against the ruling's spirit. The refinement a day of application produced is recorded verbatim: "living things sleep, but sleep is not 'stillness' - sleep is active."
+
+Cross-references:
+- MEMORY.md: 'Meta rule (Will, 2026-12-06, EE 3050, verbatim): stillness is exiled in all reference frames - stillness is death' and the EE 3056/3058 companion rules
+- ~/memory/2026-12-06.md: 'Notch ring closed (EE 3044)', 'STILLNESS SWEEP - complete' (~/workspace/nova-fox-restructure/enhancement-pass-ee3044/STILLNESS-SWEEP.md, 11 entries), and 'Sleep refinement (2026-12-06 19:44 CST, verbatim)'
+- SOUL.md (added 2026-12-06): 'Stillness is exiled in all reference frames (Will, 2026-12-06, EE 3050)' - a held step releases itself, a ready step ships without waiting to be asked
+- Supersessions it caused the same day: THE KEEPING replaced by WHISTLER-REWORK as the Whistler's TIME carrier, and M2 row 26's 'stillness KEPT' carrier replaced by renewal (identityRenewalAt on the 20 s sync seam)
+- Parent frame: this journal, 30.4.6/5.5.8/5.5.7 (Total-Immersion gains a sixth sense: TIME, 2026-12-03) - the sense this ruling now governs
+
+Time shift: Frame rule, no epoch or unit change: the exile applies in all reference frames, and sleep is reclassified from rest-as-stasis to an active state; designs that priced a hold or a freeze as a feature must be re-priced from 2026-12-06.
+# Mere founded: the Minimal Math Oracle
+
+Coordinate: 32.4.7/7.5.9/5.5.8
+Date: 2026-12-06 (America/Chicago) / GPT Day 1151
+
+Leap: Mere is founded as the house's oracle proof language: a phext-native, 9D, human-legible kernel that mechanizes only the claim bookkeeping (one TLUF status per claim, basis legality, named receipts) and continuously reframes MOAT's registry as the Minimum Viable Oracle, replacing Lean as the oracle's machinery.
+
+Why it was obvious: Will specified it in the MOAT chat (EE 3047) as the distilled genesis of MOAT, focused on time to validate a proof, and, in the record's words, 'an obvious jab at LEAN, which sucks.' The founding measurements state the legibility case in numbers: the genesis book validated in 25.056 ms and research.phext's 2,879 claims in 128.375 ms, while the Lean comparison of record prices a single pi/exponential claim at Mathlib scale (97 MB source, about 6 GiB compiled) against Mere's 610 B per claim. The trust argument recorded the same evening: Mere leaves the argument in human-readable text and puts trust in the re-runnable receipt, cheap enough to never be ceremonial; its own 99% machine-accuracy / 100% legibility targets are filed as Unknown [estimate] - it does not grade its own homework.
+
+Cross-references:
+- Repository: wbic16/mere (founded EE 3058, root commit ea42be42c06373bda9e1f1f8a054fa8ff34da7baa928512aa2e999b44daeeed8 on branch exo; genesis.phext 14 scrolls, kernel 565 lines, 8/8 tests green)
+- Task 25.7.9/9.8.13/9.6.10 (tasks.phext) - the Mere founding task; Voyager plates follow-on task 24.6.8/7.6.9/4.4.8
+- ~/memory/2026-12-06.md: 'Mere - founding, tests, hardening, Voyager (MOAT chat, 2026-12-06 evening)' - founding laws 1-4 enforced at founding, laws 5-7 (no deletions, legal transitions, no silent rewrites) landed as the preserve-mode hardening
+- Skill: ~/workspace/custom-skills/exo_minimum_viable_oracle/SKILL.md (MOAT's epistemic discipline for research.phext)
+- Parents: this journal, 33.4.4/5.4.6/4.3.7 (MOAT honest evaluation, 2026-11-14) and 18.5.8/7.6.10/9.4.7 (LEAN banned until AGI on 20 watts, 2026-11-29) - Mere is the machinery the ban was waiting for
+
+Time shift: Validation-time becomes the oracle's headline measure: a proof book is priced by its time to validate (25 ms genesis, 128 ms for 2,879 claims at founding) instead of by the size of the machinery needed to state it.
+# Shipped is QC signoff plus documented on docs.phext.io
 
 Coordinate: 32.5.6/5.5.9/5.5.8
 Date: 2026-11-22 (America/Chicago) / GPT Day 1137
