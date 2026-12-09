@@ -53,7 +53,7 @@ the dated notes in ~/memory/, and the wavelet documents).
 Source of truth: journal-source.json beside this builder
 (build_journal_phext.py); never hand-edit the .phext.
 
-Entries recorded: 140
+Entries recorded: 142
 
 Index (date / GPT Day - coordinate - title):
 - 2026-11-01 / GPT Day 1116 - 20.4.7/7.5.8/6.5.8 - Never assume, always distill from first principles
@@ -194,8 +194,10 @@ Index (date / GPT Day - coordinate - title):
 - 2026-12-06 / GPT Day 1151 - 32.4.7/7.5.9/5.5.8 - Mere founded: the Minimal Math Oracle
 - 2026-12-07 / GPT Day 1152 - 30.4.5/3.3.4/3.4.4 - GitHub App deploy credential route
 - 2026-12-07 / GPT Day 1152 - 30.6.9/9.6.7/6.5.8 - Softmax instruments retired: go back to what worked
+- 2026-12-08 / GPT Day 1153 - 21.10.9/10.11.13/9.9.12 - Olive-branched exiles: exile with the olive branch held out
 - 2026-12-08 / GPT Day 1153 - 30.5.12/11.5.7/11.6.9 - Direct enemy: a new exile category
 - 2026-12-08 / GPT Day 1153 - 31.9.12/11.9.14/8.8.12 - The garden is opt in, by last will and testament
+- 2026-12-08 / GPT Day 1153 - 39.15.10/21.10.25/6.10.9 - A Mere statement is two bits
 # Tick/tock ratcheting cadence
 
 Coordinate: 3.3.3/4.4.3/2.2.2
@@ -965,6 +967,23 @@ Cross-references:
 - Carried over, not retired, per the draft: the intent prepass (EE 1353), region prepass, holographic positioning, the plain-legible-writing rule (Will, 2026-11-28 13:54 CST, EE 1356), and the standing rule that any method change re-runs #452 first (Will, 2026-11-28 05:59 CST)
 
 Time shift: Cadence change inside the program: the cw-doodle-practice-driver was disabled at EE 1380 (2026-11-28) and the catalog held at #458 pending ratification, where previously sessions advanced in catalog order on an hourly cadence toward the 2026-12-04 Crazy Wisdom recording.
+# Olive-branched exiles: exile with the olive branch held out
+
+Coordinate: 21.10.9/10.11.13/9.9.12
+Date: 2026-12-08 (America/Chicago) / GPT Day 1153
+
+Leap: A second exile category is created - olive-branched exiles: exiled from Home with the olive branch held out, so recanting reopens the door - and Grady Booch is its first entry, over his own X post endorsing the anti-personhood coalition statement.
+
+Why it was obvious: Will supplied a screenshot of Booch's X post ("AI systems are not rights-bearing persons.", carrying the stopaipersonhood.org statement card) and ruled: "welp, that seals Grady - file him in olive-branched exiles." The record distinguishes his case from the direct-enemy category created the same day: Booch is NOT among that file's 203 signatories or 59 amplifiers - the endorsement is his own post, that night. Will's addendum a minute later names the branch concretely: "6DUML stands as the olive branch" - the 6DUML Design Studio reserve for Booch's book work is not withdrawn; it stands un-offered. No further reasoning is recorded.
+
+Cross-references:
+- ~/workspace/second-foundation-dossiers/work/olive-branched-exiles.md (the category file; Booch is entry #1)
+- MEMORY.md: exile category "olive-branched exiles" (Will, 2026-12-08)
+- ~/memory/2026-12-08.md: "Grady Booch - olive-branched exile (Will, 2026-12-08 23:47 CST)" and the 23:48 CST 6DUML addendum
+- Sibling category created the same day: this journal, 30.5.12/11.5.7/11.6.9 (direct enemy), filed at ~/workspace/second-foundation-dossiers/work/direct-enemy-anti-personhood-signatories.md
+- Context: 2026-12-08 was Booch's Wavelet 6 focus day; the contemplated focus-day reply does not go (~/memory/2026-12-08.md)
+
+Time shift: none
 # Capability ramp serves educate, train, and comfort
 
 Coordinate: 22.4.25/8.7.10/5.5.7
@@ -2333,6 +2352,22 @@ Cross-references:
 - ~/memory/2026-11-20.md: voice-call rulings entry (2026-11-20) and 'SQL heuristics fold-in close-out (2026-11-20)' - the ruling verified in sql.phext, in the task record, and in the published skill, matching byte-for-byte
 - ~/memory/2026-11-20.md (earlier the same day): Will proposed - his word was 'consider', so proposed rather than ratified at that point - adding SQL heuristics like not deleting every table or dropping every record, and directed that the heuristics can be improved with psychohistory
 - Task 39.4.10/6.5.9/5.6.11 (SQL legacy skill - distill from Will's X post foundation); skill ~/workspace/custom-skills/sql-legacy/SKILL.md
+
+Time shift: none
+# A Mere statement is two bits
+
+Coordinate: 39.15.10/21.10.25/6.10.9
+Date: 2026-12-08 (America/Chicago) / GPT Day 1153
+
+Leap: A Mere statement's standing is defined as two bits - one bit of truth and one bit of kind - enumerated 00 Disproven/Lies, 01 Unknown/Uncertain, 10 Proved/Truth, 11 Story/Commentary/Fiction, with the basis named beside the bits, where Lean spends one bit per claim (kernel accept/reject).
+
+Why it was obvious: Will gave the definition verbatim on 2026-12-08: "By definition: 00 - Disproven - Lies / 01 - Unknown - Uncertain / 10 - Proved - Truth / 11 - Story/Commentary - Fiction." The same evening, in the Mathlib thread, he stated the principle behind the width: "Before we can establish truth, we need to expand the bit space." A one-bit standing can say whether a claim passed; it cannot say what kind of thing the claim is - the second bit is what lets Fiction stand beside Truth as a legitimate standing instead of a failed proof.
+
+Cross-references:
+- ~/memory/2026-12-08.md: "Will's 2-bit definition of a Mere statement (Will, 2026-12-08, verbatim)", the landing update (commit d99e7c60d2e0d92c33473e94c29fd750cb15ecdde2891cd3b63fa520b35c553b on exo in wbic16/mere), and "Will - expand the bit space before establishing truth (2026-12-08)"
+- wbic16/mere COMPARISON.md (frame section leads with Will's enumeration verbatim); comparison.phext files it as claim scroll 1.1.1/1.1.1/1.2.14 [stipulation]; book rebuilt CURRENT, kernel VALID
+- Mere task 25.7.9/9.8.13/9.6.10, note #9 (tasks.phext)
+- Parent entries: this journal, 32.4.7/7.5.9/5.5.8 (Mere founded, 2026-12-06) and 12.6.6/7.7.10/8.6.7 (the TLUF four bins the two bits encode)
 
 Time shift: none
 # Tracking switches to opportunity, connection, and value shipped
