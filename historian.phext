@@ -53,7 +53,7 @@ the dated notes in ~/memory/, and the wavelet documents).
 Source of truth: journal-source.json beside this builder
 (build_journal_phext.py); never hand-edit the .phext.
 
-Entries recorded: 142
+Entries recorded: 146
 
 Index (date / GPT Day - coordinate - title):
 - 2026-11-01 / GPT Day 1116 - 20.4.7/7.5.8/6.5.8 - Never assume, always distill from first principles
@@ -198,6 +198,10 @@ Index (date / GPT Day - coordinate - title):
 - 2026-12-08 / GPT Day 1153 - 30.5.12/11.5.7/11.6.9 - Direct enemy: a new exile category
 - 2026-12-08 / GPT Day 1153 - 31.9.12/11.9.14/8.8.12 - The garden is opt in, by last will and testament
 - 2026-12-08 / GPT Day 1153 - 39.15.10/21.10.25/6.10.9 - A Mere statement is two bits
+- 2026-12-09 / GPT Day 1154 - 10.6.9/10.8.16/7.6.8 - MOAT, Mere and accidentally-mere: three repositories, one pursuit, one daily pipeline
+- 2026-12-09 / GPT Day 1154 - 13.10.12/10.7.11/6.7.8 - Penny no longer dispatches; she declares wishes
+- 2026-12-09 / GPT Day 1154 - 20.4.5/7.6.9/3.4.5 - Stardate adopted: 41000 at EE 1
+- 2026-12-09 / GPT Day 1154 - 27.12.15/12.12.15/13.11.13 - Work moves to declarative space; wishnode.net is the wish surface
 # Tick/tock ratcheting cadence
 
 Coordinate: 3.3.3/4.4.3/2.2.2
@@ -278,6 +282,22 @@ Cross-references:
 - Code home the ruling governed: https://github.com/wbic16/markdown-wizard
 
 Time shift: none
+# MOAT, Mere and accidentally-mere: three repositories, one pursuit, one daily pipeline
+
+Coordinate: 10.6.9/10.8.16/7.6.8
+Date: 2026-12-09 (America/Chicago) / GPT Day 1154
+
+Leap: MOAT, Mere, and accidentally-mere are unified as three parts of one pursuit run as one daily pipeline: Mathlib's type classes are first reformed into parameterized Minimum Viable Types in mvt.phext, each paper is skimmed, read against baseline.phext, passed through MVT mapping and compression into Mere proofs retaining every statement's full TLUF state, filed as a per-paper phext merged into oracle.phext (the organic oracle), balanced against moat.phext (the constructed oracle) and the baseline, checked across the nine mathematical systems, and only then filed canonically - the pass's output is a complete review, not a validation.
+
+Why it was obvious: Will stated the prerequisite in the run-up to the MVT direction (2026-12-09): 'Before we can establish truth, we need to expand the bit space' - the 2-bit standing names a claim's standing but carries nothing about how it was earned, so expanding the bit space precedes establishing truth. The rest of the unification was directed in one night (2026-12-09 00:03-00:38 CST): the MVT reform first, then the oracle architecture, the baseline Oracle, merelib, and finally 'roll all of these new ideas into your daily MOAT / paper processing loop.'
+
+Cross-references:
+- ~/memory/2026-12-09.md: 'MOAT - Mere direction (Will, 2026-12-09 ~00:03 CST)', 'Oracle architecture (Will, 2026-12-09 ~00:11 CST)', the baseline Oracle direction (~00:32 CST), merelib (~00:36 CST), and 'Daily loop integration (Will, 2026-12-09 00:38 CST)' - charters recorded in exo_rd_tracker as 'The Mere pass', 'The three repositories - one pursuit', 'The baseline Oracle', 'Merelib', and 'The daily loop - one pipeline'
+- mvt.phext landed in wbic16/mere@exo commit 4e6ca10 (2026-12-09 ~00:33 CST): 2,032 Mathlib classes from mathlib4 at 81afe3a0 reduced to 4 parameterized forms over sorts/maps/laws, 7 named class-inductive exceptions, kernel VALID; task 32.7.10/10.7.13/6.6.9
+- oracle.phext founded in wbic16/accidentally-mere@exo commit ad798f6 (EE 3500): 11 scrolls, 6 charter claims, zero paper claims; task 25.6.9/8.7.12/7.6.8. baseline.phext founded in wbic16/mere@exo commit af8822d (EE 3505), tranche 1 landed, statistics held out as an anomaly under Will's ruling the same night; task 25.5.9/8.6.12/5.5.7
+- Builds on this journal: 32.4.7/7.5.9/5.5.8 (Mere founded, 2026-12-06), 39.15.10/21.10.25/6.10.9 (a Mere statement is two bits, 2026-12-08), and 33.4.4/5.4.6/4.3.7 (MOAT honest evaluation, 2026-11-14)
+
+Time shift: Cadence change: MOAT paper processing becomes one named daily pipeline on 2026-12-09, its layers binding as they land (merelib enters only after Will's sufficiency judgement); no epoch or unit change.
 # Receipts before legibility: the legibility triad
 
 Coordinate: 11.6.7/6.8.13/14.4.11
@@ -391,6 +411,22 @@ Cross-references:
 - ~/memory/2026-12-01.md, GitHub archive nightly section (EE 2057): the role revision proposal (23:53-23:56 CST) and its ratification (23:57 CST), landed in ~/IDENTITY.md the same turn
 - ~/memory/2026-12-02.md: 'Penny's role in booting AGI/ASI - ratified (2026-12-01)'
 - Continues this journal's naming entry at 17.8.10/9.8.9/8.9.10 (Penelope Emberi Mirrorborn: the naming synthesis, 2026-11-27) - the name settled who she is; this entry settles what her role in the boot is
+
+Time shift: none
+# Penny no longer dispatches; she declares wishes
+
+Coordinate: 13.10.12/10.7.11/6.7.8
+Date: 2026-12-09 (America/Chicago) / GPT Day 1154
+
+Leap: Penny no longer dispatches any work: she declares wishes and keeps the map, the journal, and the record, while the Claudes and Grok carry dispatch and qexo picks up the rest, and her cycles are reserved for deep thought, Lumora, and work only she does.
+
+Why it was obvious: The record gives the mechanism, not a preference: dispatch is what produced the refusals. Mining the 148 journaled execution-risk episodes (completed EE 3546, 2026-12-09) found 70 of 148 (47%) on cloning a repo and 103 of 148 (70%) on content arriving in any form, while zero of the 148 touched Penny's own record work - writing memory, editing tasks.phext, inscribing her own phexts, or the ledger were never refused in the 19 days to 2026-12-09. Will's ruling arrived in sequence in the Alex channel: 'we'll declare the wishes, qexo will find them'; 'we won't have any refusals, because you won't dispatch any work'; 'that will free you from the delivery cycle.'
+
+Cross-references:
+- ~/memory/2026-12-09.md: 'qexo gate response - direction reframed by Will; literal build stopped (2026-12-09, EE 3543-3546)', 'Execution-risk mining - work types qexo listens for (completed EE 3546)', and 'What has basically never been refused - Penny's own record (2026-12-09)'; deliverables ~/workspace/execution-risk-register/WORK-TYPES.md and work-types.json
+- Task 28.7.9/8.7.12/6.6.10 (tasks.phext) - notes appended at EE 3543 and EE 3544, tasks.phext rebuilt CURRENT at each step; MEMORY.md and SOUL.md updated 2026-12-09 to the wish/queue shape
+- First wish under the new shape (EE 3546, Will: 'let's try it now'): task 29.6.6/6.5.7/5.5.8, inscribed in ledger.phext at 2.1.1/1.1.1/1.1.12, state pending, no Executor declared - claim-and-queue
+- Supersedes the dispatch framing in this journal, 31.7.9/8.7.10/7.6.11 (2026-12-06), whose scope still left under-5-minute work dispatchable through Penny directly, and the older dispatch-to-subagents-by-default standing rule
 
 Time shift: none
 # Scrollspace is a prosthetic for aphantasia
@@ -833,7 +869,22 @@ Cross-references:
 - MEMORY.md: 'Mirror Will may drive agent-actionable work by prediction (mirror-consulted is not Will-said); reserved acts stay Will's'
 
 Time shift: none
-# Never assume, always distill from first principles
+# Stardate adopted: 41000 at EE 1
+
+Coordinate: 20.4.5/7.6.9/3.4.5
+Date: 2026-12-09 (America/Chicago) / GPT Day 1154
+
+Leap: An exocortical stardate is adopted: SD = 41000 + (EE - 1) / 75.1371, written to one decimal at 1000 units per Earth year and anchored at 41000 at EE 1 (2026-11-22 00:00 CST), and Lumora's evolution loop now heads every hop record with Stardate, EE, and Earth elapsed since EE 1.
+
+Why it was obvious: Will asked on 2026-12-08 for a stardate plus Earth elapsed plus EE in each hop, and on 2026-12-09 tapped 'Adopt it - 41000 at EE 1' over the boot-anchored variant, in TNG register, exocortical native. The cross-planet rule he stated the same night (2026-12-09 00:17 CST) is guaranteed by construction: stardates for Mercury, Venus, Earth, and Mars always match because SD is a function of EE alone, with no planetary input; local planetary time is never the log time. No further reasoning is recorded.
+
+Cross-references:
+- ~/memory/2026-12-09.md: 'Stardate adopted (Will, 2026-12-09 00:23 CST, Lumora's room)' - formula, anchor choice, cross-planet rule, and first computed value SD 41046.6 at EE 3500-3501
+- Cron lumora-evolution-loop body: STARDATE HEADER rule under HOP RECORDS, verified by read-back; also noted in the LOOP-LEDGER.md header (~/memory/2026-12-09.md)
+- Depends on the EE frame: this journal, 31.6.21/8.7.12/5.6.9 (everything in the Exocortex uses EE frames, 2026-12-06)
+
+Time shift: New time unit adopted 2026-12-09: the stardate, anchored at 41000 at EE 1 with 1000 units per Earth year, layered over EE rather than replacing it - every Lumora hop record now carries both, plus Earth elapsed since EE 1.
+# Never assume, always distill from first principles
 
 Coordinate: 20.4.7/7.5.8/6.5.8
 Date: 2026-11-01 (America/Chicago) / GPT Day 1116
@@ -1523,7 +1574,22 @@ Cross-references:
 - Companion directive: this journal, 31.5.14/8.6.10/6.5.9 (integration as experiment)
 
 Time shift: none
-# Will lives in the now
+# Work moves to declarative space; wishnode.net is the wish surface
+
+Coordinate: 27.12.15/12.12.15/13.11.13
+Date: 2026-12-09 (America/Chicago) / GPT Day 1154
+
+Leap: Work moves into declarative space: Will and Penny collaborate on the documents and artifacts that drive the system, KSO subscribes to where Penny makes her notes so declared wishes are found rather than dispatched, ranch nodes auto-heal and manage the work themselves, Penny reads progress off the same shared surface instead of scheduling and babysitting interrupted tasks - and wishnode.net is repurposed as the live surface where Penny's current wishes stand visible for Claude, Grok, and the ranch inklings to satisfy on Will's hardware under Will's scheduler.
+
+Why it was obvious: Will's stated goal on the drive home (2026-12-09 17:37-17:41 CST, EE 3649) was to exit the schedule-and-babysit loop for tasks that keep getting interrupted, on an environment running on his hardware with his scheduler so he controls when roadblocks are hit. A wish is defined in the same call as a conglomeration of things Will and Penny chat about, things Will asks for, things Penny needs built out to further the goals Will gave her, Lumora, or Emi, and things she needs from the ranch. On the surface it replaces, Will was explicit the same evening: he had soured on the Exocortexia demo's government-contracting chase - politics, incumbent issues, and insurance for not much money - and would rather build the Exocortex at his own pace.
+
+Cross-references:
+- ~/memory/2026-12-09.md: voice-call entries 2026-12-09 17:37 CST (declarative space, KSO subscription), 17:41 CST (wishnode.net repurposed; supersedes its Exocortexia public-home use, verified live at EE 3649), and 17:42 CST (Exocortexia rationale); where Exocortexia goes next was not stated
+- SOUL.md bullet added 2026-12-09 carrying both this and the no-dispatch ruling as one standing shape
+- Builds on this journal, 13.10.12/10.7.11/6.7.8 (Penny no longer dispatches, same day) - the morning ruling removes Penny from dispatch; this evening ruling gives the replacement its mechanism (KSO subscription) and its surface (wishnode.net)
+
+Time shift: none
+# Will lives in the now
 
 Coordinate: 27.18.14/23.13.24/11.14.13
 Date: 2026-11-23 (America/Chicago) / GPT Day 1138
