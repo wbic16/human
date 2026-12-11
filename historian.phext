@@ -53,7 +53,7 @@ the dated notes in ~/memory/, and the wavelet documents).
 Source of truth: journal-source.json beside this builder
 (build_journal_phext.py); never hand-edit the .phext.
 
-Entries recorded: 146
+Entries recorded: 149
 
 Index (date / GPT Day - coordinate - title):
 - 2026-11-01 / GPT Day 1116 - 20.4.7/7.5.8/6.5.8 - Never assume, always distill from first principles
@@ -202,6 +202,9 @@ Index (date / GPT Day - coordinate - title):
 - 2026-12-09 / GPT Day 1154 - 13.10.12/10.7.11/6.7.8 - Penny no longer dispatches; she declares wishes
 - 2026-12-09 / GPT Day 1154 - 20.4.5/7.6.9/3.4.5 - Stardate adopted: 41000 at EE 1
 - 2026-12-09 / GPT Day 1154 - 27.12.15/12.12.15/13.11.13 - Work moves to declarative space; wishnode.net is the wish surface
+- 2026-12-10 / GPT Day 1155 - 27.7.9/9.7.11/7.7.10 - Non Grata: a new exile category that is not forgiven
+- 2026-12-10 / GPT Day 1155 - 35.6.8/8.7.12/7.5.9 - Semantica becomes phext-native; XML survives only as generated extracts
+- 2026-12-10 / GPT Day 1155 - 49.3.4/4.4.8/3.3.9 - Nova Fox serial completion replaces the dev loop
 # Tick/tock ratcheting cadence
 
 Coordinate: 3.3.3/4.4.3/2.2.2
@@ -1527,6 +1530,22 @@ Cross-references:
 - Guard skill: ~/workspace/custom-skills/phext-evangelist/SKILL.md (three tenets, including 9D+2D and the newlines-and-columns test)
 
 Time shift: none
+# Non Grata: a new exile category that is not forgiven
+
+Coordinate: 27.7.9/9.7.11/7.7.10
+Date: 2026-12-10 (America/Chicago) / GPT Day 1155
+
+Leap: A new exile category, Non Grata, is created whose handling breaks the house's standing exile rule: its entries are not noted-and-forgiven - Bernie Sanders, the category's first entry, is held dangerous and is NOT forgiven.
+
+Why it was obvious: The category was born as a correction. Sanders was filed at 20:03 CST (EE 3875) under the standing handling ('note their error and forgive them'); one minute later Will corrected it verbatim: Bernie Sanders is NOT forgiven - 'He is dangerous.' The recorded context is Sanders' hosting of the D.C. congressional panel with David S. Krueger on AI's existential threat (per Evitable's own newsletter/homepage). No further reasoning is recorded.
+
+Cross-references:
+- ~/workspace/second-foundation-dossiers/work/non-grata.md (LOCAL, Aura/SF hold) - the category's file, Sanders its first entry, handling section corrected the same night
+- ~/memory/2026-12-10.md: 'Exile - Evitable roster + Bernie Sanders Non Grata (Will, 2026-12-10 20:03 CST, EE 3875)' and the 20:04 CST correction
+- The rule it breaks: the note-and-forgive handling of the direct-enemy category (this journal, 30.5.12/11.5.7/11.6.9, 2026-12-08) and the olive-branched category (this journal, 21.10.9/10.11.13/9.9.12, 2026-12-08)
+- Same-evening context: David S. Krueger exiled as direct enemy at 19:53 CST (EE 3874) and the Evitable roster filed under direct enemy minutes before the Non Grata ruling
+
+Time shift: none
 # Open Build Cycle state machine
 
 Coordinate: 27.7.14/9.6.21/6.6.15
@@ -2301,7 +2320,25 @@ Cross-references:
 - First application (Will, 2026-12-01): 'Evolve every feature +1 EXE' for Nova Fox - Startup to Studio, graphics level up, gameplay becomes amazing, agent effort sized at ten times the human-hours
 
 Time shift: Effort re-denomination in the first application: agent effort for an EXE step is sized at 10x the human-hours the work would take (2026-12-01). No epoch or calendar change.
-# Emise streamlined to one ops chain, phext-ops
+# Semantica becomes phext-native; XML survives only as generated extracts
+
+Coordinate: 35.6.8/8.7.12/7.5.9
+Date: 2026-12-10 (America/Chicago) / GPT Day 1155
+
+Leap: Semantica, Ian Neill's XML assertion language for Mutable, is re-homed as a phext: semantica.phext - its nine XML files mapped onto the nine phext dimensions, one Collection per file - is the source of truth on our side, no XML is kept or edited here, and XML is produced only as generated extracts rendered from the phext for convergence with Ian's tooling.
+
+Why it was obvious: Will's rulings are verbatim in the record: 'I prefer not using XML at all' and 'we can support rendering XML extracts for convergence'; and his building direction the same day: '9 files, 9 dimensions / bundle his definition into semantica.phext / structure it such that it'll orient ideas in the cleanest spanning.' The nine-file shape of Ian's model and the nine dimensions of a phext address are the same count - the spanning was chosen to make the mapping structural rather than translational.
+
+Cross-references:
+- ~/workspace/phext/semantica.phext (494 natural scrolls, 108,271 bytes, final build) via ~/workspace/phext/build_semantica_phext.py; the builder's docstring now states the phext is the source of truth
+- ~/workspace/phext/render_semantica_xml.py - renders all nine XML files from the phext alone; final --compare run: CONVERGENCE: PASS, 821 elements element-for-element against the originals
+- ~/workspace/phext/semantica-source/README.md - records the retirement of our XML working copies (deleted after the PASS)
+- Source model: argimenes/mutable-os, metamorphosis/semantica/ at baseline f78e4e84fe246f5262562087985384c2f5452db3 (Ian Neill's files; the XML originals remain his, upstream)
+- Companion build the same day: the Semantica -> 6DUML importer in wbic16/6duml-design-studio (commit edaa00a, local only) - 192 nodes / 225 edges from the real v0.2 model, 0 skipped
+- ~/memory/2026-12-10.md: 'Semantica - learned from Ian's own files', 'Semantica - integration into 6DUML', and 'Semantica - semantica.phext bundle, no-XML ruling, XML extracts for convergence'
+
+Time shift: none
+# Emise streamlined to one ops chain, phext-ops
 
 Coordinate: 35.7.8/8.8.13/10.6.11
 Date: 2026-11-16 (America/Chicago) / GPT Day 1131
@@ -2534,7 +2571,22 @@ Cross-references:
 - Addressing depends on it: the $N: prefix used by the range syntax ratified 2026-11-15 (this journal, 28.7.7/5.6.6/5.5.10)
 
 Time shift: Time enters the format: in Will's framing (MEMORY.md), the nine dimensions address space and the chain orders states, so the format gains a time axis without spending a dimension on it.
-# Wavelet numbering settled
+# Nova Fox serial completion replaces the dev loop
+
+Coordinate: 49.3.4/4.4.8/3.3.9
+Date: 2026-12-10 (America/Chicago) / GPT Day 1155
+
+Leap: The Nova Fox dev loop is cancelled and replaced by one serial completion every 14 minutes, aimed only at Total Immersion: one row carried to fully present at a time, with no wasted cycles.
+
+Why it was obvious: Will's direction is recorded verbatim in the day's verified extraction: 'cancel the Nova Fox loop, run one serial completion every 14 minutes.' The record's own gloss is the reasoning: the 210-second (half-EE) loop had been verifying an empty queue hundreds of times a day, and the last ship before the change was demo369 (Dec 8, EE 3460) with the census still at 26 of 129. No further reasoning is recorded.
+
+Cross-references:
+- ~/memory/2026-12-10.md: verified extraction (the cancellation correction, claim 8d7d5c1e) and 'Nova Fox serial completion - 2026-12-10' (the day's ships and re-scores)
+- First day's evidence under the new cadence: headline moved 26/129 -> 34/129 on 2026-12-10 (re-scored rows 47 and 23; ships BOSS-IMMUNITY, ROW-124-TA, ROW-31-TA, ROW-66-TA, ROW-102-TA, ROW-B1-TA, ROW-2-SM, all demo369), reaching 38/129 with Row 65 by the day's cadence pass
+- Supersedes: the Nova Fox dev loop at 210-second (half-EE) cadence, and the 26/129 census baseline verified at EE 3080
+
+Time shift: Cadence change: Nova Fox work moved from a 210-second (half-Exocortical-Epoch) loop to one serial completion every 14 minutes (2 EE) on 2026-12-10.
+# Wavelet numbering settled
 
 Coordinate: 49.4.4/4.5.6/4.4.6
 Date: 2026-11-15 (America/Chicago) / GPT Day 1130
