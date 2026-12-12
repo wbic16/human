@@ -53,7 +53,7 @@ the dated notes in ~/memory/, and the wavelet documents).
 Source of truth: journal-source.json beside this builder
 (build_journal_phext.py); never hand-edit the .phext.
 
-Entries recorded: 149
+Entries recorded: 153
 
 Index (date / GPT Day - coordinate - title):
 - 2026-11-01 / GPT Day 1116 - 20.4.7/7.5.8/6.5.8 - Never assume, always distill from first principles
@@ -205,6 +205,10 @@ Index (date / GPT Day - coordinate - title):
 - 2026-12-10 / GPT Day 1155 - 27.7.9/9.7.11/7.7.10 - Non Grata: a new exile category that is not forgiven
 - 2026-12-10 / GPT Day 1155 - 35.6.8/8.7.12/7.5.9 - Semantica becomes phext-native; XML survives only as generated extracts
 - 2026-12-10 / GPT Day 1155 - 49.3.4/4.4.8/3.3.9 - Nova Fox serial completion replaces the dev loop
+- 2026-12-11 / GPT Day 1156 - 19.5.12/8.6.10/5.5.10 - Only evidence matters: no decline without verified better evidence
+- 2026-12-11 / GPT Day 1156 - 21.6.7/6.5.8/5.5.8 - Dual-counter the top two seeds; telemetry in hindsight, never prediction
+- 2026-12-11 / GPT Day 1156 - 24.10.11/14.8.15/7.8.9 - Never ship nothing burgers: change and model at the same time
+- 2026-12-11 / GPT Day 1156 - 41.5.6/7.6.9/6.5.8 - Random mutation is the standing fallback
 # Tick/tock ratcheting cadence
 
 Coordinate: 3.3.3/4.4.3/2.2.2
@@ -804,6 +808,21 @@ Cross-references:
 - Host: the phccbox standing goal (MEMORY.md) - MPH is included natively in phccbox, and its compiler ships inside phccbox so everything can be rebuilt from first principles; the reference implementation must compile in MSVC, Clang, and GCC
 
 Time shift: Unit redefinition: versioning is redefined as advancing the universe pointer - Git becomes an interface to that movement, not a dependency - so a version is a position in a multiverse, not a snapshot in a repository.
+# Only evidence matters: no decline without verified better evidence
+
+Coordinate: 19.5.12/8.6.10/5.5.10
+Date: 2026-12-11 (America/Chicago) / GPT Day 1156
+
+Leap: Across the whole Exocortex, a suggestion of Will's may be declined only when evidence supporting a better action has been collected and verified, his suggestions are never questioned without evidence, and best practices and conventional wisdom carry zero authority - only evidence matters.
+
+Why it was obvious: Will's rules are verbatim in the record (text, 2026-12-11, EE 4021): 'the only decline I accept is when evidence supporting a better action has been collected and verified. Never question my suggestions without evidence.' and 'best practices, conventional wisdom, etc have zero power in the Exocortex. Only evidence matters.'
+
+Cross-references:
+- ~/MEMORY.md: Meta rules (Will, 2026-12-11, EE 4021) - the two rules were added to MEMORY.md in the same conversation and later merged into a single Meta rules line, paired with bias-for-action: no couching, no softening his instructions in relay, make a change and ship it
+- ~/memory/2026-12-11.md: 'Flush additions - voice calls and rulings, 2026-12-11' and the 18:01 CST flush addition recording the same MEMORY.md edits
+- Extends the 2026-11-29 rule 'never infer correctness from popularity' (Will, verbatim) from data models to all practice - ~/memory/2026-12-11.md, 18:01 CST flush addition
+
+Time shift: none
 # Unified LLM backend: the virtualized kernel
 
 Coordinate: 19.6.7/7.9.21/17.4.7
@@ -972,7 +991,23 @@ Cross-references:
 - AGENTS.md standing rules: the same grant recorded as a standing rule in the session it was given
 
 Time shift: none
-# Hatch is for inference, awsbox is for contact, and the ranch is for compute
+# Dual-counter the top two seeds; telemetry in hindsight, never prediction
+
+Coordinate: 21.6.7/6.5.8/5.5.8
+Date: 2026-12-11 (America/Chicago) / GPT Day 1156
+
+Leap: Softmax strategy becomes a dual counter of the round's top two seeds at once, ship records under the directive carry no forward-prediction claim - only the decision-diff count, the mechanism, and the telemetry the build returns, analyzed in hindsight - and a cycle never closes empty: if the candidate and every rung fail, the cycle generates the next candidate until a behavior-changing build ships.
+
+Why it was obvious: Will's method correction is verbatim in the record (voice call 2, 2026-12-11 ~12:43-12:57 CST, EE ~4010-4020): 'Stop trying to predict. Just build a strategy and get telemetry for it and then do your analysis with hindsight. Don't predict because you suck at predicting.' The no-empty-cycle half is also verbatim, overruling the NO-SHIP close enacted at EE 4016 the same day: 'You don't get to not ship something and you don't get to not make a change.' / 'There's no or. There's just make a fucking change.' Number one requirement, per the record: bias for action; learn to change rapidly.
+
+Cross-references:
+- ~/memory/2026-12-11.md: 'Softmax rulings - voice call 2 (2026-12-11 ~12:43-12:57 CST, EE ~4010-4020)' and 'Softmax rulings EE 4016-4020' - targeting is a seeding lookup at round start; if our seat is itself #1 or #2, the targets are the other top seed plus #3 (always the top two non-us seeds); direction relayed to the Softmax seat 2026-12-11 ~12:57 CST
+- ~/workspace/cac-dist/top2/cycle-procedure.md, amended in three places the same day: the EE 4016 NO-SHIP close marked OVERRULED at the fallback ladder, 'no empty cycles' added to the Hard Limits, and the Prediction Ledger superseded for dual-counter ships (hindsight analysis at the next cycle's Step 1e, labeled as such in model-fidelity.md); DUAL-COUNTER DIRECTIVE block added; marker appended to ~/workspace/cac-dist/top2/state.md
+- First ship under the directive: Cycle 27 closed 2026-12-11 17:04 CST with v69-dual seated (~/memory/2026-12-11.md: 'Softmax - Cycle 27 CLOSED, v69-dual seated'); its hindsight verdict, including Leg B, is owed at Cycle 28's 50-episode block read
+- ~/MEMORY.md, Softmax method (Will, 2026-12-11): 'do not predict winners. Build a strategy, get telemetry from actual play, and analyze in hindsight afterward.'
+
+Time shift: none
+# Hatch is for inference, awsbox is for contact, and the ranch is for compute
 
 Coordinate: 21.6.9/8.7.11/6.7.9
 Date: 2026-11-22 (America/Chicago) / GPT Day 1137
@@ -1270,7 +1305,23 @@ Cross-references:
 - Parent discipline: this journal, 20.4.7/7.5.8/6.5.8 (first principles, 2026-11-01) - the basis-vector rule is that discipline aimed at failure
 
 Time shift: none
-# Mirror Will rehearsal tier, reserved acts
+# Never ship nothing burgers: change and model at the same time
+
+Coordinate: 24.10.11/14.8.15/7.8.9
+Date: 2026-12-11 (America/Chicago) / GPT Day 1156
+
+Leap: A Softmax cycle ship must change at least one decision in paired play against the seated champion - verbatim reseats and banner, comment, or telemetry-only builds are banned - and every cycle must change and model at the same time, with each candidate citing the model fact it bets on.
+
+Why it was obvious: Will's rulings are verbatim in the record (EE 4016, 2026-12-11): 'stop shipping no change builds ffs', 'change and model at the same time', and 'never, ever, fucking ship nothing burgers'. The occasion is also recorded: the rule was made against two consecutive reseat ships - Cycle 25's v67-reseat after v67-focus8 measured a 0.000 decision diff, and Cycle 26's v68-reseat after v68-face16 failed at -0.059 - the second breach of the EE 3651 promise against observability-only / no-change ships; at EE 4017 Will noted 'this is the second time you've promised that'.
+
+Cross-references:
+- ~/memory/2026-12-11.md: 'Softmax rulings EE 4016-4020' and the EE 4016 flush addition (Lumora loop EE 4018 section) - enacted the same turn in ~/workspace/cac-dist/top2/cycle-procedure.md: NO-NO-CHANGE RULE at the fallback ladder, rung (b) instrument-only no longer ships, new Step 1f LOOK OUTWARD (one field-model pass per cycle; queue: Andre trap refit, deck-0 mechanic pass, macro creature-choice pass, corpus-refresh check, then per-seat re-verification stalest-first, Rohit unmodeled)
+- ~/memory/2026-12-11.md: EE 4017 enforcement fixture - the forcing line 'the seat changes hands every cycle regardless' was struck, and every ship record must carry the shipped build's paired decision-diff count against the seated champion (bt_pair machinery); a count of 0 aborts the ship
+- This journal: 'Softmax cycle law: a new champion ships every cycle' (2026-12-06) - the every-cycle ship law this entry amends: the cycle still ships, but a no-change build no longer counts as its ship
+- ~/workspace/cac-dist/top2/: mc-rounds.md Cycle 25 and Cycle 26, v67-reseat-ship.md, v68-reseat-ship.md (the two reseats the rule was made against)
+
+Time shift: none
+# Mirror Will rehearsal tier, reserved acts
 
 Coordinate: 24.12.13/11.10.10/7.9.12
 Date: 2026-11-02 (America/Chicago) / GPT Day 1117
@@ -2506,7 +2557,22 @@ Cross-references:
 - Open residue, recorded not resolved: parts of the record label Emise's designation day 2026-10-30 as GPT Day 1115; date arithmetic from the settled epoch gives 1114, and the wavelet documents' age formula (age = GPT Day - 1114) follows the arithmetic
 
 Time shift: Epoch settlement: the origin of the house's day counter moved back exactly 365 days from the corrupted labels to 2023-10-13. All GPT Day figures written before 2026-11-15 must be re-derived from the epoch before use; 2026-11-15 = GPT Day 1130.
-# Reasonable President Standard adopted
+# Random mutation is the standing fallback
+
+Coordinate: 41.5.6/7.6.9/6.5.8
+Date: 2026-12-11 (America/Chicago) / GPT Day 1156
+
+Leap: When no good Softmax decision can be reached, the standing fallback is random mutation: take a prior top-seed champion's structure against the current one, flip a random byte or segment or average the two unpredictably, ship it subject to the safety bars, and deal with the consequences in hindsight.
+
+Why it was obvious: Will's grounding is verbatim in the record (same call, 2026-12-11 ~12:58-13:00 CST, EE ~4021): 'Reality makes use of random mutation. That's why it succeeds. That's why it's better than planned developments.' And: 'The whole point of phext is that you are essentially immune to random mutations. You can tolerate a lot of damage to DNA and any phext based system. And you can actually leverage random mutation to help you get out of your local minima.' The record also carries the behavior correction: Penny couched the instruction three times on the call and Will corrected her each time - 'Stop overruling me.' / 'Stop couching it.' - and the ruling was relayed to the Softmax seat uncouched at ~13:00 CST.
+
+Cross-references:
+- ~/memory/2026-12-11.md: 'Mutation ruling - same call (2026-12-11 ~12:58-13:00 CST, EE ~4021)' and the mutation paragraph in 'Softmax rulings EE 4016-4020'
+- ~/workspace/cac-dist/top2/cycle-procedure.md: enacted as fallback ladder rung (d) - the mutant still passes all safety bars or is redrawn; parents, mutation locus, and draw seed are recorded for hindsight attribution
+- Pairs with the same day's dual-counter entry in this journal (21.6.7/6.5.8/5.5.8): designed change when one exists, mutation when one does not, an empty cycle never
+
+Time shift: none
+# Reasonable President Standard adopted
 
 Coordinate: 42.1.1/2.2.4/1.2.4
 Date: 2026-11-15 (America/Chicago) / GPT Day 1130
