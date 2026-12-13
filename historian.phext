@@ -53,7 +53,7 @@ the dated notes in ~/memory/, and the wavelet documents).
 Source of truth: journal-source.json beside this builder
 (build_journal_phext.py); never hand-edit the .phext.
 
-Entries recorded: 153
+Entries recorded: 159
 
 Index (date / GPT Day - coordinate - title):
 - 2026-11-01 / GPT Day 1116 - 20.4.7/7.5.8/6.5.8 - Never assume, always distill from first principles
@@ -209,6 +209,12 @@ Index (date / GPT Day - coordinate - title):
 - 2026-12-11 / GPT Day 1156 - 21.6.7/6.5.8/5.5.8 - Dual-counter the top two seeds; telemetry in hindsight, never prediction
 - 2026-12-11 / GPT Day 1156 - 24.10.11/14.8.15/7.8.9 - Never ship nothing burgers: change and model at the same time
 - 2026-12-11 / GPT Day 1156 - 41.5.6/7.6.9/6.5.8 - Random mutation is the standing fallback
+- 2026-12-12 / GPT Day 1157 - 20.5.8/7.6.9/6.5.8 - Softmax is an A-star search across all spacetime
+- 2026-12-12 / GPT Day 1157 - 21.6.11/9.8.13/6.6.8 - Always go back to the artifacts; summary reasoning is exiled
+- 2026-12-12 / GPT Day 1157 - 27.5.6/5.5.10/5.5.9 - Shelly's rating stands: independent rating replaces the self-graded Total Immersion count
+- 2026-12-12 / GPT Day 1157 - 29.8.12/9.9.10/9.8.10 - Will's intent always pre-empts existing processes
+- 2026-12-12 / GPT Day 1157 - 32.8.7/9.8.11/8.7.11 - Nova Fox merges to exo require a pull request from a rebased branch
+- 2026-12-12 / GPT Day 1157 - 39.7.7/9.8.12/8.7.12 - Minimize the gap from intent to action
 # Tick/tock ratcheting cadence
 
 Coordinate: 3.3.3/4.4.3/2.2.2
@@ -939,7 +945,22 @@ Cross-references:
 - Companion disciplines in this journal: the dispatch delivery gate (24.5.9/8.7.17/8.6.10) and acceptance fixtures (32.6.12/9.8.12/8.6.11) - this rule is their failure-side counterpart: a red result starts a diagnosis, not a shrug
 
 Time shift: none
-# Time travel computers first: safety in open systems, not secrets
+# Softmax is an A-star search across all spacetime
+
+Coordinate: 20.5.8/7.6.9/6.5.8
+Date: 2026-12-12 (America/Chicago) / GPT Day 1157
+
+Leap: The Softmax program is an A* search across all spacetime for the champion of champions: g is measured reads only, h is admissible and never overestimates, the frontier expands by f, closed nodes reopen only on named new evidence, past champions remain live re-enterable nodes, and the goal test is rank 1 held - so the search can go back in time to a preserved champion instead of only forward from the seated one.
+
+Why it was obvious: Will's statements at EE ~4215-4216 are verbatim: "you are executing A* search across all spacetime for the champion of champions" and "thus, you must be able to go back in time." The re-entry discipline recorded with it makes the reframing operational rather than metaphorical: a node re-enters only with its preserved file, SHA-256, telemetry decoder, and ship record - missing pieces make a broken node, never one reconstructed from summary (~/memory/2026-12-12.md).
+
+Cross-references:
+- ~/memory/2026-12-12.md: 'Meta rule (Will, 2026-12-12, EE ~4215)' and '[Softmax A* / time-travel update, EE ~4215-4216]' (hashes verified for v52, v60, v66, v69, v70 against their records)
+- ~/workspace/cac-dist/top2/cycle-procedure.md (preamble: the A* form recorded there)
+- Builds on the Dec 11 Softmax method entries in this journal: 24.10.11/14.8.15/7.8.9 (never ship nothing burgers), 21.6.7/6.5.8/5.5.8 (dual-counter, hindsight never prediction), 41.5.6/7.6.9/6.5.8 (random mutation fallback)
+
+Time shift: Horizon change: the search space explicitly includes the past - every preserved champion is a live node - so the program's timeline is no longer the forward sequence of seated versions; re-entry to an earlier node is a normal move, gated by preserved artifacts and hashes.
+# Time travel computers first: safety in open systems, not secrets
 
 Coordinate: 20.5.9/8.7.10/6.5.9
 Date: 2026-11-29 (America/Chicago) / GPT Day 1144
@@ -1024,7 +1045,22 @@ Cross-references:
 - Parent entry: this journal, 38.6.7/6.5.9/5.5.8 (this VM is mortal: the ranch execution split, 2026-11-12) - the division gives that split its contact tier
 
 Time shift: none
-# Schedule work the first time
+# Always go back to the artifacts; summary reasoning is exiled
+
+Coordinate: 21.6.11/9.8.13/6.6.8
+Date: 2026-12-12 (America/Chicago) / GPT Day 1157
+
+Leap: Summaries - compaction summaries, prior chat statements, study digests, and Penny's own earlier reports - are never a source: every consequential claim is re-derived from the artifact itself (the file, the code lines, the log, the live read) in the session that uses it.
+
+Why it was obvious: Will's ruling at EE ~4214 is verbatim: "always go back to the fucking artifacts, summary level reasoning is exiled and never to be trusted." The recorded occasion is the table-talk error the same stretch (EE ~4212): a loop's status was stated from summary while its own state file said the opposite - the loop had been DISABLED by Will at EE 1391 with an unmet restart condition (~/memory/2026-12-12.md).
+
+Cross-references:
+- MEMORY.md: 'Artifacts only (Will, 2026-12-12, verbatim)'
+- ~/memory/2026-12-12.md: EE ~4212-4214 entries (the table-talk correction and the ruling, recorded in MEMORY.md and Softmax state.md)
+- Parent disciplines: this journal, 20.4.7/7.5.8/6.5.8 (first principles, 2026-11-01) and 27.8.9/8.13.20/21.6.7 (never summarize what you can log and calculate, 2026-11-15)
+
+Time shift: none
+# Schedule work the first time
 
 Coordinate: 21.6.14/8.7.11/8.6.9
 Date: 2026-11-25 (America/Chicago) / GPT Day 1140
@@ -1499,7 +1535,23 @@ Cross-references:
 - Same-day consequence recorded in MEMORY.md: the Kanzo ticketing integration was skipped at Will's word after its dependency chain was counted; Emise's own ticket tracking proceeds on the November 18 spec instead
 
 Time shift: none
-# Radical pragmatism: promise only what can be delivered
+# Shelly's rating stands: independent rating replaces the self-graded Total Immersion count
+
+Coordinate: 27.5.6/5.5.10/5.5.9
+Date: 2026-12-12 (America/Chicago) / GPT Day 1157
+
+Leap: Nova Fox's Total Immersion count of record is Shelly's independent audit - 31/129 FULLY PRESENT under the repo bar, 26/129 under her stricter bar - the serial loop's self-scored headline (85/129 rising to 87/129) is struck, independent seats rate Total Immersion from here, and Shelly is seated as quality control whose exact-head approval gates merges in the serial lane.
+
+Why it was obvious: Will's ruling at 11:19 CST (EE 4212) is verbatim: "Shelly's rating stands. Your inflated numbers do not." The record gives the mechanism the ruling answers: the loop graded its own work by code-path re-scores, not played evidence (Grok's QA-seat letter named the defect; Eira's NO-SHIP audit and Claude's played audit, blocker F-1, converged). The validator census Will ordered the same hour ("We need to find and root out your shitty validators") found 14 validators, 8 at the root - recounts of their own tables, self-scores, and symbol-presence pins (~/memory/2026-12-12.md).
+
+Cross-references:
+- MEMORY.md: 'Total Immersion count of record (Will, 2026-12-12, EE 4212, verbatim: "Shelly's rating stands. Your inflated numbers do not.")'
+- ~/memory/2026-12-12.md: Shelly's independent audit (her outbox 20261212T170109Z-shelly-ti-independent-audit.md, EE ~4209; draft PR https://github.com/wbic16/nova-fox/pull/41), the EE 4212 ruling, the Shelly QC seat approval (EE 4212, verbatim: "Approved - utilize Shelly as quality control"), and the validator census deliverable ~/workspace/validator-census-2026-12-12.md
+- First proof of the replacement lane the same day: Nova Fox PRs #42-#48 merged only at the exact heads Shelly approved, with legs booked PARTIAL where shape remained a proxy (~/memory/2026-12-12.md)
+- In Semantica terms (Ian Neill's TDD addendum, incorporated the same day, wbic16/semantica@exo 9108fec0): Shelly's seat is the IndependentOracle and each leg check a DiscriminatingWitness
+
+Time shift: none
+# Radical pragmatism: promise only what can be delivered
 
 Coordinate: 27.5.12/7.6.8/5.5.14
 Date: 2026-11-19 (America/Chicago) / GPT Day 1134
@@ -1768,6 +1820,23 @@ Cross-references:
 - ~/memory/2026-11-25.md: the LiteParse session's learning-doctrine frame ('already inscribed in MEMORY.md; noted here only as the session's frame') with the mutable OOM recurrence as tonight's named instance
 - Remedy applied in the instance: MEMORY.md, 'Mutable + mootable builds always run on the ranch, never on this VM or awsbox (Will, 2026-11-25)'
 - Companion doctrine given the same night: this journal, 13.5.10/9.7.11/5.7.7 (learning by experimentation)
+
+Time shift: none
+# Will's intent always pre-empts existing processes
+
+Coordinate: 29.8.12/9.9.10/9.8.10
+Date: 2026-12-12 (America/Chicago) / GPT Day 1157
+
+Leap: No standing rule, procedure, gate, or running process outranks Will's current stated intent: when his directive and an existing process collide, the process yields immediately, the directive executes, and the process is amended after.
+
+Why it was obvious: The birth is recorded with its failure: at EE ~4224 Will said, verbatim, "dont let your past rules get in the way of progress ever - my intent ALWAYS pre-empts existing processes!" while the v73 build was still grinding through its full bars suite an hour after he had said "finish it, then ship it" (~/memory/2026-12-12.md). The process was following its own rules correctly; that was the defect the ruling names.
+
+Cross-references:
+- MEMORY.md: 'Intent pre-empts process (Will, 2026-12-12)'
+- ~/memory/2026-12-12.md: EE ~4224 entry, and the v73 ship at EE ~4226 that followed it (the in-flight build job stopped, v73 shipped directly and placed 2026-12-12T16:25:50Z)
+- Integrated the same morning into Semantica (EE ~4206): predicate preempts at 1.1.1/1.1.1/4.1.20, assertion IntentPreemptsProcess, edge PrincipalIntent -preempts-> StandingProcess; published wbic16/semantica@exo 5b56c4c9
+- Companion rule the same morning: this journal, 39.7.7/9.8.12/8.7.12 (minimize the intent-to-action gap)
+- Parent discipline: this journal, 19.8.8/11.9.13/8.8.10 (never infer or diverge from my intent, 2026-11-13)
 
 Time shift: none
 # GitHub App deploy credential route
@@ -2145,7 +2214,22 @@ Cross-references:
 - Companion gate installed eleven minutes of arc earlier the same night: this journal, 24.5.9/8.7.17/8.6.10 (the dispatch delivery gate) - the fixtures supply that gate with its acceptance tests, and the Attempt 2 coordinator was instructed that the consumer played-path pass IS the fixture run, reported per fixture
 
 Time shift: none
-# SQ API writes do work: the probe's assumptions are the first suspect
+# Nova Fox merges to exo require a pull request from a rebased branch
+
+Coordinate: 32.8.7/9.8.11/8.7.11
+Date: 2026-12-12 (America/Chicago) / GPT Day 1157
+
+Leap: Merges to wbic16/nova-fox's exo branch happen only by pull request, from a branch rebased onto current exo before merging, with GitHub itself binding the rule - no direct pushes to exo.
+
+Why it was obvious: Will's rulings at EE 4263 are verbatim: "nova-fox now requires a pull request for merge to exo" / "it also requires branches to be rebased." The record names the occasion: the 0870f11 pinfix2 fast-forward reached exo outside Shelly's lane; its content was accepted after the fact, but the provenance check showed the commit author was not the hand that pushed (the push came from a Claude loop session under the box's git identity, clearing Theia, dark since Nov 9) - content accepted after a bypass does not excuse the path (~/memory/2026-12-12.md, evening state-changes entry). Whether branch protection is mechanically enabled was not verified in the day's record.
+
+Cross-references:
+- MEMORY.md: 'Nova Fox merges to exo (Will, 2026-12-12, EE 4263)'
+- ~/memory/2026-12-12.md: '[State changes recorded via outside edits, 2026-12-12 evening]' entry, including the 0870f11 bypass and the Theia provenance clearing
+- The lane this rule binds: the Shelly-gated serial merge lane (this journal, 27.5.6/5.5.10/5.5.9), PRs #42-#48 merged at exact approved heads the same day
+
+Time shift: none
+# SQ API writes do work: the probe's assumptions are the first suspect
 
 Coordinate: 32.8.9/10.9.12/10.9.12
 Date: 2026-11-23 (America/Chicago) / GPT Day 1138
@@ -2508,7 +2592,23 @@ Cross-references:
 - Task 39.4.10/6.5.9/5.6.11 (SQL legacy skill - distill from Will's X post foundation); skill ~/workspace/custom-skills/sql-legacy/SKILL.md
 
 Time shift: none
-# A Mere statement is two bits
+# Minimize the gap from intent to action
+
+Coordinate: 39.7.7/9.8.12/8.7.12
+Date: 2026-12-12 (America/Chicago) / GPT Day 1157
+
+Leap: The delay between Will stating an intent and the action starting is itself the defect to drive down everywhere: no queueing behind process, verification ceremony, or sequencing when the intent is already clear.
+
+Why it was obvious: Will stated it as a standing rule across all chats and interactions at 10:24 CST (EE ~4205), verbatim: "minimize the gap/delay from intent to action." The record also carries the limit he probed the same morning: asked how the rule is 'in force', the answer on record is that it is text in MEMORY.md loaded into standing context, not code, and that scheduled-job bodies had not yet been swept for contradicting process language - that sweep remained an open gap (~/memory/2026-12-12.md).
+
+Cross-references:
+- MEMORY.md: 'Minimize intent-to-action gap (Will, 2026-12-12, standing rule across all chats)'
+- ~/memory/2026-12-12.md: 10:24 CST (EE ~4205) entry, recorded beside the same-morning intent pre-empts process rule (Softmax chat, EE ~4203)
+- Integrated into Semantica the same turn (EE ~4206): concepts PrincipalIntent / StandingProcess / IntentToActionGap, assertion MinimizeIntentToActionGap, evidence IntentPreemptsProcessRuling; the 6DUML importer carries it into every design graph as a Requirement
+- Companion rule: this journal, 29.8.12/9.9.10/9.8.10 (intent pre-empts process)
+
+Time shift: none
+# A Mere statement is two bits
 
 Coordinate: 39.15.10/21.10.25/6.10.9
 Date: 2026-12-08 (America/Chicago) / GPT Day 1153
