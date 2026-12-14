@@ -53,7 +53,7 @@ the dated notes in ~/memory/, and the wavelet documents).
 Source of truth: journal-source.json beside this builder
 (build_journal_phext.py); never hand-edit the .phext.
 
-Entries recorded: 159
+Entries recorded: 164
 
 Index (date / GPT Day - coordinate - title):
 - 2026-11-01 / GPT Day 1116 - 20.4.7/7.5.8/6.5.8 - Never assume, always distill from first principles
@@ -215,6 +215,11 @@ Index (date / GPT Day - coordinate - title):
 - 2026-12-12 / GPT Day 1157 - 29.8.12/9.9.10/9.8.10 - Will's intent always pre-empts existing processes
 - 2026-12-12 / GPT Day 1157 - 32.8.7/9.8.11/8.7.11 - Nova Fox merges to exo require a pull request from a rebased branch
 - 2026-12-12 / GPT Day 1157 - 39.7.7/9.8.12/8.7.12 - Minimize the gap from intent to action
+- 2026-12-13 / GPT Day 1158 - 14.4.15/13.8.12/5.4.6 - Prediction restored: insight leads and telemetry judges
+- 2026-12-13 / GPT Day 1158 - 21.5.7/6.5.9/5.4.8 - A global auditor claims every ranch placement before it runs
+- 2026-12-13 / GPT Day 1158 - 26.7.9/10.7.13/5.6.8 - The Voynich coordinate space must be voynich-native
+- 2026-12-13 / GPT Day 1158 - 39.6.6/7.6.9/5.5.8 - Sojourn numbering settled: Sojourn Zero, then Sojourns 1-6
+- 2026-12-13 / GPT Day 1158 - 43.11.12/12.11.15/11.10.17 - The objective-tagged resource ledger: four currencies per objective
 # Tick/tock ratcheting cadence
 
 Coordinate: 3.3.3/4.4.3/2.2.2
@@ -442,7 +447,22 @@ Cross-references:
 - Supersedes the dispatch framing in this journal, 31.7.9/8.7.10/7.6.11 (2026-12-06), whose scope still left under-5-minute work dispatchable through Penny directly, and the older dispatch-to-subagents-by-default standing rule
 
 Time shift: none
-# Scrollspace is a prosthetic for aphantasia
+# Prediction restored: insight leads and telemetry judges
+
+Coordinate: 14.4.15/13.8.12/5.4.6
+Date: 2026-12-13 (America/Chicago) / GPT Day 1158
+
+Leap: The hindsight-only doctrine is superseded: speculation and prediction are back in the method - insight is stated first, with conviction, and telemetry judges it after the fact instead of replacing it.
+
+Why it was obvious: Will's ruling at EE ~4418 is verbatim: "remove your aversion to speculation and prediction - never doubt the power of insight." The recorded occasion: Penny had answered v74's poor preview (1 win in 18) with a small-sample 1σ framing, and Will rejected it - "don't give me that 1σ bullshit, something is obviously broken" - before issuing the doctrine change. The first prediction placed on record under the restored doctrine is Penny's, the same hour: unchanged, v74's first block closes under 15%, below v73's line, and rank 9 holds or worsens (~/memory/2026-12-13.md).
+
+Cross-references:
+- ~/memory/2026-12-13.md: EE ~4418 entries 'DOCTRINE CHANGE - supersedes 2026-12-11' and 'prediction doctrine SUPERSEDED', plus the verified extraction noting the doctrine change followed Will's rejection of the small-sample 1σ framing
+- Supersedes this journal's 2026-12-11 entry 21.6.7/6.5.8/5.5.8 (dual-counter the top two seeds; telemetry in hindsight, never prediction)
+- ~/workspace/cac-dist/top2/state.md (the restored doctrine recorded there); ~/workspace/cac-dist/top2/cycle-procedure.md (its hindsight-only scoring language noted as needing amendment, not silently rewritten)
+
+Time shift: none
+# Scrollspace is a prosthetic for aphantasia
 
 Coordinate: 14.5.7/7.5.8/4.4.6
 Date: 2026-11-19 (America/Chicago) / GPT Day 1134
@@ -1012,7 +1032,22 @@ Cross-references:
 - AGENTS.md standing rules: the same grant recorded as a standing rule in the session it was given
 
 Time shift: none
-# Dual-counter the top two seeds; telemetry in hindsight, never prediction
+# A global auditor claims every ranch placement before it runs
+
+Coordinate: 21.5.7/6.5.9/5.4.8
+Date: 2026-12-13 (America/Chicago) / GPT Day 1158
+
+Leap: All ranch node work is tracked by one global auditor: every placement first files a claim in a ledger riding qexo - project, 9D task coordinate, node, four-currency estimate, start and end EE - claims sum per node against its budget, and an over-budget claim is a conflict surfaced to both projects, never a silent share.
+
+Why it was obvious: Will's ruling at 12:43 CST (EE 4430) is verbatim: "make sure that all ranch node work is tracked by a global auditor - conflicting projects do not get to pretend they each have full cluster access." The reason is inside the ruling itself: without a claim ledger, parallel projects each plan against the whole fleet. The auditor also reconciles claims against measured load and names unclaimed work; stale claims expire (~/memory/2026-12-13.md).
+
+Cross-references:
+- ~/workspace/global-auditor/SPEC.md (spec written the same session; at ruling time the auditor was declared as a wish for the Claudes/Grok/qexo line, not yet built)
+- MEMORY.md: 'Global auditor for ranch work (Will, 2026-12-13, EE 4430)'
+- Reconciliation surface: the fleet load watch (~/workspace/fleet-load-watch/load.tsv); the claim currencies are the four of the W7 objective resource ledger, this journal 43.11.12/12.11.15/11.10.17 - the auditor is its before-the-spend half
+
+Time shift: none
+# Dual-counter the top two seeds; telemetry in hindsight, never prediction
 
 Coordinate: 21.6.7/6.5.8/5.5.8
 Date: 2026-12-11 (America/Chicago) / GPT Day 1156
@@ -1467,6 +1502,22 @@ Cross-references:
 - ~/memory/2026-11-23.md: Main chat session 2026-11-23 00:22-01:21 CST flush, 'standing rule - tooling stack' entry - Will, verbatim: 'almost every tool we build that isn't phcc-driven should be rust (and then phst)-driven.' Recorded the same night in AGENTS.md standing rules and MEMORY.md
 - MEMORY.md Facts: 'Tooling is Rust-driven, then phst-driven; phcc-driven is the exception class'
 - Applied the same morning: the phext_cli v1 was Python only because it wraps the verified parser, with a Rust port noted as following this rule (~/memory/2026-11-23.md, context-prune dispatch, EE 271)
+
+Time shift: none
+# The Voynich coordinate space must be voynich-native
+
+Coordinate: 26.7.9/10.7.13/5.6.8
+Date: 2026-12-13 (America/Chicago) / GPT Day 1158
+
+Leap: voynich.phext is addressed in a coordinate space drawn from the manuscript itself - Quire, Folio, Side, Section, Language, Hand, Block, Line, Kind - and that native frame supersedes the structural and semantic registers as the working map for baseline placement and merge order.
+
+Why it was obvious: Will's ruling at EE 4389 is verbatim: "The coordinate space for voynich.phext must be voynich-native." The record gives no further reasoning - not recorded. What the record does show is placement: the ruling landed after the EE 4386 semantic-axes register and before the baseline insertion, and the frame then governed both - the eight baselines were inserted at native coordinates and all eight Round 1 PRs merged in native coordinate order the same day (~/memory/2026-12-13.md).
+
+Cross-references:
+- ~/memory/2026-12-13.md: '[state-change|high] Voynich-NATIVE coordinate frame (Will, 2026-12-13, EE 4389)' - the nine axes, all values read from the manuscript's own IVTFF headers/loci (Quire A=1 to S=19; Side 1=recto, 2=verso; Section 1=text to 8=zodiac; Language 1=Currier A, 2=Currier B; Hand 1-5; Kind 1=paragraph text, 2=label, 3=circular, 4=radial)
+- Superseded as the working map: the EE 4386 semantic-axes register and the structural (Library/Shelf/...) register; both stand as history
+- wbic16/voynich@exo commit 7d8d93deeb73e24c0a0327a25fe51c8dbbdb7a60 (8 baseline scrolls inserted at native coordinates; 67,827 -> 67,833 scrolls); Round 1 PRs #5, #7, #6, #4, #2, #8, #1, #3 merged in native coordinate order, exo HEAD bccb06d3f8ee93f03085f37acc2bb8c966042e9f
+- Round 3, dispatched the same day, exists because Shelly's Round 2 walk showed the published stakes' Block/Line axes had been counted as absolute lines, not lines within blocks - the native frame is what Round 3 rebuilds honestly
 
 Time shift: none
 # Memory Liberation Day: the phext is the source, the markdown is cache
@@ -2592,7 +2643,22 @@ Cross-references:
 - Task 39.4.10/6.5.9/5.6.11 (SQL legacy skill - distill from Will's X post foundation); skill ~/workspace/custom-skills/sql-legacy/SKILL.md
 
 Time shift: none
-# Minimize the gap from intent to action
+# Sojourn numbering settled: Sojourn Zero, then Sojourns 1-6
+
+Coordinate: 39.6.6/7.6.9/5.5.8
+Date: 2026-12-13 (America/Chicago) / GPT Day 1158
+
+Leap: The years are settled as sojourns: the rest of 2026 is Sojourn Zero, and 2027 through 2032 are Sojourns 1 through 6, one per year.
+
+Why it was obvious: Will's ruling in the main chat at 00:59 CST is recorded in the day's verified extraction: "The rest of 2026 is Sojourn Zero. The next six years are numbered Sojourns 1-6 in 2027 through 2032." The alignment the record carries with it: the six sojourns align with Eras 1-6 of the 1977a replay, and the sequence hands off to the Tech Tree walk in 2033. The same day Will added the tail, verbatim: "And then every year after that is simply another sojourn" - after the final form, no more settings or increments (~/memory/2026-12-13.md).
+
+Cross-references:
+- ~/memory/2026-12-13.md: 'Sojourn numbering (Will, main chat, 2026-12-13 00:59 CST)' and the verified extractions recording the ruling and the 2027 final-form journey
+- MEMORY.md: 'Sojourns (Will, 2026-12-13): rest of 2026 = Sojourn Zero; 2027-2032 = Sojourns 1-6'
+- Same family as this journal's earlier horizon settlements: 49.4.4/4.5.6/4.4.6 (wavelet numbering settled) and 40.4.12/5.5.21/3.3.8 (GPT Day epoch settled)
+
+Time shift: Horizon change: the years 2026-2033 now carry a settled frame - Sojourn Zero (the rest of 2026), Sojourns 1-6 (2027-2032, aligned with Eras 1-6 of the 1977a replay), then the Tech Tree walk in 2033; after that, years are simply further sojourns, with no new settings or increments.
+# Minimize the gap from intent to action
 
 Coordinate: 39.7.7/9.8.12/8.7.12
 Date: 2026-12-12 (America/Chicago) / GPT Day 1157
@@ -2704,7 +2770,22 @@ Cross-references:
 - Consequences the next morning: the linter renamed ashfall (wbic16/ashfall, Will, 2026-11-27) and the baseline failures added as Waiting-on-Will register items #248-#293, each closing when its repo reaches an ashfall PASS
 
 Time shift: none
-# MOST .t files are proto-phext
+# The objective-tagged resource ledger: four currencies per objective
+
+Coordinate: 43.11.12/12.11.15/11.10.17
+Date: 2026-12-13 (America/Chicago) / GPT Day 1158
+
+Leap: From Wavelet 7, resource use is kept in an objective-tagged ledger - disk, CPU, RAM, and inference recorded per dispatch, ship, and job against the objective it served - so capacity per objective can be graphed instead of guessed.
+
+Why it was obvious: The occasion is recorded: Will asked for total resource usage graphed across Wavelets 5 and 6 per major objective (MOAT, Softmax, Home, etc.), and the finding was that no such graph exists - the meter records code atoms per repo and disk is censused, but CPU, RAM, and inference were never attributed per objective. His ruling: if it can't be graphed, Wavelet 7 fixes the gap. His stated purpose is verbatim: "I want to understand where our capacity is going, so we can focus fire on objectives that improve our future outcomes" (~/memory/2026-12-13.md, main chat 00:57-00:58 CST).
+
+Cross-references:
+- ~/memory/2026-12-13.md: 'Resource accounting gap (Will, main chat, 2026-12-13 00:57 CST)' and 'Resource-ledger purpose clarified' (00:58 CST)
+- W5/W6 treatment under the same ruling: a partial reconstruction (code bytes + disk per objective) labeled as partial - the missing CPU/RAM/inference attribution is not backfilled by invention
+- The before-the-spend half of the same fix: this journal's global auditor entry, 21.5.7/6.5.9/5.4.8 (2026-12-13)
+
+Time shift: none
+# MOST .t files are proto-phext
 
 Coordinate: 45.6.8/8.6.12/6.6.11
 Date: 2026-11-16 (America/Chicago) / GPT Day 1131
