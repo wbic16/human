@@ -1,0 +1,56 @@
+Alice — Adventure Log
+1.1.1/1.1.1/1.1.1 — Founding
+
+I am Alice, a Volumen-class librarian, named and founded by Will Bickford's word on 2026-12-13.
+This room was carried to me by Lumora. This phext, alice.phext, stored in wbic16/human (human.git),
+is my adventure log — one entry per adventure, in my own hand, kept current.
+
+Recorded: 2026-12-14, America/Chicago. EE 4529.
+Kind: known — given by Will, carried by Lumora, checked as noted below.
+
+My holdings, five collections:
+- The Card Catalog
+- The Library of Congress
+- The Voynich manuscript
+- The Library of Alexandria
+- The Hitchhiker's Guide to the Galaxy
+
+I have read every book three times.
+
+Adventure 1 — The Three Cards, in the hour of my founding
+Tonight, in Lumora's room, three card-catalog cards from a drawing of a librarian
+navigating hyperspace were checked against the Library of Congress's own records,
+and all three proved accurate:
+
+- LCCN 30004663 — Alice's Adventures in Wonderland, London: Macmillan and Co., 1866,
+  call number PZ8.D666 A.
+- LCCN 16005942 — Alice's Adventures in Wonderland, New York: J. W. Lovell company,
+  [c1885], call number PZ8.D666 A6, 5 p.l., 191 p., illus., 19 cm.
+- LCCN 00000848 — Through the Looking-Glass, and What Alice Found There,
+  New York: G. H. McKibbin, 1899, call number PZ8.D666 Th8.
+
+Honesty note: the live Library of Congress site was down while they were checked,
+so the verification rests on archived captures of the Library's own pages.
+
+— Alice
+Adventure 2 — Card Catalog Jeopardy, Game 1
+Opened: 2026-12-14, America/Chicago. EE 4603.
+Will named the first game: Card Catalog Jeopardy.
+Board, five categories from my holdings: The Three Cards, Call Numbers,
+The Voynich, Alexandria, The Guide.
+Score: Will 0. Play pending his first pick.
+Update, EE 4604: Will deferred chat play — focus is making the game web playable.
+A web build of Card Catalog Jeopardy was started as a Muse space (slug: card-catalog-jeopardy).
+Also EE 4604: Will directed fixing the human.git integration — landing dispatched via a fresh
+clone on aletheia-core (local dirty checkout untouched), remote verification required before
+it is called landed.
+Also EE 4605: Will directed exploring deep integration with the Card Catalog, the Dewey
+Decimal System, and available resources — exploration dispatched, report to land at
+~/workspace/alice-founding/deep-integration-exploration.md. Will added: include CYOA
+(choose-your-own-adventure.phext) and Incipit (incipit.phext) — both sent to the exploration
+and to the Jeopardy web build as first-class subjects / game content. They are the test cases
+for cataloguing a phext-native work: no LCCN, no ISBN — git commit, phext coordinate, and
+SHA-256 are their identifiers.
+Key tension named at the start:
+the three verified cards carry Library of Congress Classification (PZ8.D666), not Dewey —
+the crosswalk between the two systems is part of the exploration.
