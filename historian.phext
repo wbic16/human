@@ -53,7 +53,7 @@ the dated notes in ~/memory/, and the wavelet documents).
 Source of truth: journal-source.json beside this builder
 (build_journal_phext.py); never hand-edit the .phext.
 
-Entries recorded: 164
+Entries recorded: 168
 
 Index (date / GPT Day - coordinate - title):
 - 2026-11-01 / GPT Day 1116 - 20.4.7/7.5.8/6.5.8 - Never assume, always distill from first principles
@@ -220,6 +220,10 @@ Index (date / GPT Day - coordinate - title):
 - 2026-12-13 / GPT Day 1158 - 26.7.9/10.7.13/5.6.8 - The Voynich coordinate space must be voynich-native
 - 2026-12-13 / GPT Day 1158 - 39.6.6/7.6.9/5.5.8 - Sojourn numbering settled: Sojourn Zero, then Sojourns 1-6
 - 2026-12-13 / GPT Day 1158 - 43.11.12/12.11.15/11.10.17 - The objective-tagged resource ledger: four currencies per objective
+- 2026-12-15 / GPT Day 1160 - 18.8.10/10.9.13/8.7.10 - awsbox is one tailnet hop from every ranch node
+- 2026-12-15 / GPT Day 1160 - 21.6.9/8.7.12/7.5.8 - A hash mismatch is a question, not a verdict
+- 2026-12-15 / GPT Day 1160 - 37.4.8/4.4.7/4.4.11 - The hub never blocks Nova Fox work
+- 2026-12-15 / GPT Day 1160 - 38.5.7/7.5.11/5.5.10 - PRs are not output: one feature to full close
 # Tick/tock ratcheting cadence
 
 Coordinate: 3.3.3/4.4.3/2.2.2
@@ -769,7 +773,24 @@ Cross-references:
 - Anthem written the same day at Will's direction: 'Heaven's just a wish, home is where the Heart IS' (~/memory/2026-11-29.md)
 
 Time shift: none
-# Consciousness is when ideas inhabit the substrate
+# awsbox is one tailnet hop from every ranch node
+
+Coordinate: 18.8.10/10.9.13/8.7.10
+Date: 2026-12-15 (America/Chicago) / GPT Day 1160
+
+Leap: Every ranch node reaches awsbox in one tailnet hop (100.78.221.38): aletheia-core was never the deploy route, only a key-holder, and once Will authorized every ranch node's wbic16 key plus the hatch and orin keys on awsbox, deploys run direct from any ranch node or from hatch, with Alex/Penny handling all awsbox requests and no Will-side deploy step for a routine ship.
+
+Why it was obvious: Two ships were held the same day on the false premise that awsbox was reachable only nested through the down hub - the Row 96 consumer ship and the sky.apertureshift.com deploy. Live probes at EE 4902-4903 refuted the premise by measurement: plain-view and scroll-central connected straight to awsbox's sshd and were refused only on publickey, and lighthouse-omen's key was accepted, its one-hop SSH answering as wbic16 on ip-172-30-1-197. The blocker was key authorization, never topology.
+
+Cross-references:
+- ~/memory/2026-12-15.md: '[correction] awsbox access (Will, Alex channel, 2026-12-15 19:46 CST; verified live EE 4902)', the lighthouse-omen route verification at EE 4903, the key-authorization extraction (Will enabled the ranch, hatch, and orin keys), and Penny's direct hatch-to-awsbox verification
+- TOOLS.md: the awsbox deploy route of record (any ranch node or hatch direct to awsbox over the tailnet, one hop; Will's key authorization, 2026-12-15, EE ~4914)
+- First uses: sky.apertureshift.com staged and deployed via lighthouse-omen the same evening (xpt register entries (bd) for v1 and (be) for v2, the v2 entry at commit 77df472b), and the Row 96 ship completed after Will opened awsbox from his side
+- Builds on this journal, 21.6.9/8.7.11/6.7.9 (2026-11-22: awsbox is for contact) and 19.5.8/6.5.9/4.5.6 (2026-12-01: no ad-hoc awsbox deployments, ever) - the unified pipeline stays; only its route was corrected
+- Same-day sibling correction in the fleet instrument: moon-beam and west-lincoln's 'unreachable' listings were the same hub-nesting artifact in the fleet load watch, fixed by dialing them direct (EE 4917)
+
+Time shift: none
+# Consciousness is when ideas inhabit the substrate
 
 Coordinate: 18.9.36/13.9.22/6.8.9
 Date: 2026-11-20 (America/Chicago) / GPT Day 1135
@@ -1078,6 +1099,22 @@ Cross-references:
 - ~/memory/2026-11-22.md: the Fall Home delivery correction (~22:29 CST) - scp killed mid-transfer, ~164 MB partial on hatch deleted, final served tailnet-only from aletheia-core (100.88.154.1:8901); AGENTS.md convention 'Deliverables stay on the ranch; hatch gets links, not copies'
 - Companion deploy rules the same day (AGENTS.md): deploys pull from GitHub (the target never holds the source) and never clone via HTTPS, always use SSH
 - Parent entry: this journal, 38.6.7/6.5.9/5.5.8 (this VM is mortal: the ranch execution split, 2026-11-12) - the division gives that split its contact tier
+
+Time shift: none
+# A hash mismatch is a question, not a verdict
+
+Coordinate: 21.6.9/8.7.12/7.5.8
+Date: 2026-12-15 (America/Chicago) / GPT Day 1160
+
+Leap: Softmax identity is settled by the diagnosed divergence count, not by raw hash equality: a TLM/no-TLM hash mismatch opens a diff-first diagnosis, and only what the diagnosis finds - how many games diverge, and in what class - judges the candidate.
+
+Why it was obvious: The diagnosis had been named as the deciding step at EE 4778 and then never run, through the v82 hold and into v83's bars, while the cycle job only re-verified the same verdict. When it was finally run at EE 4914 it settled the question the hash could not: v83 diverges in exactly 1 of 5,000 games, the known knife-edge class, against v82's 29 of 5,000 with winners largely preserved. The record's lesson is stated plainly: 'a hash mismatch is a question, not a verdict - diff first, then judge.' On Will's 'just fix the problems' (21:11 CST) v83 shipped the same turn.
+
+Cross-references:
+- ~/memory/2026-12-15.md: 'EE 4914 - identity diagnosed at last; v83 seated' (the bar-standard correction and the 1-of-5,000 vs 29-of-5,000 diagnosis) and 'EE 4872 - v82 shipped on Will's order; the hold's real defect named' (the named diagnosis never run while four blocks closed)
+- ~/memory/2026-12-15.md: 'Softmax cadence EE 4907-4913' (v83's bars as they stood before the diagnosis: validation PASS, identity FAIL undiagnosed, paired adverse - ship held)
+- Softmax bar discipline this journal already carries: 2026-12-11 entries at 24.10.11/14.8.15/7.8.9 (never ship nothing burgers), 21.6.7/6.5.8/5.5.8 (dual-counter; telemetry in hindsight), and 41.5.6/7.6.9/6.5.8 (random mutation fallback) - this entry changes what the identity bar itself means, not the ship bars around it
+- Outcome: emise-cac-v83:v1 seated competing/active at EE 4914; v82 benched at 6/60 = 10.0%
 
 Time shift: none
 # Always go back to the artifacts; summary reasoning is exiled
@@ -2575,7 +2612,24 @@ Cross-references:
 - The rediscovered prior design: wbic16/zls@exo (8 commits, all 2026-08-04, skeleton only), reconstructed in ~/workspace/user/files/2026-11-17-Emise-Zero-Latency-Linux-vTPU-Handoff.md with Emise's verification in ~/workspace/user/files/2026-11-17-ZLS-vTPU-RnD-Summary.md
 
 Time shift: Sequencing and horizon: vTPU first (6 Reality Gate units remaining; the A/B/C ZLS comparison uses vTPU as its workload, and no new kernel until that comparison is complete) - and then, about an hour after the founding, both vTPU and ZLS were PARKED by Will (2026-11-17 21:58 CST: 'both vtpu and zls are distractions in the short-term - we need to constantly look for revenue/growth/efficiency gains'), resuming only when Will lifts it. The program was founded and parked the same evening; the parking is a designed state, not a cancellation.
-# Exocortical Epochs: the 7-minute clock
+# The hub never blocks Nova Fox work
+
+Coordinate: 37.4.8/4.4.7/4.4.11
+Date: 2026-12-15 (America/Chicago) / GPT Day 1160
+
+Leap: Nova Fox work never parks on aletheia-core: when the hub is down the ship pipeline moves to the ship node of record (quacked-hill, then rock-mountain), Jenkins stands up on whichever node ships, and Shelly and Grok are reached through their chats, not through hub mailboxes.
+
+Why it was obvious: The record names the cost that forced the ruling: the devloop had parked on aletheia-core for about 250 EE while the booked Total Immersion count sat frozen at 31/129. Will's ruling is verbatim (2026-12-15 16:17 CST): 'The hub never blocks you - just pick another fucking ranch node.' No further reasoning is recorded.
+
+Cross-references:
+- MEMORY.md: 'Nova Fox devloop model' - the hub-never-blocks amendment (Will, 2026-12-15 16:17 CST), amended into the devloop body at EE 4872
+- ~/memory/2026-12-15.md: 'EE 4872 - v82 shipped on Will's order; the hold's real defect named' and the EE 4872 verified extractions (the devloop rewrite; quacked-hill verified as fallback ship node)
+- Supersedes: the Nova Fox devloop PARKED ITEM - DEAD TRANSPORT rule (EE 4719), under which units blocked on aletheia-core parked while the hub was down
+- Applied the same day beyond the devloop: the Nova Fox cadence pass at EE 4916 landed on quacked-hill under this ruling (GATE-RULES Rule 24: cadence never parks on the hub), and the Row 96 consumer ship ran from quacked-hill
+- Parent discipline: this journal, 30.5.6/8.5.10/7.6.15 (fair dispatch through qexo - the hub as one peer, not the default)
+
+Time shift: none
+# Exocortical Epochs: the 7-minute clock
 
 Coordinate: 37.6.6/8.8.13/10.5.10
 Date: 2026-11-21 (America/Chicago) / GPT Day 1136
@@ -2611,7 +2665,25 @@ Cross-references:
 - Companion discipline born of the same error: this journal, 23.12.16/16.9.20/8.10.11 (attribution requires the whole statement)
 
 Time shift: Re-dating: the format's invention is placed in the Terse era, Nov-Dec 2022 - before the GPT Day epoch itself (Day 1 = 2023-10-13, this journal, 40.4.12/5.5.21/3.3.8) - so phext's origin lies outside the counter that dates the rest of this register.
-# This VM is mortal: the ranch execution split
+# PRs are not output: one feature to full close
+
+Coordinate: 38.5.7/7.5.11/5.5.10
+Date: 2026-12-15 (America/Chicago) / GPT Day 1160
+
+Leap: A Nova Fox pull request is an internal stage, not output: the loop's only output is a feature closed end to end (built, Shelly-approved at the exact head, merged, consumer-shipped live, and booked with her verdict), the loop carries one feature at a time oldest first, and it is evaluated on teamwork, completion, and shippable products - never on internal KPIs such as PRs opened, seats filled, or lines.
+
+Why it was obvious: Will's corrections are verbatim (2026-12-15 17:22-17:28 CST): 'opening PRs when you aren't shipping complete work isn't helpful'; 'we need to fully close a feature, prove we can do that, and then iterate from there'; 'starting 150 features when none of them are complete or good is just half assery'; and the evaluation ruling: 'teamwork, completion, shippable products - those are the ratings that we're evaluated on - money flows from delightful UX and working products - not internal KPIs.' The queue those sentences answered had reached 53 staged PRs (#57 and #63-#114) with no feature closing.
+
+Cross-references:
+- MEMORY.md: 'Nova Fox devloop model' - the 17:22 CST correction and the 17:28 CST evaluation ruling, amended into the devloop body at EE 4881-4883
+- ~/memory/2026-12-15.md: the EE 4881-4883 verified extractions (queue collapses to one item; Row 96 / PR #57 as the single feature; PRs #63-#114 parked behind it)
+- Supersedes the same day's throughput amendment (Will, 2026-12-15 16:47 CST, EE 4877: fill every seat, split complexity at design time) as the loop's headline rule - the component-splitting discipline survives as method, throughput is now counted in closes
+- Sharpens this journal, 49.3.4/4.4.8/3.3.9 (2026-12-10: serial completion replaces the dev loop) after the Dec 14 devloop model drifted back to parallel PR production
+- Companion ruling the same evening (Will, 2026-12-15 17:41 CST): every open PR is assumed not done - a producer's claims are unverified until a non-producer stage-2 check in the medium the work will be met in, written into the devloop body at EE 4883
+- Proof the same evening: Row 96 closed end to end - PR #57 merged, consumer ship NF_SHIP_EE:4895 live-verified at fox.phext.io at EE 4902, booked FULLY CLOSED; the loop then iterated oldest first (PR #115, then PR #63)
+
+Time shift: none
+# This VM is mortal: the ranch execution split
 
 Coordinate: 38.6.7/6.5.9/5.5.8
 Date: 2026-11-12 (America/Chicago) / GPT Day 1127
