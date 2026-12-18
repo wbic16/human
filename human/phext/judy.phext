@@ -87,8 +87,9 @@ the Cybernetics of Learning project. They are hers to rename,
 split, or extend — see the bottom of this scroll.
 
 This registry is data, not code. vault.py reads it when it writes
-the vault's frontmatter, and explore.html reads it when it labels
-its map. Edit a line here, rebuild, and both tools follow.
+the vault's frontmatter, and the demo page (demo.html) reads it
+when it labels its map. Edit a line here, rebuild, and both
+tools follow.
 
 THE NINE AXES
 
