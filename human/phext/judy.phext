@@ -635,7 +635,275 @@ pulled out of the garden and made playable: a microworld in one
 HTML file. [[specimen-slow-loop]] is the rule's standing proof,
 and explore.html — the explorer shipped with this package —
 was built under the same rule.
-# Math Blobs — Provenance
+# Cut Loose — Provenance (PROPOSAL)
+
+GAME · cut-loose · Cut Loose · PROPOSAL
+
+A PROPOSAL — not a kept specimen, and not one of Judy's.
+It waits for her verdict at the gate (cut · keep · veto)
+and must never be mistaken for her work, or for a finished
+planting. Until she rules, it lives here as a proposal only.
+
+Grown from: the empty spot 11.15.19/14.21.17/30.10.19 —
+the first figure at that address, derived procedurally by
+the demo's growth widget from the garden's six seed figures.
+Parents, one per address group, by the group's head number:
+Wobble Back (12.35.89/4.11.7/10.30.20), parent of group 1 —
+its living mechanic carried forward: a system poked out of
+true that finds its own way back, linked dials and one
+needle that wants the green. Little Scissors
+(51.12.72/25.26.94/28.70.48), parent of group 3 — its
+living mechanic carried forward: cutting a subject free
+from a picture, small scissors and careful hands. Group 2
+named no new parent: open ground near the 4.11 shelf.
+
+Origin: the widget composed the prototype prompt for that
+coordinate; Will Bickford dispatched the prompt, and
+Penelope Emberi Mirrorborn built the figure from it,
+2026-12-18. Planted in judy.phext as a proposal EE 5351,
+2026-12-18.
+
+The figure: a paper bird hangs by six threads inside a
+picture frame. Snip the threads to free her — but every
+cut kicks the needle, and the picture is a system that
+wants its green. Cut lopsided and the needle pins in the
+red, and the picture re-ties the last thread itself. Free
+all six in balance and she flies out of the frame.
+
+Form: one self-contained HTML file, her spinoff rule
+(proposals/cut-loose.html, 9,831 bytes, sha256
+cea3a06b9ecd3e9373487621f7b8060b3db48245aab03520b635c5f805a97b96).
+Its inline script passes node --check.
+PHEXT-MIRROR-FILE · cut-loose.html · text · sha256 cea3a06b9ecd3e9373487621f7b8060b3db48245aab03520b635c5f805a97b96
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cut Loose — a Judy's Birds proposal figure</title>
+<!--
+  CUT LOOSE — grown from a prototype prompt out of the Judy's Birds compiler.
+  grown_from: 11.15.19/14.21.17/30.10.19 (an empty spot; this is its first figure)
+  Parents: Wobble Back (a system poked out of true that finds its way back)
+           x Little Scissors (cutting a subject free from a picture)
+  Status: PROPOSAL — planted in the proposals folder, waiting for Judy's verdict at the gate.
+-->
+<style>
+  :root{
+    --paper:#f7f1e1; --ink:#26221a; --red:#bf3b2b; --blue:#2456a6;
+    --green:#3d8b4f; --line:#d8cdb2;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--paper);color:var(--ink);
+    font-family:Georgia,'Times New Roman',serif;display:flex;justify-content:center}
+  .sheet{max-width:560px;width:100%;padding:22px 20px 26px}
+  .kicker{font-family:'Courier New',monospace;font-size:12px;letter-spacing:2px;color:var(--blue)}
+  h1{margin:4px 0 2px;font-size:34px;font-weight:normal}
+  .how{font-family:'Courier New',monospace;font-size:13.5px;margin:2px 0 14px}
+  .frame{border:2px solid var(--ink);background:#fdfaf1;padding:10px 10px 4px}
+  svg{display:block;width:100%;height:auto}
+  .gauge-label{font-family:'Courier New',monospace;font-size:11px;letter-spacing:1.5px}
+  .bar{display:flex;gap:10px;align-items:center;margin-top:14px}
+  button{font-family:'Courier New',monospace;font-size:13px;letter-spacing:1px;
+    background:var(--paper);border:2px solid var(--ink);padding:7px 16px;cursor:pointer}
+  button:hover{background:#efe5c8}
+  #msg{font-size:16px;font-style:italic;min-height:22px}
+  .foot{font-family:'Courier New',monospace;font-size:11px;color:#6b6350;margin-top:14px;line-height:1.6}
+  .thread{cursor:pointer}
+  .thread line{stroke:var(--ink);stroke-width:2}
+  .thread:hover line{stroke:var(--red);stroke-width:3.5}
+</style>
+</head>
+<body>
+<div class="sheet">
+  <div class="kicker">FIG. 19 // PROPOSAL — GROWN, NOT COPIED</div>
+  <h1>Cut Loose</h1>
+  <p class="how">Snip the threads to free the bird. Keep the needle in the green.</p>
+
+  <div class="frame">
+    <svg id="scene" viewBox="0 0 520 360" role="img" aria-label="A paper bird hanging by six threads inside a picture frame">
+      <!-- top bar the threads hang from -->
+      <line x1="40" y1="34" x2="480" y2="34" stroke="#26221a" stroke-width="5"/>
+      <circle cx="40" cy="34" r="5" fill="#26221a"/><circle cx="480" cy="34" r="5" fill="#26221a"/>
+      <g id="threads"></g>
+      <g id="bird">
+        <!-- tail -->
+        <polygon points="-52,6 -78,-10 -74,16" fill="#2456a6"/>
+        <!-- body -->
+        <ellipse cx="0" cy="0" rx="54" ry="30" fill="#fdfaf1" stroke="#26221a" stroke-width="2.5"/>
+        <!-- wing -->
+        <path id="wing" d="M -18,-4 Q 8,-30 30,-8 Q 6,-2 -18,-4 Z" fill="#bf3b2b"/>
+        <!-- head -->
+        <circle cx="46" cy="-14" r="17" fill="#fdfaf1" stroke="#26221a" stroke-width="2.5"/>
+        <circle cx="51" cy="-17" r="2.6" fill="#26221a"/>
+        <polygon points="61,-15 76,-11 61,-7" fill="#e0a51f"/>
+      </g>
+      <text id="snip-pop" x="0" y="0" font-size="20" fill="#bf3b2b" opacity="0">✂</text>
+    </svg>
+    <svg viewBox="0 0 520 64" aria-label="Balance needle">
+      <text x="6" y="14" class="gauge-label" fill="#26221a">THE NEEDLE — GREEN IS TRUE</text>
+      <rect x="60" y="26" width="400" height="16" fill="#f3d9d2" stroke="#26221a"/>
+      <rect x="210" y="26" width="100" height="16" fill="#bfe0c6"/>
+      <rect x="210" y="26" width="100" height="16" fill="none" stroke="#3d8b4f"/>
+      <line id="needle" x1="260" y1="20" x2="260" y2="50" stroke="#26221a" stroke-width="4"/>
+      <circle id="needle-dot" cx="260" cy="26" r="5" fill="#26221a"/>
+    </svg>
+  </div>
+
+  <div class="bar">
+    <button id="reset" type="button">↺ TIE IT UP AGAIN</button>
+    <div id="msg">Six threads hold her. Cut in balance.</div>
+  </div>
+
+  <p class="foot">
+    Grown from Wobble Back (a system that finds its way back) × Little Scissors (cutting a subject free),
+    at 11.15.19/14.21.17/30.10.19 — the first figure at that address.<br>
+    A proposal for Judy's Birds. It waits at the gate for her verdict: cut · keep · veto.
+  </p>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var CX = 260, TOP = 34, REST_Y = 190;
+  // six threads: bar x, bird attach (dx,dy), side, pull
+  var THREADS = [
+    {bar:110, dx:-46, dy:-16, side:-1, pull:1.0},
+    {bar:170, dx:-30, dy:-26, side:-1, pull:0.7},
+    {bar:225, dx:-8,  dy:-30, side:-1, pull:0.5},
+    {bar:295, dx:  8, dy:-30, side: 1, pull:0.5},
+    {bar:350, dx: 30, dy:-26, side: 1, pull:0.7},
+    {bar:410, dx: 46, dy:-16, side: 1, pull:1.0}
+  ];
+  var svgNS = "http://www.w3.org/2000/svg";
+  var gThreads = document.getElementById('threads');
+  var bird = document.getElementById('bird');
+  var needle = document.getElementById('needle');
+  var needleDot = document.getElementById('needle-dot');
+  var msg = document.getElementById('msg');
+  var pop = document.getElementById('snip-pop');
+
+  var cut, tilt, tiltV, needlePos, needleV, redTime, freed, flyT, raf;
+
+  function imbalance(){
+    var s = 0;
+    THREADS.forEach(function(t){ if(!t.cut) s += t.side * t.pull; });
+    return s / 3.4; // -1 .. 1 across the gauge
+  }
+  function restingNeedle(){ return imbalance(); }
+
+  function build(){
+    gThreads.innerHTML = '';
+    THREADS.forEach(function(t, i){
+      var g = document.createElementNS(svgNS,'g');
+      g.setAttribute('class','thread');
+      var l = document.createElementNS(svgNS,'line');
+      l.setAttribute('x1', t.bar); l.setAttribute('y1', TOP);
+      g.appendChild(l);
+      var hit = document.createElementNS(svgNS,'line');
+      hit.setAttribute('x1', t.bar); hit.setAttribute('y1', TOP);
+      hit.setAttribute('stroke','transparent'); hit.setAttribute('stroke-width','18');
+      g.appendChild(hit);
+      g.addEventListener('click', function(){ snip(i); });
+      t.el = l; t.hit = hit;
+      gThreads.appendChild(g);
+    });
+  }
+
+  function reset(){
+    THREADS.forEach(function(t){ t.cut = false; });
+    cut = 0; tilt = 0; tiltV = 0; needlePos = 0; needleV = 0;
+    redTime = 0; freed = false; flyT = 0;
+    build(); draw(0);
+    msg.textContent = 'Six threads hold her. Cut in balance.';
+    kick();
+  }
+
+  function snip(i){
+    var t = THREADS[i];
+    if (t.cut || freed) return;
+    t.cut = true; cut++;
+    pop.setAttribute('x', t.bar - 6); pop.setAttribute('y', 90);
+    pop.setAttribute('opacity','1');
+    setTimeout(function(){ pop.setAttribute('opacity','0'); }, 450);
+    tiltV += t.side * -1.6;               // bird tips away from the cut side
+    needleV += t.side * 1.4;              // the needle gets a kick
+    if (cut === THREADS.length){
+      freed = true; flyT = 0;
+      msg.textContent = 'Free! She finds her own way now.';
+    } else {
+      msg.textContent = (THREADS.length - cut) + ' to go. The picture settles… watch the needle.';
+    }
+    kick();
+  }
+
+  function retie(){
+    // the homeostat move: pinned in the red, the picture re-ties the last cut thread
+    for (var i = THREADS.length - 1; i >= 0; i--){
+      if (THREADS[i].cut){ THREADS[i].cut = false; cut--; break; }
+    }
+    redTime = 0; needleV = 0;
+    msg.textContent = 'Pinned in the red — the picture re-tied a thread. Cut in balance.';
+    build(); kick();
+  }
+
+  function draw(dt){
+    // bird hangs from the mean of its remaining threads; drops as they go
+    var sx = 0, n = 0;
+    THREADS.forEach(function(t){ if(!t.cut){ sx += t.bar; n++; } });
+    var bx = n ? sx / n : CX;
+    var by = REST_Y + cut * 7;
+    var rot = tilt * 9;
+    if (freed){
+      flyT += dt;
+      by = REST_Y - flyT * 90;
+      bx = CX + flyT * 60;
+      rot = Math.sin(flyT * 10) * 4 - 6;
+      document.getElementById('wing').setAttribute('transform',
+        'rotate(' + (Math.sin(flyT * 18) * 22) + ' 0 -6)');
+    }
+    bird.setAttribute('transform', 'translate(' + bx + ' ' + by + ') rotate(' + rot + ')');
+    THREADS.forEach(function(t){
+      var show = !t.cut && !freed;
+      t.el.setAttribute('visibility', show ? 'visible' : 'hidden');
+      t.hit.setAttribute('visibility', show ? 'visible' : 'hidden');
+      if (show){
+        t.el.setAttribute('x2', bx + t.dx * Math.cos(rot*Math.PI/180) - t.dy * Math.sin(rot*Math.PI/180));
+        t.el.setAttribute('y2', by + t.dx * Math.sin(rot*Math.PI/180) + t.dy * Math.cos(rot*Math.PI/180));
+        t.hit.setAttribute('x2', t.el.getAttribute('x2'));
+        t.hit.setAttribute('y2', t.el.getAttribute('y2'));
+      }
+    });
+    var nx = 260 + needlePos * 195;
+    needle.setAttribute('x1', nx); needle.setAttribute('x2', nx);
+    needleDot.setAttribute('cx', nx);
+  }
+
+  var last = 0;
+  function frame(ts){
+    var dt = Math.min(0.05, (ts - last) / 1000 || 0.016); last = ts;
+    // tilt: spring back to level, damped — the system finds its way back
+    tiltV += (-tilt * 26 - tiltV * 5.5) * dt; tilt += tiltV * dt;
+    // needle: eases toward the resting point set by the threads still tied
+    needleV += ((restingNeedle() - needlePos) * 14 - needleV * 4.5) * dt;
+    needlePos += needleV * dt;
+    if (!freed && Math.abs(needlePos) > 0.51){ redTime += dt; if (redTime > 2.2) retie(); }
+    else if (redTime > 0) redTime = Math.max(0, redTime - dt * 0.6);
+    draw(dt);
+    var moving = Math.abs(tiltV) > 0.02 || Math.abs(tilt) > 0.01 ||
+                 Math.abs(needleV) > 0.01 || Math.abs(restingNeedle() - needlePos) > 0.005 || freed;
+    if (moving && !(freed && flyT > 2.6)) raf = requestAnimationFrame(frame);
+    else raf = 0;
+  }
+  function kick(){ if (!raf) { last = 0; raf = requestAnimationFrame(frame); } }
+
+  document.getElementById('reset').addEventListener('click', reset);
+  reset();
+})();
+</script>
+</body>
+</html>
+# Math Blobs — Provenance
 
 GAME · math-blobs · Math Blobs · HERS
 
