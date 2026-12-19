@@ -76,6 +76,83 @@ we added. It is her thesis, kept.
 Where a scroll is a seed or an example, it says so — in its
 text and in its address (State axis 1 or 2). Where it is Judy's,
 it says that too.
+# Hop Time — Hops from the Seed Figures
+
+Derived by build_judy_phext.py at build time — never
+hand-edited. The garden's link graph: scrolls point at
+each other with [[links]] and coordinate references,
+and a game's files follow its provenance scroll. The
+gate's dated record lines link the gate to each game
+they name. One hop is one link crossed. Each line
+below gives one
+scroll's shortest hop count from each of the six seed
+figures (— = no path through the links). The seeds:
+
+  SEED · math-blobs · Math Blobs · 12.35.89/4.11.7/10.30.9
+  SEED · slow-loop · Slow Loop · 35.40.64/90.64.34/46.36.48
+  SEED · little-scissors · Little Scissors · 51.12.72/25.26.94/28.70.48
+  SEED · wobble-back · Wobble Back · 12.35.89/4.11.7/10.30.20
+  SEED · common-ground · Common Ground · 12.35.89/4.11.7/10.30.22
+  SEED · same-word · Same Word · 12.35.89/4.11.7/10.30.24
+
+HOP · 1.3.1/1.2.1/2.6.1 · math-blobs 3 · slow-loop 3 · little-scissors 4 · wobble-back 3 · common-ground 3 · same-word 3
+HOP · 1.3.1/1.2.1/2.6.2 · math-blobs — · slow-loop — · little-scissors — · wobble-back — · common-ground — · same-word —
+HOP · 1.3.1/1.2.1/2.8.1 · math-blobs 2 · slow-loop 4 · little-scissors 3 · wobble-back 2 · common-ground 2 · same-word 2
+HOP · 1.3.3/1.2.1/2.7.1 · math-blobs 1 · slow-loop 1 · little-scissors 1 · wobble-back 3 · common-ground 3 · same-word 3
+HOP · 2.1.1/2.2.1/1.1.1 · math-blobs 3 · slow-loop 5 · little-scissors 4 · wobble-back 2 · common-ground 3 · same-word 3
+HOP · 2.1.1/3.2.1/1.1.1 · math-blobs 3 · slow-loop 5 · little-scissors 3 · wobble-back 1 · common-ground 3 · same-word 3
+HOP · 2.1.1/4.2.1/1.1.1 · math-blobs 2 · slow-loop 4 · little-scissors 3 · wobble-back 3 · common-ground 3 · same-word 3
+HOP · 2.1.1/5.2.1/1.1.1 · math-blobs 3 · slow-loop 5 · little-scissors 4 · wobble-back 3 · common-ground 1 · same-word 3
+HOP · 2.1.1/6.2.1/1.1.1 · math-blobs 3 · slow-loop 5 · little-scissors 4 · wobble-back 3 · common-ground 3 · same-word 1
+HOP · 3.1.2/2.2.2/2.2.1 · math-blobs 3 · slow-loop 5 · little-scissors 4 · wobble-back 3 · common-ground 3 · same-word 3
+HOP · 3.1.2/2.3.2/1.3.1 · math-blobs 2 · slow-loop 4 · little-scissors 3 · wobble-back 2 · common-ground 2 · same-word 2
+HOP · 3.1.2/4.2.3/2.2.1 · math-blobs 2 · slow-loop 4 · little-scissors 2 · wobble-back 3 · common-ground 3 · same-word 3
+HOP · 3.1.2/4.3.3/1.3.1 · math-blobs 2 · slow-loop 4 · little-scissors 3 · wobble-back 2 · common-ground 2 · same-word 2
+HOP · 3.2.2/2.2.2/2.4.1 · math-blobs 4 · slow-loop 6 · little-scissors 5 · wobble-back 4 · common-ground 4 · same-word 4
+HOP · 3.2.2/4.2.3/2.4.1 · math-blobs 3 · slow-loop 5 · little-scissors 3 · wobble-back 4 · common-ground 4 · same-word 4
+HOP · 3.3.2/1.2.1/2.6.1 · math-blobs 3 · slow-loop 4 · little-scissors 3 · wobble-back 3 · common-ground 3 · same-word 3
+HOP · 4.2.1/1.2.1/2.6.1 · math-blobs 2 · slow-loop 2 · little-scissors 2 · wobble-back 3 · common-ground 3 · same-word 3
+HOP · 4.2.3/1.1.1/2.5.1 · math-blobs 1 · slow-loop 3 · little-scissors 3 · wobble-back 2 · common-ground 2 · same-word 2
+HOP · 4.2.3/1.1.1/2.5.2 · math-blobs 3 · slow-loop 3 · little-scissors 1 · wobble-back 3 · common-ground 4 · same-word 4
+HOP · 4.2.3/1.1.1/2.5.3 · math-blobs 3 · slow-loop 1 · little-scissors 3 · wobble-back 3 · common-ground 3 · same-word 3
+HOP · 5.3.2/1.2.1/2.7.1 · math-blobs 2 · slow-loop 3 · little-scissors 3 · wobble-back 2 · common-ground 2 · same-word 2
+HOP · 6.3.2/1.1.1/2.7.1 · math-blobs 1 · slow-loop 3 · little-scissors 2 · wobble-back 1 · common-ground 1 · same-word 1
+HOP · 7.3.1/1.2.1/1.8.1 · math-blobs 2 · slow-loop 2 · little-scissors 3 · wobble-back 2 · common-ground 2 · same-word 2
+HOP · 11.15.19/14.21.17/30.10.19 · math-blobs 2 · slow-loop 3 · little-scissors 1 · wobble-back 1 · common-ground 2 · same-word 2
+HOP · 11.15.19/14.21.17/30.10.20 · math-blobs 3 · slow-loop 4 · little-scissors 2 · wobble-back 2 · common-ground 3 · same-word 3
+HOP · 12.35.89/4.11.7/10.30.9 · math-blobs 0 · slow-loop 2 · little-scissors 2 · wobble-back 2 · common-ground 2 · same-word 2
+HOP · 12.35.89/4.11.7/10.30.10 · math-blobs 1 · slow-loop 3 · little-scissors 3 · wobble-back 3 · common-ground 3 · same-word 3
+HOP · 12.35.89/4.11.7/10.30.11 · math-blobs 2 · slow-loop 4 · little-scissors 4 · wobble-back 4 · common-ground 4 · same-word 4
+HOP · 12.35.89/4.11.7/10.30.12 · math-blobs 3 · slow-loop 5 · little-scissors 5 · wobble-back 5 · common-ground 5 · same-word 5
+HOP · 12.35.89/4.11.7/10.30.13 · math-blobs 4 · slow-loop 6 · little-scissors 6 · wobble-back 6 · common-ground 6 · same-word 6
+HOP · 12.35.89/4.11.7/10.30.20 · math-blobs 2 · slow-loop 4 · little-scissors 2 · wobble-back 0 · common-ground 2 · same-word 2
+HOP · 12.35.89/4.11.7/10.30.21 · math-blobs 3 · slow-loop 5 · little-scissors 3 · wobble-back 1 · common-ground 3 · same-word 3
+HOP · 12.35.89/4.11.7/10.30.22 · math-blobs 2 · slow-loop 4 · little-scissors 3 · wobble-back 2 · common-ground 0 · same-word 2
+HOP · 12.35.89/4.11.7/10.30.23 · math-blobs 3 · slow-loop 5 · little-scissors 4 · wobble-back 3 · common-ground 1 · same-word 3
+HOP · 12.35.89/4.11.7/10.30.24 · math-blobs 2 · slow-loop 4 · little-scissors 3 · wobble-back 2 · common-ground 2 · same-word 0
+HOP · 12.35.89/4.11.7/10.30.25 · math-blobs 3 · slow-loop 5 · little-scissors 4 · wobble-back 3 · common-ground 3 · same-word 1
+HOP · 35.40.64/90.64.34/46.36.48 · math-blobs 2 · slow-loop 0 · little-scissors 2 · wobble-back 4 · common-ground 4 · same-word 4
+HOP · 35.40.64/90.64.34/46.36.49 · math-blobs 3 · slow-loop 1 · little-scissors 3 · wobble-back 5 · common-ground 5 · same-word 5
+HOP · 35.40.64/90.64.34/46.36.50 · math-blobs 4 · slow-loop 2 · little-scissors 4 · wobble-back 6 · common-ground 6 · same-word 6
+HOP · 51.12.72/25.26.94/28.70.48 · math-blobs 2 · slow-loop 2 · little-scissors 0 · wobble-back 2 · common-ground 3 · same-word 3
+HOP · 51.12.72/25.26.94/28.70.49 · math-blobs 3 · slow-loop 3 · little-scissors 1 · wobble-back 3 · common-ground 4 · same-word 4
+HOP · 51.12.72/25.26.94/28.70.50 · math-blobs 4 · slow-loop 4 · little-scissors 2 · wobble-back 4 · common-ground 5 · same-word 5
+HOP · 51.12.72/25.26.94/28.70.51 · math-blobs 5 · slow-loop 5 · little-scissors 3 · wobble-back 5 · common-ground 6 · same-word 6
+HOP · 51.12.72/25.26.94/28.70.52 · math-blobs 6 · slow-loop 6 · little-scissors 4 · wobble-back 6 · common-ground 7 · same-word 7
+HOP · 51.12.72/25.26.94/28.70.53 · math-blobs 7 · slow-loop 7 · little-scissors 5 · wobble-back 7 · common-ground 8 · same-word 8
+HOP · 51.12.72/25.26.94/28.70.54 · math-blobs 8 · slow-loop 8 · little-scissors 6 · wobble-back 8 · common-ground 9 · same-word 9
+HOP · 51.12.72/25.26.94/28.70.55 · math-blobs 9 · slow-loop 9 · little-scissors 7 · wobble-back 9 · common-ground 10 · same-word 10
+HOP · 51.12.72/25.26.94/28.70.56 · math-blobs 10 · slow-loop 10 · little-scissors 8 · wobble-back 10 · common-ground 11 · same-word 11
+HOP · 51.12.72/25.26.94/28.70.57 · math-blobs 11 · slow-loop 11 · little-scissors 9 · wobble-back 11 · common-ground 12 · same-word 12
+HOP · 51.12.72/25.26.94/28.70.58 · math-blobs 12 · slow-loop 12 · little-scissors 10 · wobble-back 12 · common-ground 13 · same-word 13
+HOP · 51.12.72/25.26.94/28.70.59 · math-blobs 13 · slow-loop 13 · little-scissors 11 · wobble-back 13 · common-ground 14 · same-word 14
+HOP · 51.12.72/25.26.94/28.70.60 · math-blobs 14 · slow-loop 14 · little-scissors 12 · wobble-back 14 · common-ground 15 · same-word 15
+HOP · 51.12.72/25.26.94/28.70.61 · math-blobs 15 · slow-loop 15 · little-scissors 13 · wobble-back 15 · common-ground 16 · same-word 16
+HOP · 51.12.72/25.26.94/28.70.62 · math-blobs 16 · slow-loop 16 · little-scissors 14 · wobble-back 16 · common-ground 17 · same-word 17
+HOP · 51.12.72/25.26.94/28.70.63 · math-blobs 17 · slow-loop 17 · little-scissors 15 · wobble-back 17 · common-ground 18 · same-word 18
+HOP · 51.12.72/25.26.94/28.70.64 · math-blobs 18 · slow-loop 18 · little-scissors 16 · wobble-back 18 · common-ground 19 · same-word 19
+HOP · 51.12.72/25.26.94/28.70.65 · math-blobs 19 · slow-loop 19 · little-scissors 17 · wobble-back 19 · common-ground 20 · same-word 20
+
 # Axes Registry — The Nine Axes
 
 Every address in this garden is nine numbers. This scroll says
