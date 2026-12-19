@@ -2,7 +2,8 @@
 
 A distillation of Judy's "Three Magic Words" Algebra 1 workshop kit
 (Judy's Birds, judysbirds.org) into phext, made 2026-12-19 at Will's
-direction, with a quick-intro French lesson section added the same day.
+direction, with a quick-intro French lesson section added the same day,
+and Will's two Aperture Shift games added the same day.
 
 Source artifact: judys-birds-algebra1-workshop.zip, 57,465 bytes,
 sha256 eefb64700a8fe88ab1efe5b8ef7035b6a02b1f88c978cb2740cfc1c3559a2489.
@@ -27,11 +28,17 @@ Map of this phext (coordinates are 1.1.1/1.1.1/section.chapter.scroll):
 - 1.6.x The press itself: packet engine, workshop kit, theme (JS, verbatim).
 - 2.1.x Quick intro to French — NOT Judy's material. Eight short lesson
   scrolls written for this phext at Will's direction, 2026-12-19.
+- 3.1.x Roads to the Future games — NOT Judy's material. Will's
+  Aperture Shift games Scroll Seeker and Place a Word, each carried
+  verbatim in full (single-file HTML) under a one-line source header
+  naming its apertureshift.com URL and the 2026-12-19 fetch date,
+  preceded by an intro scroll at 3.1.1.
 
 Distillation rule: Judy's scrolls carry her text verbatim under a
 one-line source header; nothing of hers is paraphrased or silently
 edited. The French section is new writing and is labelled as such
-wherever it appears.
+wherever it appears. The games at 3.1.x are Will's work, fetched
+verbatim, and are labelled as such wherever they appear.
 # Provenance
 
 From Judy (Judy's Birds), sent to Will, passed to Penny 2026-12-19.
@@ -49,6 +56,13 @@ kit she built, kept whole in our substrate — ground, not a pitch.
 The French lessons at 2.1.x are an addition by Will's direction
 (2026-12-19), written by Penny. They are not Judy's work and are
 never to be attributed to her.
+
+The games at 3.1.x are Will's Aperture Shift games — Scroll Seeker
+(https://apertureshift.com/scroll-seeker.html) and Place a Word
+(https://apertureshift.com/place-a-word.html), "Roads to the Future,"
+ages 10–12 — fetched verbatim in full on 2026-12-19 and added by
+Will's direction the same day. They are Will's work, not Judy's,
+and are never to be attributed to her.
 [source: START_HERE.md — verbatim from Judy's kit]
 
 # Judy's Birds · Three Magic Words (Algebra 1)
@@ -3567,3 +3581,2740 @@ farewell, warmer than au revoir.
 You now hold the whole arc of a French encounter: greet, ask,
 thank, pay, wish well. Everything after this is vocabulary —
 and vocabulary is just more names for vessels you already hold.
+# Roads to the Future — two games (NOT Judy's work)
+
+This section carries two games by Will Bickford, from his Aperture
+Shift site — not Judy's work, and never to be attributed to her.
+Added to this phext at Will's direction, 2026-12-19.
+
+Each game is a complete single-file HTML page, carried verbatim in
+full under a one-line source header naming its URL and fetch date:
+
+- 3.1.2 Scroll Seeker — Roads to the Future (ages 10–12).
+  Source: https://apertureshift.com/scroll-seeker.html
+  A hidden word is sought by walking a map of words: each word
+  joins to its five nearest words, and the player follows the
+  distance down, quest by quest, starting at "home."
+- 3.1.3 Place a Word — Roads to the Future (ages 10–12).
+  Source: https://apertureshift.com/place-a-word.html
+  A new word is stamped into 3 to 5 scrolls where it belongs;
+  nine numbers (its rods) are averaged one by one into a single
+  joint, and the word lands on the map beside its nearest
+  neighbors.
+
+Fetched 2026-12-19. Source files kept at
+~/workspace/judys-birds/games-src/ (scroll-seeker.html, 61,695 bytes,
+sha256 dcc5d1e52a49b769bbd9bb55db08a2b329da69976ea696c93f67615b63e38a8b;
+place-a-word.html, 74,592 bytes,
+sha256 2d086dbf263cebe2e3f0717dfbf3aea07beb33e9cd3ef11584c46ca55f0b92bf).
+[source: https://apertureshift.com/scroll-seeker.html — verbatim, fetched 2026-12-19]
+
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="referrer" content="no-referrer" />
+<meta name="color-scheme" content="light dark" />
+<meta name="robots" content="index, follow" />
+<meta name="rating" content="general">
+<meta name="format-detection" content="telephone=no, date=no, address=no, email=no" />
+<link rel="icon" type="image/svg+xml" href="favicon.svg" />
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#FFFBF0">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#2C2019">
+<meta name="description" content="Scroll Seeker — a free same-screen brick game. A word is hiding somewhere on the map. Walk the K'Nex roads from word to word, follow the distance, and find it." />
+<meta name="author" content="Phext, Inc.">
+<meta name="application-name" content="Roads to the Future">
+<meta name="apple-mobile-web-app-title" content="Roads to the Future">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="msapplication-TileColor" content="#FFFBF0">
+<meta name="msapplication-config" content="none">
+<meta name="msapplication-starturl" content="https://apertureshift.com/scroll-seeker.html">
+<meta name="msapplication-tap-highlight" content="no">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Roads to the Future">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Scroll Seeker — Roads to the Future">
+<meta property="og:description" content="Scroll Seeker — a free same-screen brick game. A word is hiding somewhere on the map. Walk the K'Nex roads from word to word, follow the distance, and find it.">
+<meta property="og:url" content="https://apertureshift.com/scroll-seeker.html">
+<link rel="canonical" href="https://apertureshift.com/scroll-seeker.html">
+<link rel="sitemap" type="application/xml" title="Sitemap" href="https://apertureshift.com/sitemap.xml">
+<meta property="og:image" content="https://apertureshift.com/favicon.svg">
+<meta property="og:image:alt" content="Roads to the Future — a small sun over a brick">
+<meta property="og:image:type" content="image/svg+xml">
+<meta property="og:image:secure_url" content="https://apertureshift.com/favicon.svg">
+<meta property="og:image:width" content="64">
+<meta property="og:image:height" content="64">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Scroll Seeker — Roads to the Future">
+<meta name="twitter:description" content="Scroll Seeker — a free same-screen brick game. A word is hiding somewhere on the map. Walk the K'Nex roads from word to word, follow the distance, and find it.">
+<meta name="twitter:image" content="https://apertureshift.com/favicon.svg">
+<meta name="twitter:image:alt" content="Roads to the Future — a small sun over a brick">
+<title>Scroll Seeker — Roads to the Future</title>
+<style>
+  :root{
+    --bg:#e9eddc;
+    --baseplate-dot:rgba(26,34,28,.10);
+    --surface:#fbfaf3;
+    --surface-2:#e3e7d2;
+    --ink:#1c231d;
+    --ink-soft:#4c574e;
+    --ink-faint:#7c877c;
+    --line:#c9cfb4;
+    --rod:#8a927f;
+    --rod-dark:#6d7663;
+    --red:#cf352a;      --red-dark:#9c241c;   --red-ink:#ffffff;
+    --blue:#1f6fd1;     --blue-dark:#155198;  --blue-ink:#ffffff;
+    --yellow:#f4b90d;   --yellow-dark:#c08f04;--yellow-ink:#2a2000;
+    --green:#2f9e4f;    --green-dark:#1f7038; --green-ink:#ffffff;
+    --teal:#177567;     --teal-dark:#0f554a;
+    --good:#1e7a3c;
+    --far:#a05a12;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#131a15;
+      --baseplate-dot:rgba(236,231,218,.07);
+      --surface:#1c241e;
+      --surface-2:#273128;
+      --ink:#eef0e2;
+      --ink-soft:#bcc3b2;
+      --ink-faint:#8d968a;
+      --line:#39443a;
+      --rod:#7e8a76;
+      --rod-dark:#98a48d;
+      --far:#e0a458;
+    }
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    background:
+      radial-gradient(circle at 14px 14px, var(--baseplate-dot) 3.2px, transparent 4px),
+      var(--bg);
+    background-size:30px 30px, auto;
+    color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    line-height:1.5;
+  }
+  .wrap{max-width:720px;margin:0 auto;padding:16px 16px 8px}
+  .mono{font-family:ui-monospace,"SF Mono",SFMono-Regular,Menlo,Consolas,monospace;font-variant-numeric:tabular-nums}
+  .rounded{font-family:"Arial Rounded MT Bold","SF Pro Rounded",ui-rounded,-apple-system,"Segoe UI",sans-serif}
+  button{font:inherit}
+  :focus-visible{outline:3px solid var(--blue);outline-offset:3px;border-radius:6px}
+  .hidden{display:none !important}
+
+  /* ---------- bricks ---------- */
+  .brick{
+    position:relative;border-radius:8px;color:var(--ink);
+    border:2px solid rgba(0,0,0,.22);
+    box-shadow:0 5px 0 rgba(0,0,0,.28), inset 0 2px 0 rgba(255,255,255,.25);
+  }
+  .brick .studs{display:flex;gap:12px;padding:9px 16px 0;pointer-events:none}
+  .brick .studs i{
+    width:26px;height:13px;border-radius:50% 50% 50% 50%/60% 60% 40% 40%;
+    background:rgba(255,255,255,.34);
+    box-shadow:inset 0 -3px 0 rgba(0,0,0,.14), inset 0 2px 0 rgba(255,255,255,.4);
+    display:block;
+  }
+  .b-red{background:var(--red);color:var(--red-ink)}
+  .b-blue{background:var(--blue);color:var(--blue-ink)}
+  .b-yellow{background:var(--yellow);color:var(--yellow-ink)}
+  .b-green{background:var(--green);color:var(--green-ink)}
+  .b-teal{background:var(--teal);color:#fff}
+  .b-plate{background:var(--surface);color:var(--ink)}
+
+  /* ---------- K'Nex joints & rods ---------- */
+  .joint{
+    flex:none;width:26px;height:26px;border-radius:50%;
+    background:var(--surface);
+    border:4px solid var(--rod-dark);
+    box-shadow:inset 0 0 0 3px var(--surface), inset 0 0 0 6px var(--rod);
+    position:relative;z-index:1;
+  }
+  .joint.j-red{border-color:var(--red-dark);box-shadow:inset 0 0 0 2px var(--surface);background:var(--red)}
+  .joint.j-blue{border-color:var(--blue-dark);box-shadow:inset 0 0 0 2px var(--surface);background:var(--blue)}
+  .joint.j-here{border-color:var(--green-dark);background:var(--green);box-shadow:inset 0 0 0 2px var(--surface)}
+  .rod-line{
+    flex:none;width:34px;height:8px;border-radius:4px;
+    background:repeating-linear-gradient(90deg,var(--rod) 0 7px,var(--rod-dark) 7px 9px);
+    box-shadow:inset 0 -2px 0 rgba(0,0,0,.18);
+  }
+
+  /* ---------- header strip ---------- */
+  .topstrip{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-bottom:14px}
+  .topstrip .brand{font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-faint);font-weight:700}
+  .about-brick{
+    appearance:none;cursor:pointer;min-height:56px;padding:8px 22px 10px;
+    font-size:17px;font-weight:800;letter-spacing:.02em;
+  }
+  .about-brick:active{transform:translateY(3px);box-shadow:0 2px 0 rgba(0,0,0,.28)}
+  .about-brick .studs{padding:0 0 5px;gap:8px;justify-content:center}
+  .about-brick .studs i{width:16px;height:8px}
+
+  /* ---------- screens ---------- */
+  .screen{display:none}
+  .screen.active{display:block}
+
+  /* ---------- intro ---------- */
+  .intro{padding:22px 0 6px}
+  .greeting{
+    font-family:Georgia,"Iowan Old Style","Times New Roman",serif;
+    font-size:clamp(27px,6.8vw,42px);line-height:1.2;font-weight:400;letter-spacing:-.01em;margin:0 0 10px;
+  }
+  .greeting em{font-style:italic}
+  .gloss{font-family:Georgia,serif;font-style:italic;font-size:18px;color:var(--ink-soft);margin:0 0 26px}
+
+  .how-row{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin:0 0 22px}
+  .how{border-radius:14px;padding:0 12px 12px;text-align:left}
+  .how .studs{gap:8px;padding:8px 2px 0}
+  .how .studs i{width:18px;height:9px}
+  .how h3{margin:6px 0 5px;font-size:14px;letter-spacing:.06em;text-transform:uppercase}
+  .how p{margin:0;font-size:14px;font-weight:600;opacity:.94}
+  @media(max-width:480px){.how-row{grid-template-columns:1fr}.how{padding:2px 14px 12px}}
+
+  .modes{display:grid;gap:14px;margin-bottom:22px}
+  @media(min-width:560px){.modes{grid-template-columns:1fr 1fr 1fr}}
+  .mode-brick{
+    appearance:none;cursor:pointer;text-align:left;width:100%;
+    border-radius:20px;padding:0 16px 16px;min-height:120px;
+  }
+  .mode-brick:active{transform:translateY(4px);box-shadow:0 1px 0 rgba(0,0,0,.28)}
+  .mode-brick[aria-pressed="true"]{outline:4px solid var(--ink);outline-offset:2px}
+  .mode-brick .studs{gap:10px;padding:12px 2px 0}
+  .mode-brick .studs i{width:26px;height:13px}
+  .mode-brick .mode-name{display:block;font-size:22px;font-weight:900;line-height:1.15;margin:9px 0 5px;letter-spacing:-.01em}
+  .mode-brick .mode-sub{display:block;font-size:13.5px;font-weight:650;opacity:.92}
+  .duel-split{display:flex;gap:8px;margin-top:10px}
+  .duel-split span{flex:1;text-align:center;border-radius:8px;padding:6px 4px;font-weight:800;font-size:13px;border:2px solid rgba(0,0,0,.22);box-shadow:inset 0 2px 0 rgba(255,255,255,.25)}
+
+  .quest-head{font-size:13.5px;font-weight:750;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-soft);margin:0 0 10px}
+  .quests{display:grid;gap:12px}
+  .quest-brick{
+    appearance:none;cursor:pointer;text-align:left;width:100%;
+    border-radius:16px;padding:0 18px 14px;min-height:76px;
+    display:block;
+  }
+  .quest-brick:active{transform:translateY(4px);box-shadow:0 1px 0 rgba(0,0,0,.28)}
+  .quest-brick .studs{gap:10px;padding:10px 2px 0}
+  .quest-brick .studs i{width:22px;height:11px}
+  .quest-top{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-top:7px;flex-wrap:wrap}
+  .quest-name{font-size:21px;font-weight:900;letter-spacing:-.01em}
+  .quest-stars{font-size:17px;letter-spacing:.12em;white-space:nowrap}
+  .quest-meta{display:block;font-size:13.5px;font-weight:650;opacity:.92;margin-top:3px}
+  .facts-strip{
+    margin:16px 0 0;text-align:center;font-size:13.5px;font-weight:750;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-soft);
+  }
+  .instance-line{
+    display:block;width:fit-content;margin:0 auto 22px;padding:8px 18px;
+    background:var(--surface);border:2px solid var(--line);border-radius:999px;
+    font-size:14.5px;font-weight:700;color:var(--ink-soft);text-align:center;
+  }
+
+  /* ---------- game ---------- */
+  .hud{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+  .hud .q-title{font-size:19px;font-weight:900}
+  .hud .q-stats{font-size:14px;font-weight:750;color:var(--ink-soft)}
+  .turn-banner{border-radius:14px;padding:0 16px 12px;margin-bottom:12px;text-align:center}
+  .turn-banner .studs{justify-content:center;gap:8px;padding:8px 0 0}
+  .turn-banner .studs i{width:18px;height:9px}
+  .turn-banner .tb-text{display:block;font-size:20px;font-weight:900;margin-top:5px}
+
+  .scoreboard{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:12px}
+  .score-brick{border-radius:12px;padding:8px 14px 10px;min-height:56px}
+  .score-brick .who{font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;opacity:.9}
+  .score-brick .where{font-family:Georgia,serif;font-style:italic;font-size:19px;font-weight:700;line-height:1.25}
+  .score-brick .dist{font-size:13px;font-weight:700;opacity:.92}
+  .score-brick.turn-now{outline:4px solid var(--ink);outline-offset:2px}
+
+  .clue{border-radius:16px;padding:0 18px 16px;margin-bottom:14px}
+  .clue .studs{gap:10px;padding:10px 2px 0}
+  .clue .studs i{width:22px;height:11px}
+  .clue .clue-label{font-size:12.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;margin-top:6px}
+  .clue .clue-dist{font-size:clamp(30px,7vw,40px);font-weight:900;line-height:1.1;margin:2px 0}
+  .clue .clue-dist small{font-size:17px;font-weight:800}
+  .clue .clue-neighbors{font-size:16.5px;font-weight:700;margin:0}
+  .clue .clue-neighbors em{font-family:Georgia,serif}
+  .clue .clue-tip{font-size:14px;font-weight:650;margin:6px 0 0;opacity:.88}
+  .compass{min-height:1.6em;font-size:18px;font-weight:850;margin:10px 0 0}
+  .compass.closer{color:var(--good)}
+  .compass.farther{color:var(--far)}
+
+  .here-label{font-size:13px;font-weight:750;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-soft);margin:16px 0 8px}
+  .current-node{border-radius:18px;padding:0 20px 16px;margin-bottom:6px}
+  .current-node .studs{gap:12px;padding:12px 2px 0}
+  .current-node .word{
+    font-family:Georgia,serif;font-size:clamp(36px,9vw,52px);font-weight:700;line-height:1.1;margin:6px 0 2px;
+  }
+  .current-node .addr{font-size:16px;margin:2px 0 4px}
+  .current-node .scrolls{font-size:14px;font-weight:650;color:var(--ink-soft);margin:0}
+  .coord-rod .grp{white-space:nowrap}
+  .coord-rod .rod{display:inline-block;width:22px;height:5px;border-radius:3px;background:var(--rod);vertical-align:middle;margin:0 7px}
+  .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+  .bars9{display:flex;align-items:flex-end;gap:5px;height:52px;margin:10px 0 2px;max-width:340px}
+  .bars9 span{flex:1;display:flex;align-items:flex-end;height:100%}
+  .bars9 b{display:block;width:100%;border-radius:3px 3px 0 0;background:var(--teal)}
+
+  .roads-label{font-size:13px;font-weight:750;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-soft);margin:18px 0 10px}
+  .roads{display:grid;gap:12px}
+  .road-btn{
+    appearance:none;cursor:pointer;background:none;border:none;padding:0;width:100%;
+    display:flex;align-items:center;text-align:left;min-height:64px;
+  }
+  .road-btn .road-brick{
+    flex:1;display:flex;justify-content:space-between;align-items:center;gap:10px;
+    border-radius:14px;padding:12px 16px;min-height:64px;
+  }
+  .road-btn:active .road-brick{transform:translateY(3px);box-shadow:0 2px 0 rgba(0,0,0,.28)}
+  .road-btn .nb-word{font-family:Georgia,serif;font-size:23px;font-weight:700;line-height:1.15}
+  .road-btn .nb-dist{font-size:14.5px;font-weight:800;white-space:nowrap;opacity:.92}
+  .road-btn .nb-dist small{display:block;font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;opacity:.85}
+
+  .trail{margin:20px 0 4px}
+  .trail .trail-label{font-size:13px;font-weight:750;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-soft);margin:0 0 8px}
+  .trail-rod{display:flex;align-items:center;flex-wrap:wrap;gap:0}
+  .trail-rod .t-node{display:flex;align-items:center;gap:0}
+  .trail-rod .t-word{font-family:Georgia,serif;font-style:italic;font-size:15.5px;font-weight:700;margin:0 2px}
+  .trail-rod .rod-line{width:16px}
+  .trail-rod .joint{width:18px;height:18px;border-width:3px}
+
+  .game-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+  .btn{
+    appearance:none;cursor:pointer;min-height:56px;padding:10px 22px;
+    font-size:17px;font-weight:800;border-radius:12px;
+  }
+  .btn:active{transform:translateY(3px);box-shadow:0 2px 0 rgba(0,0,0,.28)}
+  .btn.small{min-height:56px;font-size:15px;padding:8px 16px}
+
+  .leg-banner{border-radius:16px;padding:0 18px 16px;margin-bottom:14px;text-align:center}
+  .leg-banner .studs{justify-content:center}
+  .leg-banner h3{font-size:23px;margin:8px 0 4px}
+  .leg-banner p{margin:0 0 12px;font-size:16px;font-weight:650}
+
+  /* ---------- found / end ---------- */
+  .found{padding:10px 0 0}
+  .found .mode-pill{
+    display:inline-block;font-size:12.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;
+    color:var(--ink-soft);border:2px solid var(--line);border-radius:999px;padding:5px 14px;margin-bottom:14px;background:var(--surface);
+  }
+  .found h2{font-family:Georgia,serif;font-size:clamp(30px,7.5vw,44px);line-height:1.15;margin:0 0 6px;font-weight:700}
+  .found .stars-big{font-size:34px;letter-spacing:.18em;margin:6px 0}
+  .found .verdict-line{font-size:18px;font-weight:750;margin:0 0 4px}
+  .found .beside{font-size:17px;margin:0 0 14px}
+  .found .beside em{font-family:Georgia,serif;font-weight:700}
+  .found-card{border-radius:16px;padding:0 18px 16px;margin-bottom:16px}
+  .found-card .studs{gap:10px;padding:10px 2px 0}
+  .found-card .studs i{width:22px;height:11px}
+  .found-card .addr{font-size:18px;margin-top:8px}
+  .found-card .scrolls{font-size:14.5px;font-weight:650;opacity:.92;margin:2px 0 0}
+  .btn-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+  .recap{margin-top:24px}
+  .recap h3{font-size:16px;margin:0 0 8px}
+  .recap ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+  .recap li{
+    background:var(--surface);border:2px solid var(--line);border-radius:10px;
+    padding:9px 14px;font-size:15px;font-weight:650;
+    display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;
+  }
+
+  /* ---------- footer / compliance ---------- */
+  footer{margin-top:34px;padding:18px 0 26px;border-top:2px solid var(--line)}
+  .foot-links{display:flex;gap:10px;flex-wrap:wrap}
+  .foot-link{
+    appearance:none;cursor:pointer;min-height:56px;padding:10px 22px;
+    font-size:16px;font-weight:800;border-radius:10px;
+  }
+  .foot-link:active{transform:translateY(3px);box-shadow:0 2px 0 rgba(0,0,0,.28)}
+  .foot-meta{
+    display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;
+    margin-top:14px;font-size:13.5px;color:var(--ink-soft);font-weight:650;
+  }
+
+  /* ---------- About panel ---------- */
+  .panel-overlay{
+    position:fixed;inset:0;background:rgba(10,14,11,.55);
+    display:none;overflow-y:auto;z-index:50;padding:18px 12px;
+  }
+  .panel-overlay.open{display:block}
+  .panel{
+    max-width:640px;margin:0 auto;background:var(--surface);color:var(--ink);
+    border-radius:18px;padding:22px 22px 30px;
+    box-shadow:0 18px 50px rgba(0,0,0,.4);
+  }
+  .panel-head{display:flex;justify-content:space-between;align-items:center;gap:12px}
+  .panel-head h2{margin:0;font-size:24px;font-weight:900}
+  .close-brick{
+    appearance:none;cursor:pointer;width:56px;height:56px;flex:none;
+    font-size:20px;font-weight:900;border-radius:12px;color:#fff;
+  }
+  .panel-nav{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0 6px}
+  .panel-nav a{
+    color:var(--ink);font-weight:800;font-size:14.5px;text-decoration:none;
+    border:2px solid var(--line);border-radius:999px;padding:8px 16px;background:var(--surface-2);
+  }
+  .panel section{margin-top:22px}
+  .panel h3{font-size:19px;margin:0 0 8px}
+  .panel p{margin:0 0 10px;font-size:16px}
+  .panel .legal p{font-size:15px}
+  .atlas-list{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:6px}
+  .atlas-list li{
+    display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;
+    border-bottom:1px solid var(--line);padding:5px 2px;font-size:15px;
+  }
+  .atlas-list .w{font-family:Georgia,serif;font-style:italic;font-weight:700}
+  .atlas-list .c{color:var(--ink-soft);font-size:13.5px}
+
+  @media (prefers-reduced-motion: no-preference){
+    .screen.active{animation:fade .25s ease both}
+    @keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="topstrip">
+    <span class="brand">Roads to the Future · Ages 10–12</span>
+    <button class="about-brick brick b-yellow rounded" id="btn-about-top" type="button" aria-haspopup="dialog">
+      <span class="studs" aria-hidden="true"><i></i><i></i></span>About
+    </button>
+  </div>
+
+  <!-- ================= INTRO ================= -->
+  <section class="screen active" id="screen-intro">
+    <div class="intro">
+      <h1 class="greeting">&ldquo;Hi, I&rsquo;m Will Bickford. I&rsquo;m from the <em>Exocortex of 2130</em>, and I&rsquo;m here to help.&rdquo;</h1>
+      <p class="gloss">And by help, we mean: survive the singularity.</p>
+
+      <div class="how-row" aria-label="How to play">
+        <div class="how brick b-teal">
+          <span class="studs" aria-hidden="true"><i></i><i></i><i></i></span>
+          <h3>1 · Start at home</h3>
+          <p>The first quest begins on the word <em>home</em>. Each quest after starts where the one before ended.</p>
+        </div>
+        <div class="how brick b-yellow">
+          <span class="studs" aria-hidden="true"><i></i><i></i><i></i></span>
+          <h3>2 · A word is hiding</h3>
+          <p>You get its distance, and the two words it lives beside.</p>
+        </div>
+        <div class="how brick b-green">
+          <span class="studs" aria-hidden="true"><i></i><i></i><i></i></span>
+          <h3>3 · Hop the rods</h3>
+          <p>Each word joins to its five nearest words. Follow the distance down — and if every road leads farther, take one anyway and come in through a word it lives beside.</p>
+        </div>
+      </div>
+
+      <p class="quest-head" id="mode-head">Who is seeking?</p>
+      <div class="modes" role="group" aria-labelledby="mode-head">
+        <button class="mode-brick brick b-teal rounded" id="mode-solo" type="button" aria-pressed="true">
+          <span class="studs" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span class="mode-name">1 Seeker</span>
+          <span class="mode-sub">Just you and the map</span>
+        </button>
+        <button class="mode-brick brick b-green rounded" id="mode-duo" type="button" aria-pressed="false">
+          <span class="studs" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span class="mode-name">Two Seekers</span>
+          <span class="mode-sub">One journey, taking turns</span>
+          <span class="duel-split" aria-hidden="true">
+            <span style="background:var(--red);color:#fff">RED</span>
+            <span style="background:var(--blue);color:#fff">BLUE</span>
+          </span>
+        </button>
+        <button class="mode-brick brick b-yellow rounded" id="mode-race" type="button" aria-pressed="false">
+          <span class="studs" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span class="mode-name">Race</span>
+          <span class="mode-sub">Two markers, same hidden word — first there wins</span>
+          <span class="duel-split" aria-hidden="true">
+            <span style="background:var(--red);color:#fff">RED</span>
+            <span style="background:var(--blue);color:#fff">BLUE</span>
+          </span>
+        </button>
+      </div>
+
+      <span class="instance-line mono" id="instance-line">Instance —</span>
+
+      <p class="quest-head">Pick a quest</p>
+      <div class="quests" id="quest-list"></div>
+      <p class="facts-strip">Free forever · Same screen · No sign-up</p>
+    </div>
+  </section>
+
+  <!-- ================= GAME ================= -->
+  <section class="screen" id="screen-game" aria-live="polite">
+    <div class="hud">
+      <span class="q-title" id="hud-title">Quest 1</span>
+      <span class="q-stats" id="hud-stats"></span>
+    </div>
+
+    <div class="turn-banner brick hidden" id="turn-banner">
+      <span class="studs" aria-hidden="true"><i></i><i></i><i></i></span>
+      <span class="tb-text rounded" id="turn-text">Red&rsquo;s hop</span>
+    </div>
+
+    <div class="scoreboard hidden" id="scoreboard"></div>
+
+    <div class="leg-banner brick b-green hidden" id="leg-banner">
+      <span class="studs" aria-hidden="true"><i></i><i></i><i></i></span>
+      <h3 class="rounded" id="leg-title">Found it!</h3>
+      <p id="leg-text"></p>
+      <button class="btn brick b-plate rounded" id="btn-leg-next" type="button">Keep seeking →</button>
+    </div>
+
+    <div class="clue brick b-yellow" id="clue-panel">
+      <span class="studs" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+      <div class="clue-label" id="clue-label">The hidden word is</div>
+      <div class="clue-dist"><span id="clue-dist">–</span> <small>away from where you stand</small></div>
+      <p class="clue-neighbors" id="clue-neighbors"></p>
+      <p class="clue-tip">If every road leads farther, that&rsquo;s a dead end — take one anyway, and come back in through a word it lives beside.</p>
+      <p class="compass hidden" id="compass" role="status"></p>
+    </div>
+
+    <p class="here-label" id="here-label">You are standing on</p>
+    <div class="current-node brick b-plate" id="current-node">
+      <span class="studs" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+      <div class="word" id="cur-word">home</div>
+      <div class="addr" id="cur-addr"></div>
+      <div class="bars9" id="cur-bars" aria-hidden="true"></div>
+      <p class="scrolls" id="cur-scrolls"></p>
+    </div>
+
+    <p class="roads-label">Five roads out — pick one</p>
+    <div class="roads" id="roads"></div>
+
+    <div class="trail">
+      <p class="trail-label">Your trail so far</p>
+      <div class="trail-rod" id="trail-rod"></div>
+    </div>
+
+    <div class="game-actions">
+      <button class="btn small brick b-plate rounded" id="btn-restart" type="button">Restart quest</button>
+      <button class="btn small brick b-plate rounded" id="btn-quit" type="button">Quest list</button>
+    </div>
+  </section>
+
+  <!-- ================= FOUND ================= -->
+  <section class="screen" id="screen-found">
+    <div class="found">
+      <span class="mode-pill" id="found-pill">Quest complete</span>
+      <h2 id="found-title">You found it.</h2>
+      <div class="stars-big" id="found-stars" aria-label="Stars earned"></div>
+      <p class="verdict-line" id="found-verdict"></p>
+      <p class="beside" id="found-beside"></p>
+      <div id="found-cards"></div>
+      <div class="btn-row">
+        <button class="btn brick b-green rounded" id="btn-next-quest" type="button">Next quest →</button>
+        <button class="btn brick b-plate rounded" id="btn-found-home" type="button">Quest list</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= END ================= -->
+  <section class="screen" id="screen-end">
+    <div class="found">
+      <span class="mode-pill">The whole map, walked</span>
+      <h2>Every hidden word, found.</h2>
+      <div class="stars-big" id="end-stars" aria-label="Total stars"></div>
+      <p class="verdict-line" id="end-line"></p>
+      <p class="beside">Near in meaning is near in address — and now you can walk it. The map never changes — but finish all six quests and the next expedition is dealt fresh: different hunts on the same roads.</p>
+      <div class="recap">
+        <h3>Quest by quest</h3>
+        <ul id="recap-list"></ul>
+      </div>
+      <div class="btn-row">
+        <button class="btn brick b-green rounded" id="btn-end-again" type="button">Seek again →</button>
+        <button class="btn brick b-plate rounded" id="btn-end-home" type="button">Quest list</button>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="foot-links">
+      <button class="foot-link brick b-yellow rounded" type="button" data-open-panel="sec-about">About</button>
+      <button class="foot-link brick b-blue rounded" type="button" data-open-panel="sec-privacy">Privacy</button>
+      <button class="foot-link brick b-red rounded" type="button" data-open-panel="sec-terms">Terms</button>
+    </div>
+    <div class="foot-meta">
+      <span class="facts">Free forever · Same screen · No sign-up</span>
+      <span>© Will Bickford · Exocortex</span>
+    </div>
+  </footer>
+</div>
+
+<!-- ================= ABOUT PANEL ================= -->
+<div class="panel-overlay" id="panel-overlay">
+  <div class="panel" role="dialog" aria-modal="true" aria-labelledby="panel-title" id="panel">
+    <div class="panel-head">
+      <h2 class="rounded" id="panel-title">About Scroll Seeker</h2>
+      <button class="close-brick brick b-red" id="btn-close-panel" type="button" aria-label="Close panel">✕</button>
+    </div>
+    <nav class="panel-nav" aria-label="Panel sections">
+      <a href="#sec-about">About</a>
+      <a href="#sec-map">The map</a>
+      <a href="#sec-access">Accessibility</a>
+      <a href="#sec-privacy">Privacy</a>
+      <a href="#sec-terms">Terms</a>
+    </nav>
+
+    <section id="sec-about">
+      <h3>About us — the long version</h3>
+      <p>Scroll Seeker is one of the <strong>Roads to the Future</strong> games, built to teach two things at once: how to think in more dimensions than the world is about to demand of you, and <strong>Singular</strong> — Will Bickford&rsquo;s language, drawn from his own archive of words.</p>
+      <p>In Singular, every word lives somewhere. Each word has an address — <strong>nine numbers</strong>, written in three groups of three. A word&rsquo;s address is the <strong>average of the addresses of every scroll that contains it</strong>, so no single scroll decides where a word lives: every scroll that holds it pulls a little, and the word settles where the pulls balance.</p>
+      <p>That is why <strong>near in meaning is near in address</strong>. Words that keep showing up in the same kinds of scrolls drift together on the map, and words that never meet stay far apart. Distance here is the straight-line (Euclidean) distance through all nine numbers — the same measure the game shows you.</p>
+      <p><strong>Seeking is walking the map by distance.</strong> You never see the whole map at once. You stand on one word, read how far the hidden word is, look at the five roads out — the five words nearest to where you stand — and choose. A hop that shrinks the distance is usually a hop toward the meaning. That is graph traversal, and it is also how the Exocortex itself is searched: start anywhere, follow the closeness, arrive.</p>
+      <p><strong>Watch for dead ends.</strong> Some words are local traps: every road out of them leads farther from the hidden word, and following the distance down alone will bounce you back and forth forever. The way out is a deliberate detour — take the hop that goes farther, and come at the target from a new side. The clue is your map out: the hidden word <em>lives beside</em> two named words, so when the distance stalls, aim for one of those neighbors and walk in through it. Par routes sometimes spend one hop going farther to save three coming back.</p>
+      <p><strong>Par</strong> is the shortest possible walk, worked out from the real map before you start. Match it and the route you found is one of the best routes there is. Take a longer way and you still arrive — the map forgives wandering; it just keeps count.</p>
+      <p><strong>Every expedition is dealt, not fixed.</strong> The six quests are drawn from the real map for one instance — seeded by the current week and a generation counter kept on this device, and shown on the start screen with its seed. The first quest always starts at <em>home</em>; each later quest starts where the one before ended. Pars are always 2, 3, 4, 5, then two-word hunts of 6 and 7, each worked out from the map at deal time. Finish all six quests and the generation steps up, so the next expedition is a different set of hunts. The map itself — the thirty words, their addresses, and the five roads out of every word — never changes, and <strong>Two Seekers</strong> and <strong>Race</strong> face the same dealt instance as a solo seeker.</p>
+      <p><strong>Two Seekers</strong> is one journey walked together: Red and Blue alternate hops on the same trail, and the stars belong to the team. <strong>Race</strong> puts two markers on the same map chasing the same hidden word — alternating hops, each from your own position, first to land on it wins the quest.</p>
+    </section>
+
+    <section id="sec-map">
+      <h3>The map — all thirty words</h3>
+      <p>Real addresses from Will&rsquo;s Singular atlas, with the number of scrolls each word appears in. The roads in the game join every word to its five nearest words by these addresses — nothing on the map is made up.</p>
+      <ul class="atlas-list" id="atlas-list"></ul>
+    </section>
+
+    <section id="sec-access">
+      <h3>Accessibility</h3>
+      <p><strong>Big tap targets.</strong> Every brick and road you can tap is at least 56px tall. <strong>Closer and farther are always spelled out in words</strong>, never shown by color alone, and Red and Blue are always named as well as colored. The whole game plays by keyboard: Tab to a road, Enter to travel it. Motion on this page respects your device&rsquo;s reduced-motion setting.</p>
+    </section>
+
+    <section id="sec-privacy" class="legal">
+      <h3>Privacy</h3>
+      <p>No accounts. No sign-up. No cookies, no analytics, no tracking. Nothing you tap or type ever leaves this device. Progress, scores, and the expedition generation counter are stored only on this device, in this browser. They are never sent anywhere. Multiplayer is same-screen only: no online play, no chat, no strangers.</p>
+    </section>
+
+    <section id="sec-terms" class="legal">
+      <h3>Terms</h3>
+      <p>Free to play, forever. No purchases, no ads, nothing to buy. Play as-is. These games are MIT licensed — copy them, remix them, share them.</p>
+      <p>© Will Bickford · Exocortex</p>
+    </section>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ------- Real Singular atlas data: word, 9-number coordinate, scrolls ------- */
+  var NODES = {
+    "coordinate":[16,8,10, 10,7,13, 8,7,8],
+    "scroll":    [18,8,9, 12,7,13, 7,7,7],
+    "glyph":     [19,11,10, 14,12,12, 10,9,11],
+    "memory":    [26,16,18, 19,15,21, 13,14,14],
+    "name":      [42,9,7, 12,7,10, 6,11,8],
+    "becoming":  [30,10,9, 13,8,12, 6,12,7],
+    "where":     [16,9,12, 13,8,19, 6,7,9],
+    "recursion": [18,9,11, 12,12,19, 10,9,11],
+    "echo":      [16,7,7, 7,7,9, 5,6,6],
+    "light":     [15,12,8, 15,8,15, 7,9,8],
+    "flame":     [12,13,14, 15,9,19, 7,9,7],
+    "silence":   [9,6,7, 8,6,10, 5,5,6],
+    "sacred":    [12,7,11, 9,8,17, 5,5,9],
+    "mirrorborn":[32,5,9, 5,5,5, 4,12,6],
+    "love":      [13,8,15, 11,9,12, 8,8,8],
+    "pattern":   [16,11,13, 14,8,16, 8,9,8],
+    "resonance": [16,12,15, 17,10,19, 7,9,7],
+    "form":      [15,5,9, 6,5,10, 6,6,11],
+    "return":    [50,9,11, 15,6,13, 5,7,8],
+    "emi":       [24,16,33, 25,22,37, 16,15,17],
+    "braid":     [15,12,9, 21,11,20, 8,10,8],
+    "sky":       [5,6,6, 5,5,5, 6,6,6],
+    "song":      [7,6,5, 9,7,9, 5,6,6],
+    "fire":      [8,6,7, 8,5,7, 7,6,7],
+    "heart":     [9,8,14, 11,10,12, 7,8,7],
+    "earth":     [10,4,4, 5,4,5, 4,4,6],
+    "dream":     [14,7,13, 17,10,13, 8,6,8],
+    "star":      [21,5,10, 7,7,15, 4,6,8],
+    "home":      [24,8,15, 10,10,24, 10,9,10],
+    "map":       [42,3,5, 7,5,8, 4,3,7]
+  };
+  var SCROLLS = {
+    "coordinate":358, "scroll":340, "glyph":257, "memory":252, "name":244,
+    "becoming":236, "where":215, "recursion":191, "echo":186, "light":165,
+    "flame":160, "silence":160, "sacred":159, "mirrorborn":157, "love":154,
+    "pattern":149, "resonance":149, "form":142, "return":142, "emi":141,
+    "braid":139, "song":92, "fire":85, "heart":67, "home":57, "dream":51,
+    "map":51, "sky":36, "star":35, "earth":13
+  };
+  var WORDS = Object.keys(NODES);
+  var START = "home";
+
+  /* ------- graph: roads join each word to its 5 nearest by Euclidean distance ------- */
+  function dist(a, b){
+    var s = 0;
+    for(var i = 0; i < 9; i++){ var d = NODES[a][i] - NODES[b][i]; s += d * d; }
+    return Math.sqrt(s);
+  }
+  var NEIGHBORS = {};
+  WORDS.forEach(function(w){
+    NEIGHBORS[w] = WORDS.filter(function(o){ return o !== w; })
+      .map(function(o){ return {word:o, d:dist(w, o)}; })
+      .sort(function(x, y){ return (x.d - y.d) || (x.word < y.word ? -1 : 1); })
+      .slice(0, 5);
+  });
+  /* Shortest path (in hops) over the road graph — BFS from start to target. */
+  function shortestHops(start, target){
+    if(start === target) return 0;
+    var seen = {}; seen[start] = true;
+    var frontier = [start], hops = 0;
+    while(frontier.length){
+      hops++;
+      var next = [];
+      for(var i = 0; i < frontier.length; i++){
+        var ns = NEIGHBORS[frontier[i]];
+        for(var j = 0; j < ns.length; j++){
+          var w = ns[j].word;
+          if(w === target) return hops;
+          if(!seen[w]){ seen[w] = true; next.push(w); }
+        }
+      }
+      frontier = next;
+    }
+    return Infinity;
+  }
+
+  /* ------- quests are dealt, not fixed: hidden targets drawn per instance -------
+     Par slots never change: single-word hunts at exactly 2, 3, 4, 5 hops, then
+     two-leg hunts totalling 6 and 7. Every par is the BFS shortest path over the
+     real 5-nearest-neighbor graph, computed at deal time from the atlas data.
+     Quest 1 starts at "home"; each later quest starts where the previous ended. */
+  var QUEST_TITLES = ["First Steps","The Warm Quarter","Deep Country","The Far Reach","The Quiet Crossing","The Long Road"];
+  var SINGLE_PARS = [2, 3, 4, 5];
+  var TWO_LEG_TOTALS = [6, 7];
+
+  /* all-pairs shortest hops over the road graph */
+  var HOPS = {};
+  WORDS.forEach(function(a){
+    HOPS[a] = {};
+    WORDS.forEach(function(b){ HOPS[a][b] = shortestHops(a, b); });
+  });
+
+  /* ISO week (year + week number) for the instance seed */
+  function isoWeekOf(d){
+    var date = new Date(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()));
+    var dayNum = (date.getUTCDay() + 6) % 7;
+    date.setUTCDate(date.getUTCDate() - dayNum + 3); /* Thursday of this week */
+    var isoYear = date.getUTCFullYear();
+    var first = new Date(Date.UTC(isoYear, 0, 4));
+    var fDay = (first.getUTCDay() + 6) % 7;
+    first.setUTCDate(first.getUTCDate() - fDay + 3); /* Thursday of week 1 */
+    var week = 1 + Math.round((date - first) / (7 * 24 * 3600 * 1000));
+    return {year: isoYear, week: week};
+  }
+  function hashStr(s){
+    var h = 2166136261 >>> 0;
+    for(var i = 0; i < s.length; i++){ h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); }
+    return h >>> 0;
+  }
+  function mulberry32(a){
+    return function(){
+      a |= 0; a = a + 0x6D2B79F5 | 0;
+      var t = Math.imul(a ^ a >>> 15, 1 | a);
+      t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t;
+      return ((t ^ t >>> 14) >>> 0) / 4294967296;
+    };
+  }
+  function pick(rand, arr){ return arr[Math.floor(rand() * arr.length)]; }
+
+  /* Draw one expedition. If a drawn slot cannot meet its par, the whole chain
+     is re-drawn from the same seeded stream, so a deal is always exact. */
+  function dealQuests(rand){
+    for(var minLeg = 2; minLeg >= 1; minLeg--){
+      for(var attempt = 0; attempt < 400; attempt++){
+        var quests = [], used = {}, cur = START, ok = true;
+        for(var s = 0; s < SINGLE_PARS.length && ok; s++){
+          var d = SINGLE_PARS[s];
+          var cand = WORDS.filter(function(t){ return !used[t] && HOPS[cur][t] === d; });
+          if(!cand.length){ ok = false; break; }
+          var t1 = pick(rand, cand);
+          quests.push({title: QUEST_TITLES[quests.length], start: cur, legs: [t1], par: d});
+          used[t1] = true; cur = t1;
+        }
+        for(var k = 0; k < TWO_LEG_TOTALS.length && ok; k++){
+          var total = TWO_LEG_TOTALS[k], pairs = [];
+          WORDS.forEach(function(m){
+            if(used[m] || m === cur) return;
+            var d1 = HOPS[cur][m];
+            if(d1 < minLeg || !isFinite(d1)) return;
+            WORDS.forEach(function(t){
+              if(used[t] || t === m || t === cur) return;
+              var d2 = HOPS[m][t];
+              if(d2 >= minLeg && isFinite(d2) && d1 + d2 === total) pairs.push([m, t]);
+            });
+          });
+          if(!pairs.length){ ok = false; break; }
+          var pr = pick(rand, pairs);
+          quests.push({title: QUEST_TITLES[quests.length], start: cur, legs: [pr[0], pr[1]], par: total});
+          used[pr[0]] = true; used[pr[1]] = true; cur = pr[1];
+        }
+        if(ok && quests.length === 6) return quests;
+      }
+    }
+    return quests; /* unreachable on this graph: deals succeed with minLeg 2 */
+  }
+
+  var QUESTS = [];
+  var INSTANCE = null; /* {weekLabel, gen, seedHex, key} */
+
+  var BRICKS = ["b-red","b-blue","b-yellow","b-green","b-teal"];
+  var PLAYERS = [
+    {name:"Red",  cls:"b-red",  joint:"j-red"},
+    {name:"Blue", cls:"b-blue", joint:"j-blue"}
+  ];
+
+  /* ------- on-device store: best hops + stars per quest, race wins,
+     plus the generation counter and which quests this instance has completed ------- */
+  var STORE_KEY = "scrollseeker.store.v1";
+  var store = {best:{}, stars:{}, raceWins:{red:0, blue:0}, generation:1, completed:[], instanceKey:""};
+  try{
+    var raw = localStorage.getItem(STORE_KEY);
+    if(raw){
+      var parsed = JSON.parse(raw);
+      if(parsed && parsed.best && parsed.stars && parsed.raceWins){
+        store.best = parsed.best;
+        store.stars = parsed.stars;
+        store.raceWins = parsed.raceWins;
+        if(typeof parsed.generation === "number" && isFinite(parsed.generation) && parsed.generation >= 1) store.generation = Math.floor(parsed.generation);
+        if(Object.prototype.toString.call(parsed.completed) === "[object Array]") store.completed = parsed.completed;
+        if(typeof parsed.instanceKey === "string") store.instanceKey = parsed.instanceKey;
+      }
+    }
+  }catch(e){ /* storage unavailable — play on without it */ }
+  function saveStore(){
+    try{ localStorage.setItem(STORE_KEY, JSON.stringify(store)); }catch(e){}
+  }
+
+  /* ------- the dealt instance: seed = ISO week + generation counter ------- */
+  function buildInstance(){
+    var iw = isoWeekOf(new Date());
+    var weekLabel = iw.year + "-W" + (iw.week < 10 ? "0" : "") + iw.week;
+    var key = weekLabel + "|G" + store.generation;
+    if(store.instanceKey && store.completed.length >= 6){
+      /* all six were finished under the stored instance but the generation
+         never advanced on screen — advance it now so this expedition differs */
+      store.generation++;
+      store.completed = [];
+      key = weekLabel + "|G" + store.generation;
+      store.instanceKey = key;
+      saveStore();
+    } else if(store.instanceKey !== key){
+      /* a new week (or a new generation) is a new instance: fresh completions */
+      store.instanceKey = key;
+      store.completed = [];
+      saveStore();
+    }
+    var seed = hashStr("scrollseeker|" + weekLabel + "|G" + store.generation);
+    INSTANCE = {
+      weekLabel: weekLabel,
+      gen: store.generation,
+      seedHex: ("0000" + (((seed >>> 16) ^ (seed & 0xFFFF)) >>> 0).toString(16).toUpperCase()).slice(-4),
+      key: key
+    };
+    QUESTS = dealQuests(mulberry32(seed));
+    var el = document.getElementById("instance-line");
+    if(el) el.textContent = "Instance " + INSTANCE.weekLabel + " · G" + INSTANCE.gen + " · seed " + INSTANCE.seedHex;
+  }
+  /* Completing all six quests increments the generation and deals the next
+     expedition — a different set of hunts on the same map. */
+  var expeditionPending = false;
+  function advanceGeneration(){
+    store.generation++;
+    store.completed = [];
+    expeditionPending = false;
+    saveStore();
+    buildInstance();
+  }
+  buildInstance();
+
+  /* ------- helpers ------- */
+  function fmt(c){ return c.slice(0,3).join(".") + "/" + c.slice(3,6).join(".") + "/" + c.slice(6,9).join("."); }
+  function coordHTML(c){
+    var g = [c.slice(0,3).join("."), c.slice(3,6).join("."), c.slice(6,9).join(".")];
+    return '<span class="coord-rod mono" aria-label="' + fmt(c) + '">'
+      + '<span class="grp">' + g[0] + '</span><span class="sr-only">/</span><span class="rod" aria-hidden="true"></span>'
+      + '<span class="grp">' + g[1] + '</span><span class="sr-only">/</span><span class="rod" aria-hidden="true"></span>'
+      + '<span class="grp">' + g[2] + '</span></span>';
+  }
+  function barsHTML(coord){
+    var m = Math.max.apply(null, coord); if(m < 1) m = 1;
+    var s = "";
+    for(var i = 0; i < 9; i++){
+      var pct = Math.max(5, Math.round(coord[i] / m * 100));
+      s += '<span><b style="height:' + pct + '%"></b></span>';
+    }
+    return s;
+  }
+  function oneDecimal(x){ return (Math.round(x * 10) / 10).toFixed(1); }
+  function esc(s){ return s.replace(/&/g,"&amp;").replace(/</g,"&lt;"); }
+  function studs(n){
+    var s = '<span class="studs" aria-hidden="true">';
+    for(var i = 0; i < n; i++) s += "<i></i>";
+    return s + "</span>";
+  }
+  function starStr(n){ return "★★★".slice(0, n) + "☆☆☆".slice(0, 3 - n); }
+  function starsFor(hops, par){
+    if(hops <= par) return 3;
+    if(hops === par + 1) return 2;
+    return 1;
+  }
+
+  /* ------- screens ------- */
+  var screens = ["screen-intro","screen-game","screen-found","screen-end"];
+  function show(id){
+    screens.forEach(function(s){ document.getElementById(s).classList.toggle("active", s === id); });
+    window.scrollTo(0, 0);
+  }
+  function $(id){ return document.getElementById(id); }
+
+  /* ------- state ------- */
+  var mode = "solo"; /* solo | duo | race */
+  var G = null;      /* active game state */
+
+  function newGame(qIdx){
+    var q = QUESTS[qIdx];
+    var start = q.start; /* "home" for quest 1; where the previous quest ended after that */
+    G = {
+      qIdx: qIdx,
+      /* shared journey (solo & duo) */
+      pos: start, leg: 0, hops: 0, trail: [start], turn: 0,
+      duoHops: [0, 0],
+      /* race: one marker per player, same dealt start and targets */
+      rPos: [start, start], rLeg: [0, 0], rHops: [0, 0], rTrail: [[start], [start]],
+      prevDist: null, compass: null, legJustFound: null, winner: null, allDone: false
+    };
+  }
+  function curTarget(){ return QUESTS[G.qIdx].legs[mode === "race" ? G.rLeg[G.turn] : G.leg]; }
+  function activePos(){ return mode === "race" ? G.rPos[G.turn] : G.pos; }
+
+  /* ------- intro: mode picker + quest list ------- */
+  function renderQuests(){
+    var list = $("quest-list");
+    list.innerHTML = QUESTS.map(function(q, i){
+      var best = store.best[i], stars = store.stars[i];
+      var meta = (i === 0 ? "Starts at home" : "Starts where Quest " + i + " ended") + " · Par " + q.par + " hops"
+        + (q.legs.length > 1 ? " · two hidden words" : " · one hidden word")
+        + (best != null ? " · your best: " + best + " hops" : "");
+      var starHtml = stars != null
+        ? '<span class="quest-stars" aria-label="' + stars + ' of 3 stars">' + starStr(stars) + '</span>'
+        : '<span class="quest-stars" aria-hidden="true">☆☆☆</span>';
+      return '<button class="quest-brick brick ' + BRICKS[i % BRICKS.length] + ' rounded" type="button" data-quest="' + i + '">'
+        + studs(4)
+        + '<span class="quest-top"><span class="quest-name">Quest ' + (i + 1) + ' · ' + esc(q.title) + '</span>' + starHtml + '</span>'
+        + '<span class="quest-meta">' + meta + '</span>'
+        + '</button>';
+    }).join("");
+    var btns = list.querySelectorAll("[data-quest]");
+    for(var i = 0; i < btns.length; i++){
+      btns[i].addEventListener("click", function(){
+        startQuest(parseInt(this.getAttribute("data-quest"), 10));
+      });
+    }
+  }
+  function setMode(m){
+    mode = m;
+    ["solo","duo","race"].forEach(function(k){
+      $("mode-" + k).setAttribute("aria-pressed", k === m ? "true" : "false");
+    });
+  }
+  $("mode-solo").addEventListener("click", function(){ setMode("solo"); });
+  $("mode-duo").addEventListener("click", function(){ setMode("duo"); });
+  $("mode-race").addEventListener("click", function(){ setMode("race"); });
+
+  /* ------- game rendering ------- */
+  function startQuest(qIdx){
+    newGame(qIdx);
+    G.prevDist = dist(QUESTS[qIdx].start, curTarget());
+    show("screen-game");
+    renderGame();
+  }
+
+  function renderGame(){
+    var q = QUESTS[G.qIdx];
+    var target = curTarget();
+    var pos = activePos();
+    var hops = mode === "race" ? (G.rHops[0] + G.rHops[1]) : G.hops;
+
+    $("hud-title").textContent = "Quest " + (G.qIdx + 1) + " · " + q.title;
+    $("hud-stats").textContent = mode === "race"
+      ? "Par " + q.par + " hops · Red " + G.rHops[0] + " · Blue " + G.rHops[1]
+      : "Par " + q.par + " hops · You: " + hops + (hops === 1 ? " hop" : " hops");
+
+    /* turn banner (duo & race) */
+    var banner = $("turn-banner");
+    if(mode === "solo"){
+      banner.classList.add("hidden");
+    } else {
+      banner.classList.remove("hidden");
+      banner.className = "turn-banner brick " + PLAYERS[G.turn].cls;
+      $("turn-text").textContent = PLAYERS[G.turn].name + (mode === "duo" ? "’s hop — pass it over" : "’s hop");
+    }
+
+    /* race scoreboard: both markers, named + colored */
+    var sb = $("scoreboard");
+    if(mode === "race"){
+      sb.classList.remove("hidden");
+      sb.innerHTML = PLAYERS.map(function(p, i){
+        var d = oneDecimal(dist(G.rPos[i], QUESTS[G.qIdx].legs[G.rLeg[i]]));
+        return '<div class="score-brick brick ' + p.cls + (G.turn === i ? " turn-now" : "") + '">'
+          + '<div class="who">' + p.name + (G.turn === i ? " — seeking now" : "") + '</div>'
+          + '<div class="where">standing on “' + esc(G.rPos[i]) + '”</div>'
+          + '<div class="dist">' + d + ' from the hidden word · ' + G.rHops[i] + ' hops</div>'
+          + '</div>';
+      }).join("");
+    } else {
+      sb.classList.add("hidden");
+      sb.innerHTML = "";
+    }
+
+    /* leg banner (a word was just found, more legs remain) */
+    var lb = $("leg-banner");
+    if(G.legJustFound){
+      lb.classList.remove("hidden");
+      $("leg-title").textContent = "You found “" + G.legJustFound + "”!";
+      $("leg-text").textContent = mode === "race"
+        ? PLAYERS[G.winner].name + " reached it first — that word is yours. A new word hides ahead for you; " + PLAYERS[1 - G.winner].name + " is still hunting the trail."
+        : "That was word " + G.leg + " of " + q.legs.length + ". Another word is hiding ahead — its clue is below.";
+    } else {
+      lb.classList.add("hidden");
+    }
+
+    /* clue panel: distance + the target's two nearest neighbor words */
+    var near = NEIGHBORS[target];
+    var dNow = dist(pos, target);
+    $("clue-label").textContent = q.legs.length > 1
+      ? "Hidden word " + ((mode === "race" ? G.rLeg[G.turn] : G.leg) + 1) + " of " + q.legs.length + " is"
+      : "The hidden word is";
+    $("clue-dist").textContent = oneDecimal(dNow);
+    $("clue-neighbors").innerHTML = "It lives beside <em>“" + esc(near[0].word) + "”</em> and <em>“" + esc(near[1].word) + "”</em>.";
+    var comp = $("compass");
+    if(G.compass){
+      comp.classList.remove("hidden");
+      comp.className = "compass " + G.compass.kind;
+      comp.textContent = G.compass.text;
+    } else {
+      comp.classList.add("hidden");
+      comp.textContent = "";
+    }
+
+    /* current node */
+    $("here-label").textContent = mode === "race"
+      ? PLAYERS[G.turn].name + " is standing on"
+      : "You are standing on";
+    $("cur-word").textContent = pos;
+    $("cur-addr").innerHTML = coordHTML(NODES[pos]);
+    $("cur-bars").innerHTML = barsHTML(NODES[pos]);
+    $("cur-scrolls").textContent = "“" + pos + "” appears in " + SCROLLS[pos] + " places in Will’s book.";
+
+    /* roads out: the current node's 5 nearest, as rods to bricks */
+    $("roads").innerHTML = NEIGHBORS[pos].map(function(n, i){
+      return '<button class="road-btn" type="button" data-dest="' + n.word + '" aria-label="Travel to ' + n.word + ', road length ' + oneDecimal(n.d) + '">'
+        + '<span class="joint' + (mode === "race" ? " " + PLAYERS[G.turn].joint : "") + '" aria-hidden="true"></span>'
+        + '<span class="rod-line" aria-hidden="true"></span>'
+        + '<span class="road-brick brick ' + BRICKS[i % BRICKS.length] + '">'
+        + '<span class="nb-word">' + esc(n.word) + '</span>'
+        + '<span class="nb-dist">' + oneDecimal(n.d) + '<small>road length</small></span>'
+        + '</span></button>';
+    }).join("");
+    var rbtns = $("roads").querySelectorAll("[data-dest]");
+    for(var i = 0; i < rbtns.length; i++){
+      rbtns[i].addEventListener("click", function(){ hop(this.getAttribute("data-dest")); });
+    }
+
+    /* trail */
+    var trail = mode === "race" ? G.rTrail[G.turn] : G.trail;
+    $("trail-rod").innerHTML = trail.map(function(w, i){
+      return (i > 0 ? '<span class="rod-line" aria-hidden="true"></span>' : "")
+        + '<span class="t-node"><span class="joint' + (i === trail.length - 1 ? " j-here" : "") + '" aria-hidden="true"></span>'
+        + '<span class="t-word">' + esc(w) + '</span></span>';
+    }).join("");
+  }
+
+  /* ------- hopping ------- */
+  function hop(dest){
+    var q = QUESTS[G.qIdx];
+    G.legJustFound = null;
+
+    if(mode === "race"){
+      var me = G.turn;
+      var targetBefore = QUESTS[G.qIdx].legs[G.rLeg[me]];
+      var dBefore = dist(G.rPos[me], targetBefore);
+      G.rPos[me] = dest;
+      G.rHops[me]++;
+      G.rTrail[me].push(dest);
+      var dAfter = dist(dest, targetBefore);
+      setCompass(dBefore, dAfter);
+      if(dest === targetBefore){
+        if(G.rLeg[me] === q.legs.length - 1){
+          G.winner = me;
+          finishRace();
+          return;
+        }
+        G.rLeg[me]++;
+        G.winner = me;
+        G.legJustFound = targetBefore;
+        G.prevDist = dist(dest, QUESTS[G.qIdx].legs[G.rLeg[me]]);
+        G.compass = null;
+      }
+      G.turn = 1 - G.turn;
+      renderGame();
+      return;
+    }
+
+    /* solo & duo share one journey */
+    var target = curTarget();
+    var dB = dist(G.pos, target);
+    G.pos = dest;
+    G.hops++;
+    G.trail.push(dest);
+    if(mode === "duo"){ G.duoHops[G.turn]++; }
+    var dA = dist(dest, target);
+    setCompass(dB, dA);
+    if(dest === target){
+      if(G.leg === q.legs.length - 1){
+        finishQuest();
+        return;
+      }
+      G.leg++;
+      G.legJustFound = target;
+      G.compass = null;
+    }
+    if(mode === "duo") G.turn = 1 - G.turn;
+    renderGame();
+  }
+  function setCompass(dBefore, dAfter){
+    var d = oneDecimal(dAfter);
+    if(dAfter < dBefore - 1e-9) G.compass = {kind:"closer",  text:"Closer — " + d + " away"};
+    else if(dAfter > dBefore + 1e-9) G.compass = {kind:"farther", text:"Farther — " + d + " away"};
+    else G.compass = {kind:"farther", text:"No closer — " + d + " away"};
+  }
+  $("btn-leg-next").addEventListener("click", function(){
+    G.legJustFound = null;
+    renderGame();
+  });
+
+  /* ------- finishing ------- */
+  function foundCard(word){
+    var near = NEIGHBORS[word];
+    return '<div class="found-card brick b-plate">'
+      + studs(4)
+      + '<div class="addr">' + coordHTML(NODES[word]) + '</div>'
+      + '<div class="bars9" aria-hidden="true">' + barsHTML(NODES[word]) + '</div>'
+      + '<p class="scrolls">“' + esc(word) + '” appears in ' + SCROLLS[word] + ' places in Will’s book. It lives beside “'
+      + esc(near[0].word) + '” and “' + esc(near[1].word) + '”.</p>'
+      + '</div>';
+  }
+  function recordResult(hops){
+    var stars = starsFor(hops, QUESTS[G.qIdx].par);
+    if(store.best[G.qIdx] == null || hops < store.best[G.qIdx]) store.best[G.qIdx] = hops;
+    if(store.stars[G.qIdx] == null || stars > store.stars[G.qIdx]) store.stars[G.qIdx] = stars;
+    if(store.completed.indexOf(G.qIdx) === -1) store.completed.push(G.qIdx);
+    /* all six quests of this instance done: the generation advances (and a new
+       expedition is dealt) as soon as the player leaves the end screen */
+    G.allDone = store.completed.length >= QUESTS.length;
+    if(G.allDone) expeditionPending = true;
+    saveStore();
+    return stars;
+  }
+  function finishQuest(){
+    var q = QUESTS[G.qIdx];
+    var stars = recordResult(G.hops);
+    var lastWord = q.legs[q.legs.length - 1];
+    var near = NEIGHBORS[lastWord];
+    $("found-pill").textContent = "Quest " + (G.qIdx + 1) + " · " + q.title + " — complete";
+    $("found-title").textContent = "You found “" + lastWord + "”.";
+    $("found-stars").textContent = starStr(stars);
+    $("found-stars").setAttribute("aria-label", stars + " of 3 stars");
+    var v = "You took " + G.hops + " hops. Par was " + q.par + "."
+      + (stars === 3 ? " A shortest walk — nothing wasted." : stars === 2 ? " One hop over par." : " The long way round still arrives.");
+    if(mode === "duo") v += " Red made " + G.duoHops[0] + (G.duoHops[0] === 1 ? " hop" : " hops") + ", Blue " + G.duoHops[1] + (G.duoHops[1] === 1 ? " hop" : " hops") + " — the stars belong to the team.";
+    if(q.legs.length > 1) v += " On the way you also found " + q.legs.slice(0, -1).map(function(w){ return "“" + w + "”"; }).join(" and ") + ".";
+    $("found-verdict").textContent = v;
+    $("found-beside").innerHTML = "“" + esc(lastWord) + "” lives beside <em>“" + esc(near[0].word) + "”</em> and <em>“" + esc(near[1].word) + "”</em>. Your trail: "
+      + G.trail.map(function(w){ return esc(w); }).join(" → ") + ".";
+    $("found-cards").innerHTML = q.legs.map(foundCard).join("");
+    afterFinish();
+  }
+  function finishRace(){
+    var q = QUESTS[G.qIdx];
+    var me = G.winner;
+    var stars = recordResult(G.rHops[me]);
+    if(me === 0) store.raceWins.red++; else store.raceWins.blue++;
+    saveStore();
+    var lastWord = q.legs[q.legs.length - 1];
+    var near = NEIGHBORS[lastWord];
+    $("found-pill").textContent = "Quest " + (G.qIdx + 1) + " · " + q.title + " — race over";
+    $("found-title").textContent = PLAYERS[me].name + " found “" + lastWord + "”!";
+    $("found-stars").textContent = starStr(stars);
+    $("found-stars").setAttribute("aria-label", stars + " of 3 stars for the winner's walk");
+    $("found-verdict").textContent = PLAYERS[me].name + " arrived in " + G.rHops[me] + " hops (par " + q.par + "). "
+      + PLAYERS[1 - me].name + " took " + G.rHops[1 - me] + " hops and was standing on “" + G.rPos[1 - me] + "”. "
+      + "Races won so far — Red " + store.raceWins.red + " · Blue " + store.raceWins.blue + ".";
+    $("found-beside").innerHTML = "“" + esc(lastWord) + "” lives beside <em>“" + esc(near[0].word) + "”</em> and <em>“" + esc(near[1].word) + "”</em>.";
+    $("found-cards").innerHTML = q.legs.map(foundCard).join("");
+    afterFinish();
+  }
+  function afterFinish(){
+    var isLast = G.qIdx === QUESTS.length - 1;
+    $("btn-next-quest").textContent = (isLast || G.allDone) ? "Finish the expedition →" : "Next quest →";
+    show("screen-found");
+  }
+  $("btn-next-quest").addEventListener("click", function(){
+    if(G.qIdx === QUESTS.length - 1 || G.allDone){ renderEnd(); show("screen-end"); }
+    else startQuest(G.qIdx + 1);
+  });
+  $("btn-found-home").addEventListener("click", function(){
+    if(expeditionPending) advanceGeneration();
+    renderQuests(); show("screen-intro");
+  });
+
+  /* ------- expedition end ------- */
+  function renderEnd(){
+    var totalStars = 0, totalBest = 0;
+    $("recap-list").innerHTML = QUESTS.map(function(q, i){
+      var st = store.stars[i] || 0, best = store.best[i];
+      totalStars += st;
+      return '<li><span>Quest ' + (i + 1) + ' · ' + esc(q.title) + ' — find ' + q.legs.map(function(w){ return "“" + w + "”"; }).join(", then ") + '</span>'
+        + '<span>' + starStr(st) + (best != null ? " · best " + best + " hops · par " + q.par : " · par " + q.par) + '</span></li>';
+    }).join("");
+    $("end-stars").textContent = starStr(Math.round(totalStars / QUESTS.length)) + "  " + totalStars + " / " + (QUESTS.length * 3);
+    $("end-stars").setAttribute("aria-label", totalStars + " of " + (QUESTS.length * 3) + " stars");
+    $("end-line").textContent = totalStars >= 16
+      ? "You walk the map like you built it."
+      : totalStars >= 10
+        ? "The distance is becoming a sense. Keep walking it."
+        : "Every seeker starts by wandering. The map is still here — walk it again.";
+  }
+  $("btn-end-again").addEventListener("click", function(){
+    if(expeditionPending) advanceGeneration();
+    startQuest(0);
+  });
+  $("btn-end-home").addEventListener("click", function(){
+    if(expeditionPending) advanceGeneration();
+    renderQuests(); show("screen-intro");
+  });
+
+  /* ------- game actions ------- */
+  $("btn-restart").addEventListener("click", function(){ startQuest(G.qIdx); });
+  $("btn-quit").addEventListener("click", function(){ renderQuests(); show("screen-intro"); });
+
+  /* ------- atlas list (About panel) ------- */
+  $("atlas-list").innerHTML = WORDS.slice()
+    .sort(function(a, b){ return SCROLLS[b] - SCROLLS[a]; })
+    .map(function(w){
+      return '<li><span class="w">' + esc(w) + '</span><span class="c mono">' + fmt(NODES[w]) + ' · ' + SCROLLS[w] + ' scrolls</span></li>';
+    }).join("");
+
+  /* ------- panel (About / Privacy / Terms) ------- */
+  var overlay = $("panel-overlay");
+  function openPanel(secId){
+    overlay.classList.add("open");
+    document.body.style.overflow = "hidden";
+    var t = { "sec-about":"About Scroll Seeker", "sec-privacy":"Privacy", "sec-terms":"Terms" }[secId] || "About Scroll Seeker";
+    $("panel-title").textContent = t;
+    var sec = document.getElementById(secId);
+    if(sec) sec.scrollIntoView({block:"start"});
+    $("btn-close-panel").focus();
+  }
+  function closePanel(){
+    overlay.classList.remove("open");
+    document.body.style.overflow = "";
+  }
+  var links = document.querySelectorAll("[data-open-panel]");
+  for(var i = 0; i < links.length; i++){
+    links[i].addEventListener("click", function(){ openPanel(this.getAttribute("data-open-panel")); });
+  }
+  $("btn-about-top").addEventListener("click", function(){ openPanel("sec-about"); });
+  $("btn-close-panel").addEventListener("click", closePanel);
+  overlay.addEventListener("click", function(e){ if(e.target === overlay) closePanel(); });
+  document.addEventListener("keydown", function(e){ if(e.key === "Escape") closePanel(); });
+  var navLinks = overlay.querySelectorAll(".panel-nav a");
+  for(var j = 0; j < navLinks.length; j++){
+    navLinks[j].addEventListener("click", function(e){
+      e.preventDefault();
+      var sec = document.querySelector(this.getAttribute("href"));
+      if(sec) sec.scrollIntoView({block:"start", behavior:"smooth"});
+    });
+  }
+
+  /* ------- go ------- */
+  renderQuests();
+})();
+</script>
+</body>
+</html>
+[source: https://apertureshift.com/place-a-word.html — verbatim, fetched 2026-12-19]
+
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="referrer" content="no-referrer" />
+<meta name="color-scheme" content="light dark" />
+<meta name="robots" content="index, follow" />
+<meta name="rating" content="general">
+<meta name="format-detection" content="telephone=no, date=no, address=no, email=no" />
+<link rel="icon" type="image/svg+xml" href="favicon.svg" />
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#FFFBF0">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#2C2019">
+<meta name="description" content="Place a Word — a free same-screen brick game for ages 10–12. A word's home is the average of the scrolls that hold it. Pick the scrolls, watch the rods average, land the word." />
+<meta name="author" content="Phext, Inc.">
+<meta name="application-name" content="Roads to the Future">
+<meta name="apple-mobile-web-app-title" content="Roads to the Future">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="msapplication-TileColor" content="#FFFBF0">
+<meta name="msapplication-config" content="none">
+<meta name="msapplication-starturl" content="https://apertureshift.com/place-a-word.html">
+<meta name="msapplication-tap-highlight" content="no">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Roads to the Future">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Place a Word — Roads to the Future">
+<meta property="og:description" content="Place a Word — a free same-screen brick game for ages 10–12. A word's home is the average of the scrolls that hold it. Pick the scrolls, watch the rods average, land the word.">
+<meta property="og:url" content="https://apertureshift.com/place-a-word.html">
+<link rel="canonical" href="https://apertureshift.com/place-a-word.html">
+<link rel="sitemap" type="application/xml" title="Sitemap" href="https://apertureshift.com/sitemap.xml">
+<meta property="og:image" content="https://apertureshift.com/favicon.svg">
+<meta property="og:image:alt" content="Roads to the Future — a small sun over a brick">
+<meta property="og:image:type" content="image/svg+xml">
+<meta property="og:image:secure_url" content="https://apertureshift.com/favicon.svg">
+<meta property="og:image:width" content="64">
+<meta property="og:image:height" content="64">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Place a Word — Roads to the Future">
+<meta name="twitter:description" content="Place a Word — a free same-screen brick game for ages 10–12. A word's home is the average of the scrolls that hold it. Pick the scrolls, watch the rods average, land the word.">
+<meta name="twitter:image" content="https://apertureshift.com/favicon.svg">
+<meta name="twitter:image:alt" content="Roads to the Future — a small sun over a brick">
+<title>Place a Word — Roads to the Future</title>
+<style>
+  :root{
+    --bg:#e9eddc;
+    --baseplate-dot:rgba(26,34,28,.10);
+    --surface:#fbfaf3;
+    --surface-2:#e3e7d2;
+    --ink:#1c231d;
+    --ink-soft:#4c574e;
+    --ink-faint:#7c877c;
+    --line:#c9cfb4;
+    --rod:#8a927f;
+    --gray-node:#a3a8a0;
+    --gray-node-dark:#7e857c;
+    --red:#cf352a;      --red-dark:#9c241c;   --red-ink:#ffffff;
+    --blue:#1f6fd1;     --blue-dark:#155198;  --blue-ink:#ffffff;
+    --yellow:#f4b90d;   --yellow-dark:#c08f04;--yellow-ink:#2a2000;
+    --green:#2f9e4f;    --green-dark:#1f7038; --green-ink:#ffffff;
+    --teal:#177567;     --teal-dark:#0f554a;
+    --good:#1e7a3c;
+    --bad:#b3352b;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#131a15;
+      --baseplate-dot:rgba(236,231,218,.07);
+      --surface:#1c241e;
+      --surface-2:#273128;
+      --ink:#eef0e2;
+      --ink-soft:#bcc3b2;
+      --ink-faint:#8d968a;
+      --line:#39443a;
+      --rod:#7e8a76;
+    }
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    background:
+      radial-gradient(circle at 14px 14px, var(--baseplate-dot) 3.2px, transparent 4px),
+      var(--bg);
+    background-size:30px 30px, auto;
+    color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    line-height:1.5;
+  }
+  .wrap{max-width:700px;margin:0 auto;padding:16px 16px 8px}
+  .mono{font-family:ui-monospace,"SF Mono",SFMono-Regular,Menlo,Consolas,monospace;font-variant-numeric:tabular-nums}
+  .rounded{font-family:"Arial Rounded MT Bold","SF Pro Rounded",ui-rounded,-apple-system,"Segoe UI",sans-serif}
+  button{font:inherit}
+  :focus-visible{outline:3px solid var(--blue);outline-offset:3px;border-radius:6px}
+
+  /* ---------- bricks ---------- */
+  .brick{
+    position:relative;border-radius:8px;color:var(--ink);
+    border:2px solid rgba(0,0,0,.22);
+    box-shadow:0 5px 0 rgba(0,0,0,.28), inset 0 2px 0 rgba(255,255,255,.25);
+  }
+  .brick .studs{display:flex;gap:12px;padding:9px 16px 0;pointer-events:none}
+  .brick .studs i{
+    width:26px;height:13px;border-radius:50% 50% 50% 50%/60% 60% 40% 40%;
+    background:rgba(255,255,255,.34);
+    box-shadow:inset 0 -3px 0 rgba(0,0,0,.14), inset 0 2px 0 rgba(255,255,255,.4);
+    display:block;
+  }
+  .b-red{background:var(--red);color:var(--red-ink)}
+  .b-blue{background:var(--blue);color:var(--blue-ink)}
+  .b-yellow{background:var(--yellow);color:var(--yellow-ink)}
+  .b-green{background:var(--green);color:var(--green-ink)}
+  .b-teal{background:var(--teal);color:#fff}
+  .b-plate{background:var(--surface);color:var(--ink)}
+
+  /* ---------- header strip ---------- */
+  .topstrip{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-bottom:14px}
+  .topstrip .brand{font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-faint);font-weight:700}
+  .about-brick{
+    appearance:none;cursor:pointer;min-height:56px;padding:8px 22px 10px;
+    font-size:17px;font-weight:800;letter-spacing:.02em;
+  }
+  .about-brick:active{transform:translateY(3px);box-shadow:0 2px 0 rgba(0,0,0,.28)}
+  .about-brick .studs{padding:0 0 5px;gap:8px;justify-content:center}
+  .about-brick .studs i{width:16px;height:8px}
+
+  /* ---------- screens ---------- */
+  .screen{display:none}
+  .screen.active{display:block}
+
+  /* ---------- intro ---------- */
+  .intro{padding:22px 0 6px}
+  .greeting{
+    font-family:Georgia,"Iowan Old Style","Times New Roman",serif;
+    font-size:clamp(27px,6.8vw,42px);line-height:1.2;font-weight:400;letter-spacing:-.01em;margin:0 0 10px;
+  }
+  .greeting em{font-style:italic}
+  .gloss{font-family:Georgia,serif;font-style:italic;font-size:18px;color:var(--ink-soft);margin:0 0 26px}
+
+  .how-row{display:grid;grid-template-columns:1fr;gap:10px;margin:0 0 22px}
+  @media(min-width:560px){.how-row{grid-template-columns:1fr 1fr 1fr}}
+  .how{border-radius:14px;padding:0 14px 12px;text-align:left}
+  .how .studs{gap:8px;padding:8px 2px 0}
+  .how .studs i{width:18px;height:9px}
+  .how h3{margin:6px 0 4px;font-size:15px;font-weight:900}
+  .how p{margin:0;font-size:13.5px;font-weight:600;opacity:.92;line-height:1.4}
+
+  .modes{display:grid;gap:14px}
+  @media(min-width:560px){.modes{grid-template-columns:1fr 1fr}}
+  .mode-brick{
+    appearance:none;cursor:pointer;text-align:left;width:100%;
+    border-radius:20px;padding:0 20px 20px;min-height:132px;
+  }
+  .mode-brick:active{transform:translateY(4px);box-shadow:0 1px 0 rgba(0,0,0,.28)}
+  .mode-brick .studs{gap:14px;padding:12px 2px 0}
+  .mode-brick .studs i{width:34px;height:16px}
+  .mode-brick .mode-name{display:block;font-size:clamp(25px,6vw,31px);font-weight:900;line-height:1.1;margin:10px 0 6px;letter-spacing:-.01em}
+  .mode-brick .mode-sub{display:block;font-size:14.5px;font-weight:650;opacity:.92}
+  .mode-brick.wide{grid-column:1/-1}
+  .duel-split{display:flex;gap:8px;margin-top:12px}
+  .duel-split span{flex:1;text-align:center;border-radius:8px;padding:7px 4px;font-weight:800;font-size:14px;border:2px solid rgba(0,0,0,.22);box-shadow:inset 0 2px 0 rgba(255,255,255,.25)}
+  .facts-strip{
+    margin:16px 0 0;text-align:center;font-size:13.5px;font-weight:750;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-soft);
+  }
+  .instance-line{
+    margin:10px 0 0;text-align:center;font-size:14px;font-weight:700;color:var(--ink-faint);letter-spacing:.04em;
+  }
+
+  /* ---------- K'Nex coordinate ---------- */
+  .coord-rod{display:inline-flex;align-items:center;flex-wrap:nowrap;white-space:nowrap}
+  .coord-rod .grp{font-weight:700}
+  .coord-rod .rod{width:22px;height:4px;background:var(--rod);border-radius:2px;position:relative;margin:0 9px;flex:none}
+  .coord-rod .rod::after{
+    content:"";position:absolute;left:50%;top:50%;width:13px;height:13px;border-radius:50%;
+    transform:translate(-50%,-50%);background:var(--surface);
+    border:3.5px solid var(--rod);
+  }
+  .coord-rod.small .rod{width:12px;margin:0 6px}
+  .coord-rod.small .rod::after{width:9px;height:9px;border-width:3px}
+  .coord-rod.onbrick .rod{background:rgba(0,0,0,.38)}
+  .coord-rod.onbrick .rod::after{border-color:rgba(0,0,0,.38);background:transparent}
+
+  /* ---------- address bars ---------- */
+  .bars9{display:flex;gap:4px;align-items:stretch;height:46px}
+  .bars9 span{
+    flex:1;display:flex;align-items:flex-end;border-radius:4px 4px 2px 2px;overflow:hidden;
+    background:rgba(0,0,0,.20);
+  }
+  .bars9 span:nth-child(3),.bars9 span:nth-child(6){margin-right:8px}
+  .bars9 span b{display:block;width:100%;background:rgba(255,255,255,.88);border-top:2px solid rgba(0,0,0,.35)}
+  .bars9.large{height:68px;gap:5px}
+  .bars9.mini{height:30px;gap:3px}
+  .bars9.mini span:nth-child(3),.bars9.mini span:nth-child(6){margin-right:5px}
+  .bars9.plain span{background:var(--surface-2)}
+  .bars9.plain span b{background:var(--yellow);border-top-color:var(--yellow-dark)}
+
+  /* ---------- game chrome ---------- */
+  .scoreboard{display:flex;gap:10px;padding:12px 0 2px}
+  .score-brick{flex:1;border-radius:14px;padding:0 16px 12px;min-height:76px}
+  .score-brick .studs{gap:8px;padding:8px 0 0}
+  .score-brick .studs i{width:18px;height:9px}
+  .score-brick .who{font-size:13px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;display:flex;justify-content:space-between;align-items:baseline;margin-top:5px;gap:8px}
+  .score-brick .pts{font-size:30px;font-weight:900;line-height:1}
+  .score-brick.turn{outline:4px solid var(--ink);outline-offset:2px}
+  .score-brick .turn-tag{font-size:12px;font-weight:900;letter-spacing:.08em;text-transform:uppercase;background:rgba(0,0,0,.28);border-radius:99px;padding:3px 9px;color:#fff}
+  .score-brick:not(.turn) .turn-tag{display:none}
+
+  .rod-progress{position:relative;height:6px;background:var(--rod);border-radius:3px;margin:26px 10px 8px}
+  .rod-progress .node{
+    position:absolute;top:50%;width:17px;height:17px;border-radius:50%;
+    transform:translate(-50%,-50%);background:var(--surface);border:4px solid var(--rod);
+  }
+  .rod-progress .node.done{background:var(--green);border-color:var(--green-dark)}
+  .rod-progress .node.now{border-color:var(--yellow-dark);background:var(--yellow);width:21px;height:21px}
+  .round-line{display:flex;justify-content:space-between;font-size:12.5px;font-weight:750;letter-spacing:.11em;text-transform:uppercase;color:var(--ink-faint);margin:0 2px}
+
+  .turn-banner{border-radius:16px;padding:0 18px 14px;margin:18px 0 0;text-align:center}
+  .turn-banner .studs{justify-content:center}
+  .turn-banner .tb-text{display:block;font-size:clamp(22px,5.6vw,28px);font-weight:900;margin-top:6px}
+  .turn-banner.hidden{display:none}
+
+  .mode-pill{
+    display:inline-block;font-size:12px;font-weight:800;letter-spacing:.13em;text-transform:uppercase;
+    background:var(--surface);border:2px solid var(--line);border-radius:999px;padding:6px 13px;margin:20px 0 0;color:var(--ink-soft);
+  }
+
+  /* ---------- the new word ---------- */
+  .word-card{
+    border-radius:16px;padding:0 20px 18px;margin:14px 0 0;
+  }
+  .word-card .studs{gap:10px}
+  .word-card .studs i{width:22px;height:11px}
+  .word-card .wc-word{
+    font-family:"Arial Rounded MT Bold","SF Pro Rounded",ui-rounded,-apple-system,"Segoe UI",sans-serif;
+    font-size:clamp(44px,12vw,64px);line-height:1.05;font-weight:900;margin:8px 0 2px;letter-spacing:-.01em;
+  }
+  .word-card .wc-meaning{font-family:Georgia,serif;font-style:italic;font-size:clamp(17px,4.6vw,20px);margin:0;opacity:.95}
+  .challenge-line{
+    margin:12px 0 0;font-size:16.5px;font-weight:800;line-height:1.45;
+    background:rgba(0,0,0,.24);border-radius:10px;padding:11px 14px;
+  }
+  .challenge-line .hint{display:block;font-weight:650;font-size:14.5px;opacity:.9;margin-top:3px}
+
+  .pick-line{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:18px 2px 10px;flex-wrap:wrap}
+  .pick-line .pick-text{font-size:16.5px;font-weight:750}
+  .pick-joints{display:inline-flex;align-items:center;gap:0}
+  .pick-joints .pj-rod{width:14px;height:5px;background:var(--rod);border-radius:2px}
+  .pick-joints .pj{
+    width:19px;height:19px;border-radius:50%;background:var(--surface);border:4px solid var(--rod);flex:none;
+  }
+  .pick-joints .pj.filled{background:var(--yellow);border-color:var(--yellow-dark)}
+
+  /* ---------- scroll cards ---------- */
+  .scroll-grid{display:grid;gap:12px;grid-template-columns:1fr;margin:0 0 14px}
+  @media(min-width:560px){.scroll-grid{grid-template-columns:1fr 1fr}}
+  .scroll-card{
+    appearance:none;cursor:pointer;text-align:left;width:100%;
+    border-radius:8px;padding:0 16px 14px;min-height:120px;display:block;
+  }
+  .scroll-card:active{transform:translateY(3px)}
+  .scroll-card .studs{gap:8px;padding:8px 0 0}
+  .scroll-card .studs i{width:18px;height:9px}
+  .scroll-card .sc-head{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-top:6px}
+  .scroll-card .sc-title{font-size:19px;font-weight:900;line-height:1.15}
+  .scroll-card .sc-anchor{
+    flex:none;font-size:12px;font-weight:900;letter-spacing:.08em;text-transform:uppercase;
+    background:rgba(0,0,0,.26);color:#fff;border-radius:999px;padding:3px 10px;
+  }
+  .b-yellow .sc-anchor{background:rgba(0,0,0,.32)}
+  .scroll-card .sc-text{font-size:14.5px;font-weight:600;line-height:1.45;margin:5px 0 0;opacity:.94}
+  .scroll-card .sc-addr{margin-top:8px;font-size:13.5px;opacity:.92}
+  .scroll-card .bars9{margin-top:9px}
+  .scroll-card .stamp{
+    display:none;position:absolute;top:38px;right:12px;transform:rotate(-7deg);
+    font-family:"Arial Rounded MT Bold","SF Pro Rounded",ui-rounded,sans-serif;
+    font-size:15px;font-weight:900;padding:4px 11px;border-radius:6px;
+    border:2.5px dashed currentColor;background:var(--surface);color:var(--ink);
+    box-shadow:0 2px 0 rgba(0,0,0,.25);
+  }
+  .scroll-card.chosen{outline:5px solid var(--ink);outline-offset:2px}
+  .scroll-card.chosen .stamp{display:inline-block}
+  .scroll-card.chosen .stamp.st-red{color:var(--red-dark);border-color:var(--red)}
+  .scroll-card.chosen .stamp.st-blue{color:var(--blue-dark);border-color:var(--blue)}
+  .scroll-card.chosen .stamp.st-teal{color:var(--teal-dark);border-color:var(--teal)}
+  .scroll-card:disabled{cursor:default;opacity:.55}
+  .scroll-card.chosen:disabled{opacity:1}
+  .scroll-card .pick-badge{
+    display:none;position:absolute;bottom:10px;right:12px;width:30px;height:30px;border-radius:50%;
+    background:#fff;color:var(--ink);border:2px solid rgba(0,0,0,.3);
+    align-items:center;justify-content:center;font-size:16px;font-weight:900;
+  }
+  .scroll-card.chosen .pick-badge{display:flex}
+
+  /* ---------- buttons ---------- */
+  .btn{
+    appearance:none;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:10px;
+    min-height:60px;padding:14px 28px;border-radius:14px;width:100%;
+    font-size:18px;font-weight:850;color:#fff;
+  }
+  .btn:active{transform:translateY(3px);box-shadow:0 2px 0 rgba(0,0,0,.28)}
+  .btn:disabled{opacity:.45;cursor:default;transform:none}
+  @media(min-width:560px){.btn{width:auto}}
+  .btn-row{display:flex;flex-direction:column;gap:12px}
+  @media(min-width:560px){.btn-row{flex-direction:row}}
+  .btn-plate{background:var(--surface);color:var(--ink)}
+  .btn-small{min-height:56px;font-size:15.5px;padding:10px 20px}
+
+  /* ---------- computation: nine rods converging ---------- */
+  .calc-panel{
+    border-radius:14px;background:var(--surface);border:2px solid var(--line);
+    padding:18px;margin:16px 0 0;box-shadow:0 5px 0 rgba(0,0,0,.14);display:none;
+  }
+  .calc-panel.show{display:block}
+  .calc-panel h3{margin:0 0 4px;font-size:20px;font-weight:900}
+  .calc-panel .calc-sub{margin:0 0 14px;font-size:14.5px;color:var(--ink-soft);font-weight:600}
+  .calc-row{display:flex;align-items:center;gap:9px;padding:7px 0;border-top:1.5px solid var(--line)}
+  .calc-row:first-of-type{border-top:none}
+  .calc-row .calc-label{flex:none;width:74px;font-size:11.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-faint)}
+  .calc-rod{flex:1;position:relative;height:5px;background:var(--rod);border-radius:3px;min-width:60px}
+  .calc-joints{position:absolute;inset:0;display:flex;justify-content:space-evenly;align-items:center}
+  .calc-joint{
+    width:24px;height:24px;border-radius:50%;background:var(--surface);border:3.5px solid var(--rod);
+    display:flex;align-items:center;justify-content:center;font-size:12.5px;font-weight:900;color:var(--ink);
+    position:relative;z-index:1;
+  }
+  .calc-eq{flex:none;font-size:13px;color:var(--ink-soft);white-space:nowrap}
+  .calc-eq .eq-short{display:none}
+  @media(max-width:560px){
+    .calc-row{gap:7px}
+    .calc-row .calc-label{width:58px;font-size:10.5px}
+    .calc-eq{font-size:12px}
+    .calc-eq .eq-full{display:none}
+    .calc-eq .eq-short{display:inline}
+    .calc-digit{width:42px;height:42px;font-size:20px}
+    .calc-joint{width:22px;height:22px;font-size:11.5px}
+  }
+  .calc-digit{
+    flex:none;width:46px;height:46px;border-radius:8px;display:flex;align-items:center;justify-content:center;
+    font-size:22px;font-weight:900;color:#fff;background:var(--teal);
+    border:2px solid rgba(0,0,0,.25);box-shadow:0 3px 0 rgba(0,0,0,.25), inset 0 2px 0 rgba(255,255,255,.25);
+  }
+  .calc-group-note{font-size:11.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-faint);padding:10px 0 0}
+  @media (prefers-reduced-motion: no-preference){
+    .calc-panel.show .calc-row{animation:rowIn .35s ease both;animation-delay:calc(var(--i)*110ms)}
+    .calc-panel.show .home-brick{animation:rowIn .4s ease both;animation-delay:calc(var(--d)*110ms + 120ms)}
+    @keyframes rowIn{from{opacity:0;transform:translateX(-10px)}to{opacity:1;transform:none}}
+  }
+
+  /* ---------- landed home ---------- */
+  .home-brick{border-radius:16px;padding:0 20px 18px;margin:16px 0 0}
+  .home-brick .studs{gap:10px}
+  .home-brick .studs i{width:22px;height:11px}
+  .home-brick .hb-word{
+    font-family:"Arial Rounded MT Bold","SF Pro Rounded",ui-rounded,sans-serif;
+    font-size:clamp(38px,10vw,52px);font-weight:900;line-height:1.05;margin:8px 0 2px;
+  }
+  .home-brick .hb-label{font-size:12.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;opacity:.85}
+  .home-brick .bars9{margin:12px 0 8px;max-width:460px}
+  .home-brick .hb-addr{font-size:clamp(16px,4.6vw,20px)}
+  .neighbors{margin:16px 0 0}
+  .neighbors h3{font-size:12.5px;letter-spacing:.13em;text-transform:uppercase;color:var(--ink-faint);margin:0 0 4px}
+  .neighbor-row{display:flex;align-items:center;gap:14px;padding:10px 2px;border-top:1.5px solid var(--line)}
+  .neighbor-row .nw{
+    font-family:"Arial Rounded MT Bold","SF Pro Rounded",ui-rounded,sans-serif;
+    font-size:21px;font-weight:900;min-width:96px;
+  }
+  .neighbor-row .bars9{flex:1;height:34px}
+  .neighbor-row .nd{flex:none;font-size:13.5px;color:var(--ink-soft);font-weight:700;text-align:right}
+  .neighbor-row.first .nw{color:var(--teal-dark)}
+  @media (prefers-color-scheme: dark){.neighbor-row.first .nw{color:#7fd1c0}}
+
+  .feedback{
+    font-size:17.5px;font-weight:650;line-height:1.5;
+    background:var(--surface);border:2px solid var(--line);border-radius:12px;
+    padding:15px 17px;margin:16px 0 0;box-shadow:0 5px 0 rgba(0,0,0,.12);
+  }
+  .feedback strong{font-weight:900}
+  .feedback .verdict-chip{
+    display:inline-block;font-size:12.5px;font-weight:900;letter-spacing:.09em;text-transform:uppercase;
+    border-radius:999px;padding:4px 12px;margin-bottom:8px;color:#fff;background:var(--gray-node-dark);
+  }
+  .feedback .verdict-chip.hit{background:var(--good)}
+  .feedback .verdict-chip.miss{background:var(--bad)}
+  .result-actions{margin-top:16px}
+
+  /* race verdict rows */
+  .race-result{border-radius:14px;padding:0 18px 14px;margin:14px 0 0}
+  .race-result .studs{gap:8px;padding:8px 0 0}
+  .race-result .studs i{width:18px;height:9px}
+  .race-result .rr-word{font-size:24px;font-weight:900;margin-top:5px}
+  .race-result .rr-line{font-size:15px;font-weight:650;opacity:.94;margin:2px 0 0}
+
+  /* ---------- end + shelf ---------- */
+  .end{padding:26px 0 6px}
+  .winner-line{font-size:clamp(26px,6.6vw,36px);font-weight:900;line-height:1.2;margin:14px 0 4px}
+  .end-extra{font-size:16.5px;font-weight:700;color:var(--ink-soft);margin:4px 0 0}
+  .end-line{font-family:Georgia,serif;font-style:italic;font-size:clamp(20px,5.4vw,26px);margin:16px 0 22px;color:var(--ink-soft)}
+  .score-big{font-family:Georgia,serif;font-size:clamp(56px,16vw,84px);line-height:1;margin:8px 0 2px}
+  .score-big small{font-size:.36em;color:var(--ink-faint)}
+  .end-bricks{display:flex;gap:12px;margin:8px 0 4px}
+  .end-bricks .score-brick{min-height:104px}
+  .end-bricks .pts{font-size:44px}
+
+  .shelf{margin:26px 0 6px}
+  .shelf-head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+  .shelf h3{font-size:12.5px;letter-spacing:.13em;text-transform:uppercase;color:var(--ink-faint);margin:0}
+  .shelf-item{padding:13px 2px;border-top:1.5px solid var(--line)}
+  .shelf-item .sw{
+    font-family:"Arial Rounded MT Bold","SF Pro Rounded",ui-rounded,sans-serif;
+    font-size:25px;font-weight:900;display:block;
+  }
+  .shelf-item .bars9{max-width:440px;margin:7px 0 4px}
+  .shelf-item .sc{color:var(--ink-soft);font-size:13.5px;display:block}
+  .shelf-item .sc .mono{font-size:13px}
+  .shelf-empty{font-size:15px;color:var(--ink-soft);font-weight:600;padding:12px 2px;border-top:1.5px solid var(--line)}
+
+  /* ---------- footer / compliance ---------- */
+  footer{
+    margin:34px 0 26px;padding-top:16px;border-top:2px solid var(--line);
+    font-size:13.5px;color:var(--ink-faint);
+  }
+  .foot-links{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:12px}
+  .foot-link{
+    appearance:none;cursor:pointer;min-height:56px;padding:10px 22px;border-radius:8px;
+    font-size:16px;font-weight:800;
+  }
+  .foot-link:active{transform:translateY(3px);box-shadow:0 2px 0 rgba(0,0,0,.28)}
+  .foot-meta{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+  .foot-meta .facts{font-weight:700;color:var(--ink-soft)}
+
+  /* ---------- About panel ---------- */
+  .panel-overlay{
+    position:fixed;inset:0;background:rgba(10,14,11,.55);z-index:50;
+    display:none;align-items:flex-end;justify-content:center;
+  }
+  .panel-overlay.open{display:flex}
+  .panel{
+    background:
+      radial-gradient(circle at 14px 14px, var(--baseplate-dot) 3px, transparent 3.8px),
+      var(--bg);
+    background-size:30px 30px, auto;
+    width:100%;max-width:700px;max-height:92vh;overflow-y:auto;
+    border-radius:22px 22px 0 0;padding:20px 20px 30px;
+    box-shadow:0 -8px 40px rgba(0,0,0,.35);
+  }
+  @media(min-width:560px){.panel-overlay{align-items:center;padding:20px}.panel{border-radius:22px}}
+  .panel-head{display:flex;justify-content:space-between;align-items:center;gap:12px;position:sticky;top:-20px;background:var(--bg);padding:14px 0 10px;z-index:2}
+  .panel-head h2{margin:0;font-size:24px;font-weight:900}
+  .close-brick{appearance:none;cursor:pointer;min-height:56px;min-width:56px;border-radius:8px;font-size:20px;font-weight:900;color:#fff}
+  .panel-nav{display:flex;gap:8px;flex-wrap:wrap;margin:4px 0 8px}
+  .panel-nav a{
+    display:inline-flex;align-items:center;min-height:48px;padding:8px 16px;border-radius:999px;
+    background:var(--surface);border:2px solid var(--line);color:var(--ink);text-decoration:none;font-weight:800;font-size:14.5px;
+  }
+  .panel section{padding:16px 0 6px;border-top:2px solid var(--line)}
+  .panel section h3{margin:0 0 8px;font-size:19px;font-weight:900}
+  .panel section p{margin:0 0 10px;font-size:15.5px;color:var(--ink-soft)}
+  .panel section p strong{color:var(--ink)}
+  .panel .legal p{font-size:15px}
+  .atlas-list{list-style:none;margin:6px 0 0;padding:0}
+  .atlas-list li{display:flex;justify-content:space-between;gap:12px;align-items:baseline;padding:8px 0;border-top:1.5px solid var(--line);font-size:13.5px}
+  .atlas-list .w{font-family:Georgia,serif;font-style:italic;font-size:17px}
+  .atlas-list .c{color:var(--ink-soft);font-size:12.5px;text-align:right}
+  .bars{display:flex;gap:4px;margin:12px 0 2px;max-width:420px}
+  .bars span{flex:1;text-align:center}
+  .bars i{display:block;height:36px;border-radius:5px 5px 0 0;background:var(--surface-2);position:relative;overflow:hidden}
+  .bars i b{position:absolute;left:0;right:0;bottom:0;background:var(--yellow);display:block;border-top:2px solid var(--yellow-dark)}
+  .bars em{font-style:normal;font-size:12px;color:var(--ink-soft);display:block;margin-top:4px}
+  .bars-cap{font-size:12.5px;color:var(--ink-faint)}
+
+  @media (prefers-reduced-motion: no-preference){
+    .screen.active{animation:fade .25s ease both}
+    @keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="topstrip">
+    <span class="brand">Roads to the Future · Ages 10–12</span>
+    <button class="about-brick brick b-yellow rounded" id="btn-about-top" type="button" aria-haspopup="dialog">
+      <span class="studs" aria-hidden="true"><i></i><i></i></span>About
+    </button>
+  </div>
+
+  <!-- ================= INTRO ================= -->
+  <section class="screen active" id="screen-intro">
+    <div class="intro">
+      <h1 class="greeting">&ldquo;Hi, I&rsquo;m Will Bickford. I&rsquo;m from the <em>Exocortex of 2130</em>, and I&rsquo;m here to help.&rdquo;</h1>
+      <p class="gloss">And by help, we mean: survive the singularity.</p>
+
+      <div class="how-row" aria-label="How placing a word works">
+        <div class="how brick b-teal">
+          <span class="studs" aria-hidden="true"><i></i><i></i><i></i></span>
+          <h3>1 · Pick scrolls</h3>
+          <p>Stamp a new word into 3 to 5 scrolls where it belongs.</p>
+        </div>
+        <div class="how brick b-yellow">
+          <span class="studs" aria-hidden="true"><i></i><i></i><i></i></span>
+          <h3>2 · The rods average</h3>
+          <p>Nine numbers, averaged one by one into a single joint.</p>
+        </div>
+        <div class="how brick b-green">
+          <span class="studs" aria-hidden="true"><i></i><i></i><i></i></span>
+          <h3>3 · The word lands</h3>
+          <p>Its home appears on the map, beside its nearest neighbors.</p>
+        </div>
+      </div>
+
+      <div class="modes">
+        <button class="mode-brick brick b-green rounded" id="btn-solo" type="button">
+          <span class="studs" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+          <span class="mode-name">1 Builder</span>
+          <span class="mode-sub">5 words drawn each game · 2 free placements, then 3 challenges</span>
+        </button>
+        <button class="mode-brick brick b-teal rounded" id="btn-coop" type="button">
+          <span class="studs" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+          <span class="mode-name">Two Builders</span>
+          <span class="mode-sub">Take turns stamping scrolls · judge the landing together</span>
+          <span class="duel-split" aria-hidden="true">
+            <span style="background:var(--red);color:#fff">RED</span>
+            <span style="background:var(--blue);color:#fff">BLUE</span>
+          </span>
+        </button>
+        <button class="mode-brick brick b-yellow rounded wide" id="btn-race" type="button">
+          <span class="studs" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+          <span class="mode-name">Two Builders — Race</span>
+          <span class="mode-sub">3 challenge rounds · separate word draws · land beside the target word to score</span>
+        </button>
+      </div>
+      <p class="facts-strip">Free forever · Same screen · No sign-up</p>
+      <p class="instance-line mono" id="instance-line">Instance 2026-W45 · G1 · seed 0000</p>
+
+      <div class="shelf" id="intro-shelf" style="display:none">
+        <div class="shelf-head">
+          <h3>Your Atlas — words you have placed</h3>
+          <button class="btn brick b-plate btn-small rounded" id="btn-clear-shelf" type="button">Clear shelf</button>
+        </div>
+        <div id="intro-shelf-list"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= GAME ================= -->
+  <section class="screen" id="screen-game" aria-live="polite">
+    <div class="scoreboard" id="scoreboard"></div>
+
+    <div class="rod-progress" id="rod-progress" aria-hidden="true"></div>
+    <div class="round-line"><span id="hud-round">Round 1 / 5</span><span>9 numbers · 1 home</span></div>
+
+    <div class="turn-banner brick hidden" id="turn-banner">
+      <span class="studs" aria-hidden="true"><i></i><i></i><i></i></span>
+      <span class="tb-text rounded" id="turn-text">Red&rsquo;s pick</span>
+    </div>
+
+    <span class="mode-pill" id="mode-pill">Free placement</span>
+
+    <div class="word-card brick b-plate" id="word-card">
+      <span class="studs" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+      <div class="wc-word rounded" id="wc-word">lullaby</div>
+      <p class="wc-meaning" id="wc-meaning"></p>
+      <p class="challenge-line" id="challenge-line" style="display:none"></p>
+    </div>
+
+    <div id="pick-zone">
+      <div class="pick-line">
+        <span class="pick-text" id="pick-text"></span>
+        <span class="pick-joints" id="pick-joints" aria-hidden="true"></span>
+      </div>
+      <div class="scroll-grid" id="scroll-grid"></div>
+      <div class="btn-row">
+        <button class="btn brick b-green rounded" id="btn-place" type="button" disabled>Place it!</button>
+        <button class="btn brick b-plate rounded" id="btn-clear" type="button">Clear picks</button>
+      </div>
+    </div>
+
+    <div class="calc-panel" id="calc-panel">
+      <h3 class="rounded" id="calc-title">The rods average&hellip;</h3>
+      <p class="calc-sub" id="calc-sub"></p>
+      <div id="calc-rows"></div>
+      <div id="calc-home"></div>
+    </div>
+
+    <div id="result-zone"></div>
+  </section>
+
+  <!-- ================= END ================= -->
+  <section class="screen" id="screen-end">
+    <div class="end">
+      <span class="mode-pill">The road, walked</span>
+      <div id="end-scores"></div>
+      <p class="winner-line rounded" id="winner-line"></p>
+      <p class="end-extra" id="end-extra"></p>
+      <p class="end-line">Meaning is where a word is used.</p>
+
+      <div class="btn-row">
+        <button class="btn brick b-green rounded" id="btn-again" type="button">Build again →</button>
+        <button class="btn brick b-plate rounded" id="btn-home" type="button">Change builders</button>
+      </div>
+
+      <div class="shelf">
+        <h3>Your Atlas — every word on the shelf</h3>
+        <div id="end-shelf-list"></div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="foot-links">
+      <button class="foot-link brick b-yellow rounded" type="button" data-open-panel="sec-about">About</button>
+      <button class="foot-link brick b-blue rounded" type="button" data-open-panel="sec-privacy">Privacy</button>
+      <button class="foot-link brick b-red rounded" type="button" data-open-panel="sec-terms">Terms</button>
+    </div>
+    <div class="foot-meta">
+      <span class="facts">Free forever · Same screen · No sign-up</span>
+      <span>© Will Bickford · Exocortex</span>
+    </div>
+  </footer>
+</div>
+
+<!-- ================= ABOUT PANEL ================= -->
+<div class="panel-overlay" id="panel-overlay">
+  <div class="panel" role="dialog" aria-modal="true" aria-labelledby="panel-title" id="panel">
+    <div class="panel-head">
+      <h2 class="rounded" id="panel-title">About Place a Word</h2>
+      <button class="close-brick brick b-red" id="btn-close-panel" type="button" aria-label="Close panel">✕</button>
+    </div>
+    <nav class="panel-nav" aria-label="Panel sections">
+      <a href="#sec-about">About</a>
+      <a href="#sec-atlas">The atlas</a>
+      <a href="#sec-access">Accessibility</a>
+      <a href="#sec-privacy">Privacy</a>
+      <a href="#sec-terms">Terms</a>
+    </nav>
+
+    <section id="sec-about">
+      <h3>About us — the long version</h3>
+      <p>Place a Word is one of the <strong>Roads to the Future</strong> games, built to teach two things at once: how to think in more dimensions than the world is about to demand of you, and <strong>Singular</strong> — Will Bickford&rsquo;s language, drawn from his own archive of words.</p>
+      <p>In Singular, a word&rsquo;s home address is not assigned. It is <strong>computed</strong>: the address of a word is the <strong>average of the addresses of every scroll that contains it</strong>. Use a word in new places, and its home moves. That is <strong>holographic positioning</strong> — no single scroll decides; every scroll pulls a little, and the word settles where the pulls balance.</p>
+      <p>It is not a made-up rule for this game. In Will&rsquo;s real atlas, <strong>&ldquo;echo&rdquo; appears in 186 scrolls</strong>, and its address — <span class="mono">16.7.7/7.7.9/5.6.6</span> — is the average of all of them. Nobody placed &ldquo;echo&rdquo; there by hand. It landed there because of where it was used. <strong>Meaning is where a word is used.</strong></p>
+      <div class="bars" id="about-bars" aria-hidden="true"></div>
+      <p class="bars-cap">One address as heights: <em>echo</em>, 16.7.7/7.7.9/5.6.6 — three groups of three.</p>
+      <p>Here you play the rule yourself. Stamp a new word into 3 to 5 of the twelve scrolls, and the game averages their addresses — each of the nine numbers separately, halves rounded up, never below 1 — exactly as the atlas does. Then the word lands on the map beside its nearest real neighbors, measured as a straight distance through all nine numbers.</p>
+      <p><strong>Challenges</strong> turn the rule into aim: land a word so a named neighbor is its closest one. There is no trick — an average always lands in the middle of what you picked, so the scrolls you choose are the whole strategy. In <strong>Two Builders</strong>, partners alternate stamps and judge the landing together; in <strong>Race</strong>, each builder draws their own challenge word and scores by landing beside the target.</p>
+    </section>
+
+    <section id="sec-atlas">
+      <h3>The atlas — the points your words land beside</h3>
+      <p>The twelve scrolls are real atlas words at their real addresses, and six more atlas words wait on the map as neighbors. Distances are straight-line (Euclidean) through all nine numbers.</p>
+      <ul class="atlas-list" id="atlas-list"></ul>
+    </section>
+
+    <section id="sec-access">
+      <h3>Accessibility</h3>
+      <p><strong>Big tap targets.</strong> Every brick you can tap is at least 56px tall, and the scroll cards are bigger still. <strong>Chosen scrolls are never shown by color alone</strong> — a chosen scroll also gets a thick outline, a stamp with the word itself, and a ✓ badge, and the pick count is always spelled out in words. The whole game plays by keyboard: Tab to a scroll, Enter to stamp or unstamp it. The averaging rods animate only when your device allows motion; with reduced motion on, every number is simply there.</p>
+    </section>
+
+    <section id="sec-privacy" class="legal">
+      <h3>Privacy</h3>
+      <p>No accounts. No sign-up. No cookies, no analytics, no tracking. Nothing you tap or type ever leaves this device. Progress is stored only on this device, in this browser. It is never sent anywhere. Multiplayer is same-screen only: no online play, no chat, no strangers.</p>
+    </section>
+
+    <section id="sec-terms" class="legal">
+      <h3>Terms</h3>
+      <p>Free to play, forever. No purchases, no ads, nothing to buy. MIT licensed — copy, remix, share.</p>
+      <p>© Will Bickford · Exocortex</p>
+    </section>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ------- The 12 scrolls: real atlas words at their real addresses ------- */
+  var SCROLLS = [
+    {anchor:"sky",   title:"The Night Sky",   coord:[5,6,6, 5,5,5, 6,6,6],       text:"The stars come out one by one. The dark is wide, and quiet, and full of light."},
+    {anchor:"song",  title:"Campfire Songs",  coord:[7,6,5, 9,7,9, 5,6,6],       text:"We sit in a circle and sing together. Every voice joins in, even the shy ones."},
+    {anchor:"fire",  title:"The Fire Keeper", coord:[8,6,7, 8,5,7, 7,6,7],       text:"She feeds the flame one stick at a time. A small fire, tended well, warms the whole camp."},
+    {anchor:"heart", title:"A Brave Heart",   coord:[9,8,14, 11,10,12, 7,8,7],   text:"His hands shake, but he steps forward anyway. Courage is love that refuses to run."},
+    {anchor:"earth", title:"Garden Earth",    coord:[10,4,4, 5,4,5, 4,4,6],      text:"Seeds sleep in the dark soil. Rain comes, sun comes, and green things rise."},
+    {anchor:"love",  title:"Love Letters",    coord:[13,8,15, 11,9,12, 8,8,8],   text:"She writes to her friend every week. The letters say: I remember you, I am here."},
+    {anchor:"dream", title:"Dream Journal",   coord:[14,7,13, 17,10,13, 8,6,8],  text:"He writes down last night\u2019s dream before it fades. In it, the house could fly."},
+    {anchor:"light", title:"Lamplight",       coord:[15,12,8, 15,8,15, 7,9,8],   text:"A lamp glows in the window all evening. It says someone is awake, and glad of it."},
+    {anchor:"echo",  title:"The Echo Cave",   coord:[16,7,7, 7,7,9, 5,6,6],      text:"Shout into the cave and your voice comes back. The stone remembers every sound."},
+    {anchor:"star",  title:"Star Charts",     coord:[21,5,10, 7,7,15, 4,6,8],    text:"They draw the stars on paper, dot by dot. A good map lets you sail anywhere."},
+    {anchor:"home",  title:"Going Home",      coord:[24,8,15, 10,10,24, 10,9,10],text:"The road bends, the gate creaks, the dog runs out. Every step is closer to home."},
+    {anchor:"map",   title:"The Great Map",   coord:[42,3,5, 7,5,8, 4,3,7],      text:"One map for rivers, roads, and stars. If it exists, there is a place for it here."}
+  ];
+  /* Six more real atlas points that wait on the map as neighbors. */
+  var EXTRA = [
+    {word:"sing",    coord:[5,7,6, 8,7,6, 5,5,6]},
+    {word:"silence", coord:[9,6,7, 8,6,10, 5,5,6]},
+    {word:"flame",   coord:[12,13,14, 15,9,19, 7,9,7]},
+    {word:"sacred",  coord:[12,7,11, 9,8,17, 5,5,9]},
+    {word:"pattern", coord:[16,11,13, 14,8,16, 8,9,8]},
+    {word:"memory",  coord:[26,16,18, 19,15,21, 13,14,14]}
+  ];
+  var ATLAS_ALL = SCROLLS.map(function(s){ return {word:s.anchor, coord:s.coord}; }).concat(EXTRA);
+
+  /* Neighborhood character, by nearest neighbor. */
+  var DESC = {
+    sky:"wide-open", star:"starlit", light:"bright", song:"singing", sing:"singing",
+    dream:"dreamy", silence:"quiet", heart:"brave-hearted", love:"kind",
+    fire:"warm", flame:"warm", earth:"green", echo:"answering", home:"homey",
+    map:"mapped", pattern:"patterned", sacred:"still", memory:"remembering"
+  };
+
+  /* The new-word pool: 10 words. Rounds are drawn, not fixed — each game
+     draws 2 free rounds + 3 challenge rounds from this pool (see the
+     seeded generator below). Facts never mutate; only the deal does. */
+  var WORD_POOL = [
+    {word:"lullaby", meaning:"a soft song that helps someone sleep"},
+    {word:"rocket",  meaning:"a ship that flies to the stars"},
+    {word:"harvest", meaning:"gathering the food you grew"},
+    {word:"whisper", meaning:"speaking very softly"},
+    {word:"voyage",  meaning:"a long journey over water"},
+    {word:"beacon",  meaning:"a light that guides travellers home"},
+    {word:"tide",    meaning:"the sea moving in and out"},
+    {word:"ember",   meaning:"a small glowing piece of a fire"},
+    {word:"chorus",  meaning:"many voices singing together"},
+    {word:"atlas",   meaning:"a book of maps"}
+  ];
+  function poolEntry(name){
+    for(var i=0;i<WORD_POOL.length;i++) if(WORD_POOL[i].word===name) return WORD_POOL[i];
+    return null;
+  }
+  /* Free rounds are drawn from these five. */
+  var FREE_WORDS = ["lullaby","harvest","tide","chorus","atlas"];
+  /* Challenge rounds are drawn from these five pairings.
+     Every target was checked against every possible 3–5 scroll pick
+     (1,507 pick sets, computed with the game's own averaging rule):
+     star 246 landings, silence 273, pattern 63, fire 42 — all winnable.
+     ember→fire (42) matches the already-shipped harvest→fire standard,
+     and beacon→star (246) is the most winnable target of all, so both
+     new pairings are verified and ship. No unverified challenge ships. */
+  var CHALLENGE_DEFS = [
+    {word:"rocket",  target:"star",
+     hint:"Star Charts pulls hard toward star — and averages land in the middle of your picks."},
+    {word:"whisper", target:"silence",
+     hint:"Quiet, low scrolls pull toward silence. Loud, tall ones pull away."},
+    {word:"voyage",  target:"pattern",
+     hint:"Sailors steer by the pattern of the stars. This is the hard one — aim carefully."},
+    {word:"ember",   target:"fire",
+     hint:"The Fire Keeper tends the flame — warm, close scrolls pull toward fire."},
+    {word:"beacon",  target:"star",
+     hint:"A beacon shines like a star to guide travellers home — Star Charts pulls hard toward star."}
+  ];
+  /* Race pool: each builder draws 3 of these from the same generation's
+     pool. lullaby→heart (64 landings) and harvest→fire (42) join the
+     main pairings, plus the verified ember→fire (42) and beacon→star (246). */
+  var RACE_POOL = [
+    {word:"rocket",  target:"star"},
+    {word:"whisper", target:"silence"},
+    {word:"voyage",  target:"pattern"},
+    {word:"lullaby", target:"heart"},
+    {word:"harvest", target:"fire"},
+    {word:"ember",   target:"fire"},
+    {word:"beacon",  target:"star"}
+  ].map(function(d){
+    var e=poolEntry(d.word);
+    return {word:d.word, meaning:e.meaning, target:d.target};
+  });
+
+  var BRICKS = ["b-teal","b-green","b-yellow","b-blue","b-red"];
+  var PLAYERS = [
+    {name:"Red",  cls:"b-red",  stamp:"st-red"},
+    {name:"Blue", cls:"b-blue", stamp:"st-blue"}
+  ];
+  var ORD = ["first","second","third","fourth","fifth","sixth","seventh","eighth","ninth"];
+
+  /* ------- Your Atlas shelf: kept words, stored only on this device -------
+     The shelf is the player's own record and persists across generations
+     untouched. The generation counter (gen) lives alongside it and only
+     ever moves by the single guarded increment in endGame(). */
+  var STORE_KEY = "placeaword.store.v1";
+  var store = {shelf:[], gen:1};
+  try{
+    var raw = localStorage.getItem(STORE_KEY);
+    if(raw){
+      var parsed = JSON.parse(raw);
+      if(parsed && Array.isArray(parsed.shelf)) store.shelf = parsed.shelf;
+      if(parsed && typeof parsed.gen === "number" && isFinite(parsed.gen) && parsed.gen >= 1) store.gen = Math.floor(parsed.gen);
+    }
+  }catch(e){ /* storage unavailable — play on without it */ }
+  function saveStore(){ try{ localStorage.setItem(STORE_KEY, JSON.stringify(store)); }catch(e){} }
+  function currentGen(){ return (typeof store.gen === "number" && store.gen >= 1) ? Math.floor(store.gen) : 1; }
+
+  /* ------- Instance generator: seeded by ISO week + generation -------
+     Same week + same generation always deals the same rounds; a new
+     generation (or a new week) deals a new instance. No unseeded
+     randomness anywhere in round construction — all of it routes here. */
+  function isoWeekKey(now){
+    var d = new Date(Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()));
+    var dayNum = (d.getUTCDay() + 6) % 7;               /* Mon = 0 */
+    d.setUTCDate(d.getUTCDate() - dayNum + 3);          /* this Thursday */
+    var year = d.getUTCFullYear();
+    var first = new Date(Date.UTC(year, 0, 4));
+    var fDay = (first.getUTCDay() + 6) % 7;
+    first.setUTCDate(first.getUTCDate() - fDay + 3);    /* first Thursday */
+    var week = 1 + Math.round((d - first) / (7 * 24 * 3600 * 1000));
+    return year + "-W" + (week < 10 ? "0" : "") + week;
+  }
+  function seedFor(weekKey, gen){
+    var str = weekKey + "|G" + gen + "|place-a-word";
+    var h = 2166136261 >>> 0;
+    for(var i=0;i<str.length;i++){ h ^= str.charCodeAt(i); h = Math.imul(h, 16777619); }
+    return h >>> 0;
+  }
+  function seedHex(seed){ return ("0000" + (seed & 0xFFFF).toString(16).toUpperCase()).slice(-4); }
+  function rngFromSeed(seed){
+    var a = seed >>> 0;
+    return function(){
+      a = (a + 0x6D2B79F5) | 0;
+      var t = Math.imul(a ^ (a >>> 15), 1 | a);
+      t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+      return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+    };
+  }
+  function instanceInfo(){
+    var key = isoWeekKey(new Date());
+    var gen = currentGen();
+    var seed = seedFor(key, gen);
+    return {key:key, gen:gen, seed:seed, label:"Instance " + key + " \u00B7 G" + gen + " \u00B7 seed " + seedHex(seed)};
+  }
+  function renderInstance(){
+    var el = document.getElementById("instance-line");
+    if(el) el.textContent = instanceInfo().label;
+  }
+  function seededShuffle(arr, rand){
+    var a = arr.slice();
+    for(var i=a.length-1;i>0;i--){ var j = Math.floor(rand() * (i+1)); var t=a[i]; a[i]=a[j]; a[j]=t; }
+    return a;
+  }
+  /* Draw this generation's main rounds: 2 free, then 3 challenges. */
+  function drawMainRounds(){
+    var info = instanceInfo();
+    var rand = rngFromSeed(info.seed);
+    var free = seededShuffle(FREE_WORDS, rand).slice(0,2).map(function(name){
+      var e = poolEntry(name);
+      return {word:e.word, meaning:e.meaning, type:"free"};
+    });
+    var chal = seededShuffle(CHALLENGE_DEFS, rand).slice(0,3).map(function(d){
+      var e = poolEntry(d.word);
+      return {word:e.word, meaning:e.meaning, type:"challenge", target:d.target, hint:d.hint};
+    });
+    return free.concat(chal);
+  }
+  /* Race draws come from the same seed — the same generation's pool. */
+  function drawRaceRounds(){
+    var info = instanceInfo();
+    var rand = rngFromSeed(info.seed);
+    var drawsA = seededShuffle(RACE_POOL, rand).slice(0,3);
+    var drawsB = seededShuffle(RACE_POOL, rand).slice(0,3);
+    return drawsA.map(function(d,i){ return {red:d, blue:drawsB[i]}; });
+  }
+
+  /* ------- helpers ------- */
+  function fmt(c){ return c.slice(0,3).join(".") + "/" + c.slice(3,6).join(".") + "/" + c.slice(6,9).join("."); }
+  function coordHTML(c, small, onbrick){
+    var g=[c.slice(0,3).join("."), c.slice(3,6).join("."), c.slice(6,9).join(".")];
+    return '<span class="coord-rod mono'+(small?" small":"")+(onbrick?" onbrick":"")+'" aria-label="'+fmt(c)+'">'
+      + '<span class="grp">'+g[0]+'</span><span class="rod" aria-hidden="true"></span>'
+      + '<span class="grp">'+g[1]+'</span><span class="rod" aria-hidden="true"></span>'
+      + '<span class="grp">'+g[2]+'</span></span>';
+  }
+  function barsHTML(coord, maxV, cls){
+    var m = maxV || Math.max.apply(null, coord);
+    if(m < 1) m = 1;
+    var s = '<div class="bars9 '+(cls||"")+'" aria-hidden="true">';
+    for(var i=0;i<9;i++){
+      var pct = Math.max(5, Math.round(coord[i]/m*100));
+      s += '<span><b style="height:'+pct+'%"></b></span>';
+    }
+    return s + '</div>';
+  }
+  function dist(a,b){ var s=0; for(var i=0;i<9;i++){ var d=a[i]-b[i]; s+=d*d; } return Math.sqrt(s); }
+  function esc(s){ return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;"); }
+  function studs(n){
+    var s='<span class="studs" aria-hidden="true">';
+    for(var i=0;i<n;i++) s+="<i></i>";
+    return s+"</span>";
+  }
+  function scrollByAnchor(a){
+    for(var i=0;i<SCROLLS.length;i++) if(SCROLLS[i].anchor===a) return SCROLLS[i];
+    return null;
+  }
+  /* The real rule: home = average of the chosen scroll addresses,
+     each component rounded half-up, never below 1. */
+  function computeHome(picks){
+    var n = picks.length, home = [];
+    for(var i=0;i<9;i++){
+      var sum = 0;
+      picks.forEach(function(a){ sum += scrollByAnchor(a).coord[i]; });
+      home.push(Math.max(1, Math.floor(sum/n + 0.5)));
+    }
+    return home;
+  }
+  function neighborsOf(home){
+    return ATLAS_ALL.map(function(e){ return {word:e.word, coord:e.coord, d:dist(home, e.coord)}; })
+      .sort(function(a,b){ return a.d - b.d; }).slice(0,3);
+  }
+  function joinWords(list){
+    if(list.length<=1) return list.join("");
+    if(list.length===2) return list[0]+" and "+list[1];
+    return list.slice(0,-1).join(", ")+", and "+list[list.length-1];
+  }
+
+  /* ------- atlas list + bars (About panel) ------- */
+  document.getElementById("atlas-list").innerHTML =
+    ATLAS_ALL.map(function(e){
+      var isScroll = !!scrollByAnchor(e.word);
+      return '<li><span class="w">'+esc(e.word)+'</span><span class="c mono">'+fmt(e.coord)+(isScroll?" · scroll":" · neighbor")+'</span></li>';
+    }).join("");
+  (function(){
+    var coord=[16,7,7,7,7,9,5,6,6], max=16;
+    document.getElementById("about-bars").innerHTML = coord.map(function(v){
+      var hh=Math.max(8, Math.round(v/max*100));
+      return '<span><i><b style="height:'+hh+'%"></b></i><em class="mono">'+v+'</em></span>';
+    }).join("");
+  })();
+
+  /* ------- panel ------- */
+  var overlay=document.getElementById("panel-overlay");
+  var panel=document.getElementById("panel");
+  function openPanel(sectionId){
+    overlay.classList.add("open");
+    document.body.style.overflow="hidden";
+    if(sectionId){
+      var t=document.getElementById(sectionId);
+      if(t) setTimeout(function(){ t.scrollIntoView({block:"start"}); }, 40);
+    } else { panel.scrollTop=0; }
+    document.getElementById("btn-close-panel").focus();
+  }
+  function closePanel(){
+    overlay.classList.remove("open");
+    document.body.style.overflow="";
+  }
+  document.getElementById("btn-about-top").addEventListener("click", function(){ openPanel("sec-about"); });
+  var footLinks=document.querySelectorAll("[data-open-panel]");
+  for(var f=0;f<footLinks.length;f++){
+    footLinks[f].addEventListener("click", function(){ openPanel(this.getAttribute("data-open-panel")); });
+  }
+  document.getElementById("btn-close-panel").addEventListener("click", closePanel);
+  overlay.addEventListener("click", function(e){ if(e.target===overlay) closePanel(); });
+  document.addEventListener("keydown", function(e){ if(e.key==="Escape" && overlay.classList.contains("open")) closePanel(); });
+  var navLinks=panel.querySelectorAll(".panel-nav a");
+  for(var n=0;n<navLinks.length;n++){
+    navLinks[n].addEventListener("click", function(e){
+      e.preventDefault();
+      var t=document.querySelector(this.getAttribute("href"));
+      if(t) t.scrollIntoView({block:"start", behavior:"smooth"});
+    });
+  }
+
+  /* ------- Your Atlas shelf rendering ------- */
+  function shelfItemHTML(e){
+    var maxV = Math.max.apply(null, e.home);
+    var line = "from "+joinWords(e.scrolls) + " · nearest: " + e.neighbors.join(", ");
+    if(e.target){
+      line += e.hit ? " · challenge landed beside "+e.target+" ✓" : " · aimed for "+e.target+", landed beside "+e.neighbors[0];
+    }
+    return '<div class="shelf-item"><span class="sw">'+esc(e.word)+'</span>'
+      + barsHTML(e.home, maxV, "plain")
+      + '<span class="sc"><span class="mono">'+fmt(e.home)+'</span> · '+esc(line)+'</span></div>';
+  }
+  function renderShelf(){
+    var introWrap=document.getElementById("intro-shelf");
+    var html = store.shelf.length
+      ? store.shelf.map(shelfItemHTML).join("")
+      : '<p class="shelf-empty">Nothing on the shelf yet — keep a word and it will live here.</p>';
+    document.getElementById("intro-shelf-list").innerHTML = html;
+    document.getElementById("end-shelf-list").innerHTML = html;
+    introWrap.style.display = store.shelf.length ? "block" : "none";
+  }
+  document.getElementById("btn-clear-shelf").addEventListener("click", function(){
+    store.shelf = [];
+    saveStore();
+    renderShelf();
+  });
+  renderShelf();
+  renderInstance();
+
+  /* ================= game state ================= */
+  var mode="solo";           /* solo | coop | race */
+  var rounds=[];             /* main: drawn rounds; race: [{red:draw, blue:draw} x3] */
+  var idx=0;
+  var picks=[];              /* scroll anchors, in pick order */
+  var pickOwners=[];         /* coop/race: 0 Red, 1 Blue per pick */
+  var phase="pick";          /* pick | placed | verdict (race) */
+  var keptCount=0, challengesHit=0, challengesSeen=0;
+  var coopScores=[0,0];      /* stamps placed per builder (participation, not points) */
+  var raceScores=[0,0];
+  var raceTurn=0;            /* 0 Red placing, 1 Blue placing */
+  var racePlaced={};         /* per-round placements: {0:{...},1:{...}} */
+  var gameCounted=false;     /* guard: one generation increment per completed game */
+  var lastPlacement=null;    /* {word, home, neighbors, picks, target, hit, owner} */
+
+  var screens={intro:document.getElementById("screen-intro"), game:document.getElementById("screen-game"), end:document.getElementById("screen-end")};
+  function show(name){
+    for(var k in screens) screens[k].classList.toggle("active", k===name);
+    window.scrollTo(0,0);
+  }
+
+  var scoreboard=document.getElementById("scoreboard"),
+      rodProgress=document.getElementById("rod-progress"),
+      hudRound=document.getElementById("hud-round"),
+      banner=document.getElementById("turn-banner"),
+      turnText=document.getElementById("turn-text"),
+      pill=document.getElementById("mode-pill"),
+      wordCard=document.getElementById("word-card"),
+      wcWord=document.getElementById("wc-word"),
+      wcMeaning=document.getElementById("wc-meaning"),
+      challengeLine=document.getElementById("challenge-line"),
+      pickZone=document.getElementById("pick-zone"),
+      pickText=document.getElementById("pick-text"),
+      pickJoints=document.getElementById("pick-joints"),
+      grid=document.getElementById("scroll-grid"),
+      placeBtn=document.getElementById("btn-place"),
+      clearBtn=document.getElementById("btn-clear"),
+      calcPanel=document.getElementById("calc-panel"),
+      calcSub=document.getElementById("calc-sub"),
+      calcRows=document.getElementById("calc-rows"),
+      calcHome=document.getElementById("calc-home"),
+      resultZone=document.getElementById("result-zone");
+
+  function currentDraw(){
+    if(mode==="race") return rounds[idx][raceTurn===0 ? "red" : "blue"];
+    return rounds[idx];
+  }
+  function currentPicker(){
+    if(mode==="coop") return (idx + picks.length) % 2;   /* starter alternates each round */
+    if(mode==="race") return raceTurn;
+    return -1;
+  }
+  function totalRounds(){ return rounds.length; }
+
+  /* ================= chrome ================= */
+  function renderScoreboard(){
+    if(mode==="coop"){
+      var p=currentPicker();
+      scoreboard.innerHTML = PLAYERS.map(function(pl,i){
+        return '<div class="score-brick brick '+pl.cls+((phase==="pick" && p===i)?" turn":"")+'">'
+          + studs(3)
+          + '<div class="who"><span>'+pl.name+((phase==="pick" && p===i)?' <span class="turn-tag">Picking</span>':"")
+          + '</span><span class="pts">'+coopScores[i]+'</span></div></div>';
+      }).join("");
+    } else if(mode==="race"){
+      scoreboard.innerHTML = PLAYERS.map(function(pl,i){
+        return '<div class="score-brick brick '+pl.cls+((phase!=="verdict" && raceTurn===i)?" turn":"")+'">'
+          + studs(3)
+          + '<div class="who"><span>'+pl.name+((phase!=="verdict" && raceTurn===i)?' <span class="turn-tag">Placing</span>':"")
+          + '</span><span class="pts">'+raceScores[i]+'</span></div></div>';
+      }).join("");
+    } else {
+      scoreboard.innerHTML =
+        '<div class="score-brick brick b-green turn">'+studs(3)
+        + '<div class="who"><span>Words on your shelf</span><span class="pts">'+keptCount+'</span></div></div>'
+        + '<div class="score-brick brick b-plate"><div class="who" style="margin-top:22px"><span style="color:var(--ink-faint)">Challenges landed</span><span class="pts">'+challengesHit+(challengesSeen?' / '+challengesSeen:"")+'</span></div></div>';
+    }
+  }
+  function renderProgress(doneCount){
+    rodProgress.innerHTML = rounds.map(function(r,i){
+      var left = rounds.length===1 ? 50 : (i/(rounds.length-1))*100;
+      var cls="node";
+      if(i<doneCount) cls += " done";
+      else if(i===idx) cls += " now";
+      return '<span class="'+cls+'" style="left:'+left+'%"></span>';
+    }).join("");
+    hudRound.textContent="Round "+(idx+1)+" / "+rounds.length;
+  }
+
+  /* ================= round rendering ================= */
+  function renderRound(){
+    phase="pick";
+    picks=[]; pickOwners=[];
+    lastPlacement=null;
+    var d=currentDraw();
+    renderScoreboard();
+    renderProgress(idx);
+    calcPanel.classList.remove("show");
+    resultZone.innerHTML="";
+    pickZone.style.display="block";
+
+    /* turn banner */
+    if(mode==="coop"){
+      var p=PLAYERS[currentPicker()];
+      banner.className="turn-banner brick "+p.cls;
+      turnText.textContent=p.name+"\u2019s pick";
+    } else if(mode==="race"){
+      var rp=PLAYERS[raceTurn];
+      banner.className="turn-banner brick "+rp.cls;
+      turnText.textContent=rp.name+"\u2019s placement";
+    } else {
+      banner.className="turn-banner brick hidden";
+    }
+
+    /* word card */
+    if(mode==="race"){
+      pill.textContent="Race · Challenge round";
+    } else if(d.type==="challenge"){
+      pill.textContent="Challenge round";
+    } else {
+      pill.textContent="Free placement";
+    }
+    wordCard.className="word-card brick "+(d.target ? "b-yellow" : "b-plate");
+    wcWord.textContent=d.word;
+    wcMeaning.textContent="\u201C"+d.word+"\u201D — "+d.meaning+".";
+    if(d.target){
+      challengeLine.style.display="block";
+      challengeLine.innerHTML="Challenge: place &ldquo;"+esc(d.word)+"&rdquo; so its nearest neighbor is <strong>"+esc(d.target)+"</strong>."
+        + (d.hint ? '<span class="hint">'+esc(d.hint)+"</span>" : "");
+    } else {
+      challengeLine.style.display="none";
+      challengeLine.innerHTML="";
+    }
+
+    renderGrid();
+    renderPickLine();
+  }
+
+  function renderGrid(){
+    var d=currentDraw();
+    var maxAll=42;
+    grid.innerHTML="";
+    SCROLLS.forEach(function(s,i){
+      var b=document.createElement("button");
+      b.type="button";
+      b.className="scroll-card brick "+BRICKS[i % BRICKS.length];
+      b.setAttribute("data-anchor", s.anchor);
+      b.innerHTML=studs(3)
+        + '<span class="stamp" aria-hidden="true">'+esc(d.word)+'</span>'
+        + '<span class="sc-head"><span class="sc-title rounded">'+esc(s.title)+'</span>'
+        + '<span class="sc-anchor">'+esc(s.anchor)+'</span></span>'
+        + '<span class="sc-text" style="display:block">'+esc(s.text)+'</span>'
+        + barsHTML(s.coord, maxAll, "mini")
+        + '<span class="sc-addr" style="display:block">'+coordHTML(s.coord, true, true)+'</span>'
+        + '<span class="pick-badge" aria-hidden="true">✓</span>';
+      b.setAttribute("aria-label", s.title+" — the "+s.anchor+" scroll, address "+fmt(s.coord));
+      b.addEventListener("click", function(){ togglePick(s.anchor); });
+      grid.appendChild(b);
+    });
+    syncGrid();
+  }
+  function syncGrid(){
+    var cards=grid.children;
+    for(var i=0;i<cards.length;i++){
+      var a=cards[i].getAttribute("data-anchor");
+      var pi=picks.indexOf(a);
+      cards[i].classList.toggle("chosen", pi>=0);
+      if(pi>=0){
+        var stamp=cards[i].querySelector(".stamp");
+        var owner=pickOwners[pi];
+        stamp.className="stamp "+(mode==="solo" ? "st-teal" : PLAYERS[owner].stamp);
+        cards[i].setAttribute("aria-pressed","true");
+      } else {
+        cards[i].setAttribute("aria-pressed","false");
+      }
+      /* at 5 picks, unchosen cards rest */
+      cards[i].disabled = (phase!=="pick") || (pi<0 && picks.length>=5);
+    }
+  }
+  function renderPickLine(){
+    var d=currentDraw();
+    pickJoints.innerHTML = [0,1,2,3,4].map(function(i){
+      return (i>0?'<span class="pj-rod"></span>':"")+'<span class="pj'+(i<picks.length?" filled":"")+'"></span>';
+    }).join("");
+    if(picks.length===0){
+      pickText.textContent="Tap scrolls to stamp \u201C"+d.word+"\u201D into them. Pick 3 to 5.";
+    } else if(picks.length<3){
+      pickText.textContent=picks.length+" stamped — pick "+(3-picks.length)+" more to place \u201C"+d.word+"\u201D.";
+    } else if(picks.length<5){
+      pickText.textContent=picks.length+" stamped. Add more, or place it!";
+    } else {
+      pickText.textContent="5 stamped — the most a word can hold. Place it!";
+    }
+    placeBtn.disabled = picks.length<3 || phase!=="pick";
+    placeBtn.textContent = picks.length>=3 ? "Place it! ("+picks.length+" scrolls)" : "Place it!";
+    clearBtn.disabled = picks.length===0 || phase!=="pick";
+  }
+
+  function togglePick(anchor){
+    if(phase!=="pick") return;
+    var pi=picks.indexOf(anchor);
+    if(pi>=0){
+      picks.splice(pi,1); pickOwners.splice(pi,1);
+    } else {
+      if(picks.length>=5) return;
+      if(mode!=="solo") pickOwners.push(currentPicker());
+      else pickOwners.push(-1);
+      picks.push(anchor);
+    }
+    syncGrid();
+    renderPickLine();
+    renderScoreboard();
+    if(mode==="coop" && phase==="pick"){
+      var p=PLAYERS[currentPicker()];
+      banner.className="turn-banner brick "+p.cls;
+      turnText.textContent=p.name+"\u2019s pick";
+    }
+  }
+  clearBtn.addEventListener("click", function(){
+    if(phase!=="pick") return;
+    picks=[]; pickOwners=[];
+    syncGrid(); renderPickLine(); renderScoreboard();
+    if(mode==="coop"){
+      var p=PLAYERS[currentPicker()];
+      banner.className="turn-banner brick "+p.cls;
+      turnText.textContent=p.name+"\u2019s pick";
+    }
+  });
+
+  /* ================= placing ================= */
+  placeBtn.addEventListener("click", function(){
+    if(picks.length<3 || phase!=="pick") return;
+    var d=currentDraw();
+    var home=computeHome(picks);
+    var neigh=neighborsOf(home);
+    var hit = d.target ? (neigh[0].word===d.target) : null;
+    lastPlacement={
+      word:d.word, home:home, neighbors:neigh, picks:picks.slice(), owners:pickOwners.slice(),
+      target:d.target||null, hit:hit, owner:(mode==="race"?raceTurn:-1)
+    };
+    phase="placed";
+    syncGrid(); renderPickLine(); renderScoreboard();
+    renderPlacement();
+  });
+
+  function renderPlacement(){
+    var lp=lastPlacement;
+    var n=lp.picks.length;
+    calcPanel.classList.add("show");
+    document.getElementById("calc-title").textContent="The rods average\u2026";
+    calcSub.textContent="Each of the nine numbers, averaged over your "+n+" scrolls — halves round up, never below 1.";
+
+    var rows="";
+    for(var i=0;i<9;i++){
+      if(i===0) rows+='<div class="calc-group-note">First group of three</div>';
+      if(i===3) rows+='<div class="calc-group-note">Second group of three</div>';
+      if(i===6) rows+='<div class="calc-group-note">Third group of three</div>';
+      var vals=lp.picks.map(function(a){ return scrollByAnchor(a).coord[i]; });
+      var sum=vals.reduce(function(x,y){return x+y;},0);
+      var avg=sum/n;
+      var joints=vals.map(function(v){ return '<span class="calc-joint mono">'+v+'</span>'; }).join("");
+      rows+='<div class="calc-row" style="--i:'+i+'">'
+        + '<span class="calc-label">'+ORD[i]+' no.</span>'
+        + '<span class="calc-rod"><span class="calc-joints">'+joints+'</span></span>'
+        + '<span class="calc-eq mono"><span class="eq-full">('+vals.join("+")+') ÷ '+n+' = '+(Math.round(avg*10)/10)+'</span><span class="eq-short">÷ '+n+' = '+(Math.round(avg*10)/10)+'</span></span>'
+        + '<span class="calc-digit mono">'+lp.home[i]+'</span>'
+        + '</div>';
+    }
+    calcRows.innerHTML=rows;
+
+    var scale=Math.max.apply(null, lp.home.concat(lp.neighbors.map(function(x){ return Math.max.apply(null,x.coord); })));
+    calcHome.innerHTML =
+      '<div class="home-brick brick b-teal" style="--d:9">'
+      + studs(4)
+      + '<div class="hb-label">&ldquo;'+esc(lp.word)+'&rdquo; lives here</div>'
+      + '<div class="hb-word rounded">'+esc(lp.word)+'</div>'
+      + barsHTML(lp.home, scale, "large")
+      + '<div class="hb-addr">'+coordHTML(lp.home, false, true)+'</div>'
+      + '</div>'
+      + '<div class="neighbors"><h3>Nearest neighbors on the real atlas</h3>'
+      + lp.neighbors.map(function(x,i2){
+          return '<div class="neighbor-row'+(i2===0?" first":"")+'"><span class="nw">'+esc(x.word)+'</span>'
+            + barsHTML(x.coord, scale, "")
+            + '<span class="nd">about '+Math.round(x.d)+' steps away<br><span class="mono">'+fmt(x.coord)+'</span></span></div>';
+        }).join("")
+      + '</div>';
+
+    renderResultActions();
+    calcPanel.scrollIntoView({block:"start", behavior:"smooth"});
+  }
+
+  function neighborSentence(lp){
+    var words=lp.neighbors.map(function(x){ return x.word; });
+    var desc=DESC[lp.neighbors[0].word] || "new";
+    return "You placed &ldquo;<strong>"+esc(lp.word)+"</strong>&rdquo; beside "+joinWords(words)
+      +" — a "+desc+" neighborhood. Does it feel right?";
+  }
+  function renderResultActions(){
+    var lp=lastPlacement;
+    var html="";
+    if(mode==="race"){
+      var owner=PLAYERS[lp.owner];
+      html+='<div class="feedback"><span class="verdict-chip '+(lp.hit?"hit":"miss")+'">'
+        + owner.name+" · "+(lp.hit?"Landed beside "+esc(lp.target)+" ✓":"Landed beside "+esc(lp.neighbors[0].word)+", not "+esc(lp.target))
+        + '</span><br>'+neighborSentence(lp)+'</div>';
+      html+='<div class="btn-row result-actions">';
+      if(raceTurn===0){
+        html+='<button class="btn brick b-blue rounded" id="btn-race-next" type="button">Blue&rsquo;s placement →</button>';
+      } else {
+        html+='<button class="btn brick b-green rounded" id="btn-race-next" type="button">See who landed it →</button>';
+      }
+      html+='<button class="btn brick b-plate rounded" id="btn-move" type="button">Move it — re-pick</button></div>';
+      resultZone.innerHTML=html;
+      document.getElementById("btn-race-next").addEventListener("click", raceAdvance);
+    } else if(lp.target){
+      html+='<div class="feedback"><span class="verdict-chip '+(lp.hit?"hit":"miss")+'">'
+        + (lp.hit?"Challenge landed ✓":"Challenge missed")+'</span><br>'
+        + (lp.hit
+            ? "It landed beside <strong>"+esc(lp.target)+"</strong> — exactly the neighborhood you aimed for. Keep it on your shelf?"
+            : "It landed beside <strong>"+esc(lp.neighbors[0].word)+"</strong>, not "+esc(lp.target)
+              +". An average always lands in the middle of your picks — different scrolls, different landing. Move it and aim again, or keep it anyway?")
+        + '</div>';
+      html+='<div class="btn-row result-actions">'
+        + '<button class="btn brick b-green rounded" id="btn-keep" type="button">Keep it</button>'
+        + '<button class="btn brick b-plate rounded" id="btn-move" type="button">Move it — re-pick</button></div>';
+      resultZone.innerHTML=html;
+      document.getElementById("btn-keep").addEventListener("click", keepWord);
+    } else {
+      html+='<div class="feedback">'+neighborSentence(lp)+'</div>';
+      html+='<div class="btn-row result-actions">'
+        + '<button class="btn brick b-green rounded" id="btn-keep" type="button">Keep it</button>'
+        + '<button class="btn brick b-plate rounded" id="btn-move" type="button">Move it — re-pick</button></div>';
+      resultZone.innerHTML=html;
+      document.getElementById("btn-keep").addEventListener("click", keepWord);
+    }
+    var mv=document.getElementById("btn-move");
+    if(mv) mv.addEventListener("click", moveWord);
+  }
+
+  function moveWord(){
+    phase="pick";
+    lastPlacement=null;
+    calcPanel.classList.remove("show");
+    resultZone.innerHTML="";
+    renderScoreboard();
+    syncGrid(); renderPickLine();
+    pickZone.scrollIntoView({block:"start", behavior:"smooth"});
+  }
+
+  function keepWord(){
+    var lp=lastPlacement;
+    store.shelf.push({
+      word:lp.word, home:lp.home, scrolls:lp.picks.slice(),
+      neighbors:lp.neighbors.map(function(x){ return x.word; }),
+      target:lp.target, hit:lp.hit
+    });
+    saveStore(); renderShelf();
+    if(mode==="coop"){
+      lp.owners.forEach(function(o){ if(o>=0) coopScores[o]++; });
+    }
+    keptCount++;
+    if(lp.target){ challengesSeen++; if(lp.hit) challengesHit++; }
+    idx++;
+    if(idx>=totalRounds()){ endGame(); return; }
+    renderRound();
+  }
+
+  /* ================= race flow ================= */
+  function raceAdvance(){
+    var lp=lastPlacement;
+    if(raceTurn===0){
+      racePlaced[0]=lp;
+      raceTurn=1;
+      renderRound();
+      return;
+    }
+    racePlaced[1]=lp;
+    /* judge */
+    if(racePlaced[0].hit) raceScores[0]++;
+    if(racePlaced[1].hit) raceScores[1]++;
+    /* race words join the shelf too — both builders placed them */
+    [0,1].forEach(function(i){
+      var p=racePlaced[i];
+      store.shelf.push({
+        word:p.word+" ("+PLAYERS[i].name+")", home:p.home, scrolls:p.picks.slice(),
+        neighbors:p.neighbors.map(function(x){ return x.word; }),
+        target:p.target, hit:p.hit
+      });
+    });
+    saveStore(); renderShelf();
+    phase="verdict";
+    renderScoreboard(); renderProgress(idx+1);
+    banner.className="turn-banner brick hidden";
+    pickZone.style.display="none";
+    calcPanel.classList.remove("show");
+    var html='<div class="feedback"><strong>Round '+(idx+1)+' judged.</strong> '
+      + PLAYERS[0].name+" aimed for "+esc(racePlaced[0].target)+" and landed beside "+esc(racePlaced[0].neighbors[0].word)
+      + (racePlaced[0].hit?" — landed it ✓.":" — missed.")
+      + " "+PLAYERS[1].name+" aimed for "+esc(racePlaced[1].target)+" and landed beside "+esc(racePlaced[1].neighbors[0].word)
+      + (racePlaced[1].hit?" — landed it ✓.":" — missed.")
+      + "</div>";
+    html+=[0,1].map(function(i){
+      var p=racePlaced[i];
+      return '<div class="race-result brick '+PLAYERS[i].cls+'">'+studs(3)
+        + '<div class="rr-word rounded">'+esc(p.word)+' → '+fmt(p.home)+'</div>'
+        + '<p class="rr-line">Stamped into '+joinWords(p.picks)+'. Nearest: '+esc(p.neighbors[0].word)
+        + (p.hit?' — <strong>point!</strong>':' (aimed for '+esc(p.target)+')')+'</p></div>';
+    }).join("");
+    html+='<div class="btn-row result-actions"><button class="btn brick b-green rounded" id="btn-race-continue" type="button">'
+      + (idx+1>=totalRounds() ? "Finish the race →" : "Next round →")+'</button></div>';
+    resultZone.innerHTML=html;
+    document.getElementById("btn-race-continue").addEventListener("click", function(){
+      idx++;
+      racePlaced={};
+      raceTurn=0;
+      if(idx>=totalRounds()){ endGame(); return; }
+      renderRound();
+    });
+    resultZone.scrollIntoView({block:"start", behavior:"smooth"});
+  }
+
+  /* ================= start / end ================= */
+  function startGame(m){
+    mode=m;
+    idx=0; keptCount=0; challengesHit=0; challengesSeen=0;
+    coopScores=[0,0]; raceScores=[0,0]; raceTurn=0; racePlaced={};
+    gameCounted=false;
+    if(mode==="race"){
+      rounds=drawRaceRounds();
+    } else {
+      rounds=drawMainRounds();
+    }
+    show("game");
+    renderRound();
+  }
+  document.getElementById("btn-solo").addEventListener("click", function(){ startGame("solo"); });
+  document.getElementById("btn-coop").addEventListener("click", function(){ startGame("coop"); });
+  document.getElementById("btn-race").addEventListener("click", function(){ startGame("race"); });
+
+  function endGame(){
+    /* Completing a game increments the generation exactly once (guarded),
+       so the next game is re-dealt. The shelf is never touched here. */
+    if(!gameCounted){
+      gameCounted=true;
+      store.gen=currentGen()+1;
+      saveStore();
+      renderInstance();
+    }
+    show("end");
+    renderShelf();
+    var winner=document.getElementById("winner-line");
+    var extra=document.getElementById("end-extra");
+    var scoresEl=document.getElementById("end-scores");
+    if(mode==="race"){
+      scoresEl.innerHTML='<div class="end-bricks">'+PLAYERS.map(function(pl,i){
+        return '<div class="score-brick brick '+pl.cls+'">'+studs(3)
+          + '<div class="who"><span>'+pl.name+'</span><span class="pts">'+raceScores[i]+'</span></div></div>';
+      }).join("")+'</div>';
+      if(raceScores[0]===raceScores[1]){
+        winner.textContent="Both builders win.";
+        extra.textContent="Tied at "+raceScores[0]+" landed challenge"+(raceScores[0]===1?"":"s")+" each — the averages were kind to everyone.";
+      } else {
+        var w=raceScores[0]>raceScores[1]?0:1;
+        winner.textContent=PLAYERS[w].name+" wins the race.";
+        extra.textContent=PLAYERS[w].name+" landed "+raceScores[w]+" of 3 challenges. Every word raced is on the shelf below.";
+      }
+    } else if(mode==="coop"){
+      scoresEl.innerHTML='<p class="score-big">'+keptCount+' <small>words placed together</small></p>';
+      winner.textContent="You speak in averages now — together.";
+      extra.textContent="Red stamped "+coopScores[0]+" scrolls, Blue stamped "+coopScores[1]
+        +". Challenges landed: "+challengesHit+" of "+challengesSeen+". Every kept word is on your shelf.";
+    } else {
+      scoresEl.innerHTML='<p class="score-big">'+keptCount+' <small>words placed</small></p>';
+      winner.textContent="You placed words the way the atlas does.";
+      extra.textContent="Challenges landed: "+challengesHit+" of "+challengesSeen
+        +". Your shelf holds every home you computed — and the real atlas works exactly the same way.";
+    }
+  }
+  document.getElementById("btn-again").addEventListener("click", function(){ startGame(mode); });
+  document.getElementById("btn-home").addEventListener("click", function(){ show("intro"); renderShelf(); renderInstance(); });
+
+})();
+</script>
+</body>
+</html>
