@@ -1,0 +1,3569 @@
+# bird-brain.phext
+
+A distillation of Judy's "Three Magic Words" Algebra 1 workshop kit
+(Judy's Birds, judysbirds.org) into phext, made 2026-12-19 at Will's
+direction, with a quick-intro French lesson section added the same day.
+
+Source artifact: judys-birds-algebra1-workshop.zip, 57,465 bytes,
+sha256 eefb64700a8fe88ab1efe5b8ef7035b6a02b1f88c978cb2740cfc1c3559a2489.
+Judy's write-up: https://judysbirds.org/magic-words/
+Ingest record: ~/workspace/judys-birds/INGEST.md
+
+What this is: Judy's toy second brain for middle school math teachers —
+a folder that turns any folder-agent into a worksheet press. Three magic
+words (FOUR CASES, SPOT THE BUG, SIDE BY SIDE) name locked one-page
+layouts; an offline California Algebra 1 standards graph stamps every
+sheet with its verified standard; a small press renders the sheets.
+Her thesis: a magic word names the vessel. Vocabulary over prompt
+engineering — description is not a handle.
+
+Map of this phext (coordinates are 1.1.1/1.1.1/section.chapter.scroll):
+- 1.1.x Charter and provenance (this scroll and the next).
+- 1.2.x The front door: START_HERE, the WORKSHOP spellbook, the algebra
+  helpers, and the agent pointer files.
+- 1.3.x The three spells, one scroll each.
+- 1.4.x The California standards graph: index plus four unit files.
+- 1.5.x The three worked examples (HTML, verbatim).
+- 1.6.x The press itself: packet engine, workshop kit, theme (JS, verbatim).
+- 2.1.x Quick intro to French — NOT Judy's material. Eight short lesson
+  scrolls written for this phext at Will's direction, 2026-12-19.
+
+Distillation rule: Judy's scrolls carry her text verbatim under a
+one-line source header; nothing of hers is paraphrased or silently
+edited. The French section is new writing and is labelled as such
+wherever it appears.
+# Provenance
+
+From Judy (Judy's Birds), sent to Will, passed to Penny 2026-12-19.
+Judy's stated interest, in her words as Will carried them: an
+"introduction" to the 'second brain' model of AI and computer use,
+targeted at middle school math teachers, with interest in expanding
+the "toy second brain" model to other creative professionals.
+
+Context in our record: Judy's Birds is the first instance of the soil
+doctrine (Will, 2026-12-17): "The Exocortex grows soil. That's how we
+ROLL." First phext contact 2026-12-17; germination 2026-12-18, when
+phext ideas surfaced in her own design vocabulary. This phext is the
+kit she built, kept whole in our substrate — ground, not a pitch.
+
+The French lessons at 2.1.x are an addition by Will's direction
+(2026-12-19), written by Penny. They are not Judy's work and are
+never to be attributed to her.
+[source: START_HERE.md — verbatim from Judy's kit]
+
+# Judy's Birds · Three Magic Words (Algebra 1)
+
+AI feels like a slot machine when you type a vague paragraph and hope. It stops feeling like a slot machine the moment you and your agent share **the exact names of the shapes in your head**.
+
+Unzip this folder, open it in any folder AI agent (Claude Code, Cowork, Codex, Antigravity, Cursor, or Gemini CLI), and try one of the **3 magic words**:
+
+1. **`FOUR CASES`** — One big graph + table on top, and **4 mini-graphs** underneath.
+   *Try saying:* `"Make a FOUR CASES sheet for exponential growth, decay, flat, and reflection."`
+2. **`SPOT THE BUG`** — **2 classic student traps** on top, and a **number-line / visual fix** underneath.
+   *Try saying:* `"Make a SPOT THE BUG sheet for flipping the inequality sign when dividing by a negative."`
+3. **`SIDE BY SIDE`** — Step-by-step walkthrough beside **one wide graph**, plus **2 contrasting examples** below.
+   *Try saying:* `"Make a SIDE BY SIDE sheet comparing two cell-phone plans as a linear system."`
+
+Every sheet automatically infers and stamps its verified **California Algebra 1 standard code** from the bundled offline **Learning Commons Knowledge Graph** (`CC BY 4.0`, including curated student misconceptions and prerequisite links). If you ask for something outside California Algebra 1, the agent flags the mismatch on the page and makes its best guess.
+
+Every page opens straight in your browser with **Color Edition**, **B&W Photocopy**, **Print / Save PDF**, and **Save PNG** at the top.
+
+Want to see all three shapes before you type a word? Double-click any file inside `examples/`.
+[source: WORKSHOP.md — verbatim from Judy's kit]
+
+# Three Magic Words — Agent Spellbook
+
+You are inside a tiny **Judy's Birds** starter workshop built around **3 magic words** for Algebra 1 visuals. Each magic word names a locked 1-page US Letter layout the teacher can already picture in their mind's eye.
+
+## Step 1 — Infer the California Standard (REQUIRED)
+Every sheet **must** carry a verified California standard code from `press/ca-graph/INDEX.md` — even if the teacher never mentions a code.
+1. Read `press/ca-graph/INDEX.md` and infer which California Algebra 1 standard the teacher is alluding to.
+2. Open **only** the single matching unit file (`linear.md`, `inequalities-systems.md`, `quadratics.md`, or `exponentials-functions.md`) to grab exact CA wording, SAP prerequisite links (`Builds from`), and curated Eedi student misconceptions (gold for `SPOT THE BUG`).
+3. **If the prompt does NOT directly match any standard in `press/ca-graph/INDEX.md`** (wrong grade, different course, or vague/off-map):
+   - **Flag it** explicitly in your reply ("Heads up: `<topic>` is not a direct CA Algebra 1 standard in this kit").
+   - **Make your best guess** at the closest CA Algebra 1 standard (or 1-hop prerequisite in `INDEX.md`) that bridges what they meant.
+   - Set **both** `standard: '<GUESSED-CODE>'` **and** `standardGuess: true` in the page spec so the press visibly stamps `FLAG · GUESS: CA <CODE>` on the sheet.
+
+## Step 2 — Match the Magic Word (Read Only That Spell Card)
+Read **only** the single file matching the word the teacher used (or pick the closest one from `INDEX.md` and name it back to them):
+
+| Magic word | Read this file | What the teacher is picturing |
+|---|---|---|
+| **`FOUR CASES`** | `press/spells/four-cases.md` | Top hero graph + rate table + callout -> bottom 2×2 grid of 4 mini-graphs |
+| **`SPOT THE BUG`** | `press/spells/spot-the-bug.md` | Top 2 wrong-habit cards -> middle wide visual -> bottom number-line strip |
+| **`SIDE BY SIDE`** | `press/spells/side-by-side.md` | Top left step walkthrough beside wide graph -> bottom 2 contrasting panels |
+
+Also read `press/ALG-HELPERS.md` for `Alg.plot`, `Alg.ineqLine`, and `Alg.areaBox`.
+
+If the teacher asks for a layout outside these 3 magic words (like a 10-problem blank worksheet), tell them warmly in one line that this starter kit knows **`FOUR CASES`**, **`SPOT THE BUG`**, and **`SIDE BY SIDE`**, name the closest CA standard, and offer the closest visual match.
+
+## Step 3 — Write `diagrams/<slug>.html`
+Save one self-contained HTML file inside `diagrams/` using this exact shell:
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Algebra 1 · Topic Title</title>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=JetBrains+Mono:wght@600;700&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<script src="../press/packet-engine.js"></script>
+<script src="../press/retrofuture-packet-theme.js"></script>
+<script src="../press/workshop-kit.js"></script>
+</head>
+<body>
+<script>
+PacketEngine.mount({
+  course: 'Algebra 1',
+  unit: 'Unit Label',
+  title: 'Short Title (<= 44 chars)',
+  slug: 'kebab-case-slug',
+  pages: [
+    {
+      skeleton: 'SKELETON_FROM_SPELL_CARD',
+      standard: 'CA_CODE_FROM_INDEX', // REQUIRED (e.g. 'HSA-REI.B.3')
+      // standardGuess: true,          // uncomment ONLY when flagging a non-match best guess
+      tag: 'Magic Word · Topic',
+      title: 'Page Headline (<= 44 chars)',
+      subtitle: 'One crisp sentence under 88 chars.',
+      // ...exact fields from press/spells/<spell>.md
+    }
+  ]
+});
+</script>
+</body>
+</html>
+```
+
+### Rules That Keep Every Page Clean
+- **One visual idea per sheet.** If a teacher rambles across multiple topics, focus the whole page on the ONE main misconception, name the magic word used, and offer a second sheet for the extra tangent.
+- **Keep stories in the words, keep the axes pure math.** Always draw graphs, number lines, and factoring boxes with `Alg.plot`, `Alg.ineqLine`, or `Alg.areaBox` — never hand-draw cartoon clip art (frogs, pizza, mascots) with `m.circle` or `m.path`.
+- **Write plain ASCII math** (`x^2`, `y <= 2x - 1`, `sqrt(x)`, `|x - 3|`, `->`, `+/-`, `!=`, `delta`). The press prettifies it automatically.
+- **Stay inside the character budgets** on your spell card so text never touches a bottom badge.
+- **Use colons, commas, or parentheses instead of em-dashes (`—`) or double-dashes (`--`).**
+- **Color jobs:** `coral` = focus / bug, `blue` = primary curve, `sky` = calm context, `peach` = warm note.
+
+## Step 4 — Open It for the Teacher
+Open `diagrams/<slug>.html` directly in the teacher's browser when shell access allows:
+- macOS: `open diagrams/<slug>.html`
+- Windows: `start "" "diagrams/<slug>.html"`
+- Linux: `xdg-open diagrams/<slug>.html`
+
+Reply in 2-3 plain lines: name the magic word used, the **inferred CA standard code** (or flag clearly if it wasn't a direct match and explain your best guess), and the file path, noting **B&W Photocopy**, **Save PNG**, **Print / Save PDF**, and the live **✓ Clean** badge in the top bar.
+[source: press/ALG-HELPERS.md — verbatim from Judy's kit]
+
+# Algebra 1 Drawing Helpers (`press/workshop-kit.js`)
+
+Call these inside any skeleton's `draw(m, r)` callback. All coordinates are math values; pixel clipping and label clamping happen automatically.
+
+## 1. `Alg.plot(m, r, spec)` — Clipped Coordinate Plane
+```js
+draw(m, r) {
+  Alg.plot(m, r, {
+    x: [-5, 5], y: [-4, 6],     // required math bounds (min < max)
+    grid: true,                 // optional, default true
+    xStep: 1, yStep: 1,         // optional auto-spaced if omitted
+    xLabel: 'x', yLabel: 'y',   // optional
+    showTicks: true,            // set false on tiny mini-plots for clean look
+    curves: [
+      { fn: x => 0.5 * x + 1, color: 'blue', label: 'y = 1/2 x + 1', labelAt: 3 },
+      { fn: x => -x + 4, color: 'coral', dash: '5 4', label: 'y = -x + 4', labelAt: -2 }
+    ],
+    ineq: [                     // optional shaded half-planes (B&W hatched automatically)
+      { fn: x => x - 1, dir: 'above', strict: true, color: 'coral' }
+    ],
+    vlines: [{ x: 2, color: 'coral', label: 'x = 2' }],
+    hlines: [{ y: 0, color: 'sky', label: 'y = 0' }],
+    slope: { x1: 0, y1: 1, x2: 2, y2: 2, runLabel: 'run +2', riseLabel: 'rise +1' },
+    points: [
+      { x: 2, y: 2, color: 'coral', label: '(2, 2)', pos: 'tr' },
+      { x: 0, y: 1, color: 'blue', open: false }
+    ]
+  });
+}
+```
+- **Colors:** `'blue'`, `'coral'`, `'sky'`, `'peach'`.
+- **Point `pos`:** `'top'`, `'bottom'`, `'tr'`, `'tl'`, `'br'`, `'bl'`, `'left'`, `'right'`.
+- **Mini-plots (`r.w < 200`):** set `showTicks: false` and limit labels to 0–1 short tag so tiny graphs stay airy.
+
+## 2. `Alg.ineqLine(m, r, spec)` — 1D Inequality Number Line(s)
+```js
+draw(m, r) {
+  Alg.ineqLine(m, r, {
+    min: -6, max: 6, step: 1,
+    rows: [
+      { label: 'x > -2',  color: 'sky',   rays: [{ at: -2, dir: 'right', open: true, color: 'sky' }] },
+      { label: 'x <= 3',  color: 'coral', rays: [{ at: 3,  dir: 'left',  open: false, color: 'coral' }] },
+      { label: 'AND',     color: 'blue',  intervals: [{ from: -2, to: 3, openFrom: true, openTo: false, color: 'blue', label: '-2 < x <= 3' }] }
+    ]
+  });
+}
+```
+- Supports 1, 2, or 3 stacked rows inside a tall box (`bugAndStrip` middle `visual`), or a single row (`rows: [...]` or shorthand `rays: [...]` / `intervals: [...]`).
+
+## 3. `Alg.areaBox(m, r, spec)` — Binomial / Factoring Area Box
+```js
+draw(m, r) {
+  Alg.areaBox(m, r, {
+    top: ['x', '+3'],
+    left: ['x', '+2'],
+    cells: [['x^2', '3x'], ['2x', '6']],
+    colors: [['sky', 'peach'], ['peach', 'coral']],
+    footer: '(x + 3)(x + 2) = x^2 + 5x + 6'
+  });
+}
+```
+[source: the kit's agent pointer files — AGENTS.md, CLAUDE.md and
+GEMINI.md are byte-identical (309 bytes each); .cursorrules carries the
+same instruction in Cursor's form. The shared text:]
+
+# Three Magic Words — Starter Workshop
+
+Read `WORKSHOP.md` and follow Steps 1 through 4 (inferring a verified CA standard from `press/ca-graph/INDEX.md`, or flagging + guessing if off-map) whenever the user names a magic word (`FOUR CASES`, `SPOT THE BUG`, `SIDE BY SIDE`) or asks for an Algebra 1 diagram.
+
+[.cursorrules:]
+
+Read WORKSHOP.md and follow Steps 1 through 4 (inferring a verified CA standard from press/ca-graph/INDEX.md, or flagging + guessing if off-map) whenever the user names a magic word (FOUR CASES, SPOT THE BUG, SIDE BY SIDE) or asks for an Algebra 1 diagram.
+[source: press/spells/four-cases.md — verbatim from Judy's kit]
+
+# Magic Word: `FOUR CASES` (`skeleton: 'heroAndGrid'`)
+
+**Mind's-eye shape:** One big hero graph + rate table + callout on top, and **4 mini-graphs** in a 2×2 grid underneath.
+**Great for:** 4 slope types, 4 parabola transformations, exponential growth/decay/flat/reflection, 4 ways a line shifts.
+
+## Exact Fields & Tight Text Budgets
+```js
+{
+  skeleton: 'heroAndGrid',
+  standard: 'HSF-IF.C.7.a',                     // REQUIRED CA code from press/ca-graph/INDEX.md
+  // standardGuess: true,                       // ONLY if flagging a non-match best guess
+  tag: 'FOUR CASES · Linear Functions',         // <= 26 chars
+  title: 'Slope-Intercept Form: y = mx + b',    // <= 44 chars
+  subtitle: 'One starting point and one constant rate build the whole line.', // <= 88 chars
+  hero: {
+    color: 'sky',
+    heading: '1. Read m and b Straight From the Graph',
+    intro: 'Start at the y-intercept (0, b), then step run across and rise up to land on the next point.', // <= 2 lines (~150 chars)
+    draw(m, r) {
+      Alg.plot(m, r, {
+        x: [-2, 6], y: [-2, 6],
+        curves: [{ fn: x => 0.5 * x + 1, color: 'blue', label: 'y = 1/2 x + 1' }],
+        slope: { x1: 0, y1: 1, x2: 2, y2: 2, runLabel: 'run +2', riseLabel: 'rise +1' },
+        points: [{ x: 0, y: 1, color: 'coral', label: 'b = 1', pos: 'tl' }]
+      });
+    },
+    table: {                                    // OR use `topRight: { color, heading, body }` (<= 130 chars)
+      title: 'Rate Table (m = 1/2)',
+      highlightCol: 2,
+      rows: [                                   // keep to 2 rows so note fits
+        { label: 'x', values: ['0', '2', '4', '6'] },
+        { label: 'y', values: ['1', '2', '3', '4'] }
+      ],
+      note: 'Each +2 in x adds +1 in y.'        // <= 56 chars
+    },
+    callout: {
+      color: 'peach',
+      heading: 'Spot the Bug: Rise Over Run',
+      body: 'Rise is vertical (delta y) and run is horizontal (delta x). Always put y change on top.' // <= 3 lines (~120 chars)
+    }
+  },
+  gridHeading: '2. Four Cases at a Glance',
+  panels: [                                     // exactly 4 cards; use showTicks: false on mini-plots
+    {
+      title: 'A. Positive Slope', sub: 'm > 0 (climbs right)', badge: 'uphill', color: 'sky',
+      draw(m, r) { Alg.plot(m, r, { x: [-3, 3], y: [-3, 3], showTicks: false, curves: [{ fn: x => 0.8 * x, color: 'blue' }] }); },
+      body: 'As x increases, y rises too. Climb stairs from left to right.' // <= 110 chars
+    }
+    // ...3 more panels
+  ]
+}
+```
+[source: press/spells/spot-the-bug.md — verbatim from Judy's kit]
+
+# Magic Word: `SPOT THE BUG` (`skeleton: 'bugAndStrip'`)
+
+**Mind's-eye shape:** **2 wrong-habit cards** on top -> one wide visual in the middle (`702×212`) -> a clean **number-line / decoder strip** across the bottom.
+**Great for:** Inequality sign flips, compound AND/OR intervals, sign errors, absolute-value traps, interval notation.
+
+## Exact Fields & Tight Text Budgets
+```js
+{
+  skeleton: 'bugAndStrip',
+  standard: 'HSA-REI.B.3',                      // REQUIRED CA code from press/ca-graph/INDEX.md
+  // standardGuess: true,                       // ONLY if flagging a non-match best guess
+  tag: 'SPOT THE BUG · Inequalities',           // <= 26 chars
+  title: 'Solving & Graphing Inequalities',     // <= 44 chars
+  subtitle: 'Catch the two classic sign traps, then read rays and compound intervals.', // <= 88 chars
+  bugsHeading: '1. Spot the Bug: Two Classic Traps',
+  bugs: [                                       // exactly 2 cards
+    {
+      badge: 'Bug A · Forgotten Flip',
+      title: 'Dividing by a Negative Number',   // <= 30 chars
+      color: 'coral',
+      body: 'Wrong: -3x <= 12 -> x <= -4. Test x = -5: -3(-5) = +15, which is NOT <= 12. Multiplying or dividing by a negative mirrors the number line, so flip the sign.', // <= 5 lines (~205 chars)
+      fix: 'Fix: Flip <= to >=  ->  x >= -4',   // <= 36 chars
+      fixColor: 'sky'
+    }
+    // ...1 more bug card
+  ],
+  visual: {
+    color: 'sky',
+    heading: '2. Compound AND: Keep Only the Overlap',
+    intro: 'A number belongs to the AND solution only when it lands inside BOTH shaded rays.', // <= 2 lines (~145 chars)
+    draw(m, r) {
+      Alg.ineqLine(m, r, {
+        min: -6, max: 6, step: 1,
+        rows: [
+          { label: 'x > -2',  color: 'sky',   rays: [{ at: -2, dir: 'right', open: true, color: 'sky' }] },
+          { label: 'x <= 3',  color: 'coral', rays: [{ at: 3,  dir: 'left',  open: false, color: 'coral' }] },
+          { label: 'Overlap', color: 'blue',  intervals: [{ from: -2, to: 3, openFrom: true, openTo: false, color: 'blue', label: '-2 < x <= 3' }] }
+        ]
+      });
+    }
+  },
+  strip: {
+    heading: '3. Endpoint Decoder: Open Circle vs. Solid Dot',
+    body: 'Strict signs (<, >) exclude the boundary with an open circle. Inclusive signs (<=, >=) include it with a solid dot.', // <= 2 lines (~150 chars)
+    draw(m, r) {
+      Alg.ineqLine(m, r, {
+        min: -4, max: 6, step: 1,
+        intervals: [{ from: -2, to: 4, openFrom: true, openTo: false, color: 'coral', label: 'open at -2 (<)   |   solid at 4 (<=)' }]
+      });
+    }
+  }
+}
+```
+[source: press/spells/side-by-side.md — verbatim from Judy's kit]
+
+# Magic Word: `SIDE BY SIDE` (`skeleton: 'sidePlotContrast'`)
+
+**Mind's-eye shape:** Step-by-step walkthrough beside **one wide graph** (`450×336`) on top, and **2 contrasting cards** underneath (`316×185` each — graphs or an `Alg.areaBox`).
+**Great for:** Vertex form & quadratics, systems of equations (including real-world comparisons like two pricing plans), 2-variable shaded inequalities, factoring vs. graph roots.
+
+## Exact Fields & Tight Text Budgets
+```js
+{
+  skeleton: 'sidePlotContrast',
+  standard: 'HSF-IF.C.8.a',                     // REQUIRED CA code from press/ca-graph/INDEX.md
+  // standardGuess: true,                       // ONLY if flagging a non-match best guess
+  tag: 'SIDE BY SIDE · Quadratics',             // <= 26 chars
+  title: 'Vertex Form & Area-Box Factoring',    // <= 44 chars
+  subtitle: 'Read the turning point straight off vertex form, then connect roots to factors.', // <= 88 chars
+  hero: {
+    color: 'sky',
+    heading: '1. Read Every Key Feature From the Equation',
+    steps: [                                    // 8 to 12 short lines (<= 34 chars each!)
+      'Equation: y = (x - 2)^2 - 4',
+      '',
+      '1. Vertex (h, k):',
+      '   Flip the sign inside -> (2, -4).',
+      '',
+      '2. Axis of Symmetry:',
+      '   Vertical mirror at x = 2.',
+      '',
+      '3. Direction (a = +1):',
+      '   Positive a opens upward.'
+    ],
+    draw(m, r) {
+      Alg.plot(m, r, {
+        x: [-2, 6], y: [-5, 5],
+        vlines: [{ x: 2, color: 'coral', label: 'Axis: x = 2' }],
+        curves: [{ fn: x => (x - 2) ** 2 - 4, color: 'blue', label: 'y = (x - 2)^2 - 4', labelAt: 4.5 }],
+        points: [{ x: 2, y: -4, color: 'coral', label: 'Vertex (2, -4)', pos: 'bottom' }]
+      });
+    }
+  },
+  contrastHeading: '2. Compare Two Moves Side by Side',
+  contrasts: [                                  // exactly 2 cards
+    {
+      title: 'A. Negative a Flips to a Maximum',
+      color: 'coral',
+      body: 'When a < 0, the parabola flips upside down so the vertex becomes a maximum.', // <= 3 lines (~120 chars)
+      draw(m, r) {
+        Alg.plot(m, r, {
+          x: [-3, 3], y: [-4, 4],
+          curves: [{ fn: x => -(x ** 2) + 3, color: 'coral', label: 'y = -x^2 + 3', labelAt: 1.7 }],
+          points: [{ x: 0, y: 3, color: 'coral', label: 'Max (0, 3)', pos: 'tl' }]
+        });
+      },
+      takeaway: 'a < 0 opens down (maximum)'    // <= 34 chars
+    }
+    // ...1 more contrast card (can also draw Alg.areaBox(m, r, {...})!)
+  ]
+}
+```
+[source: press/ca-graph/INDEX.md — verbatim from Judy's kit]
+
+# California Algebra 1 Knowledge Graph (Offline Index)
+
+Source: **Learning Commons Knowledge Graph** (CC BY 4.0: California CDE Mathematics Standards, ANet learning components, SAP Coherence Map progressions, and curated Eedi student misconceptions).
+
+## Mandatory Standard Protocol (Every Sheet)
+1. **Infer first:** Read the teacher's prompt (even if they never say a code) and match it to the best California standard below.
+2. **Read 1 unit file only:** Open only the matching unit file (`linear.md`, `inequalities-systems.md`, `quadratics.md`, or `exponentials-functions.md`) to grab exact wording, SAP prerequisites, and curated Eedi student bugs.
+3. **Stamp `standard` (REQUIRED):** Put `standard: 'CODE'` in your page spec (e.g. `standard: 'HSA-REI.B.3'`). The press stamps it onto the header and audits that it is a verified CA code.
+4. **No direct match? FLAG IT, then GUESS:** If the teacher's prompt does **not** directly match any standard below (different grade like 6th-grade ratios, different course like Geometry/Calculus, or vague/off-map):
+   - Set `standard: '<CLOSEST-CA-CODE>'` AND `standardGuess: true` in your page spec.
+   - The press automatically stamps `GUESS · CA <CODE>` on the sheet so the mismatch is unmistakable.
+   - In your reply, **flag explicitly** that the topic isn't a direct CA Algebra 1 standard, name your **best-guess CA Algebra 1 bridge**, and explain in one line why you picked it.
+5. **Prerequisite rescue:** If a teacher says students are struggling with a standard, follow its `Builds from` links in the unit file (including the 7th/8th bridge standards `7.EE.B.4`, `8.EE.B.6`, `8.EE.C.8`) to target the missing foundation.
+
+## Unit 1 · Linear Functions, Slope & Rate of Change (`linear.md`)
+| CA Code | Plain Topic | Best Magic Word |
+|---|---|---|
+| `HSF-IF.C.7.a` | Graph linear & quadratic functions (intercepts, max/min) | `FOUR CASES` |
+| `8.EE.B.6` | Prereq: Slope triangles, y = mx and y = mx + b | `FOUR CASES` |
+| `HSA-CED.A.2` | Create & graph 2-variable equations on labeled axes | `SIDE BY SIDE` |
+| `HSA-REI.D.10` | Graph of an equation is the set of all its solutions | `SIDE BY SIDE` |
+| `HSF-IF.A.1` | Functions: domain, range, one output per input | `SPOT THE BUG` |
+| `HSF-IF.A.2` | Evaluate & interpret function notation f(x) | `SPOT THE BUG` |
+| `HSF-IF.B.4` | Interpret key features of graphs & tables in context | `FOUR CASES` |
+| `HSF-IF.B.6` | Average rate of change over an interval | `SIDE BY SIDE` |
+| `HSF-LE.A.1.b` | Recognize constant rate of change per unit interval | `FOUR CASES` |
+| `HSF-LE.A.2` | Construct linear or exponential function from graph/table | `SIDE BY SIDE` |
+| `HSF-LE.B.5` | Interpret slope & y-intercept parameters in context | `SPOT THE BUG` |
+| `HSS-ID.C.7` | Interpret slope & intercept of a linear data model | `SIDE BY SIDE` |
+
+## Unit 2 · Equations, Inequalities & Systems (`inequalities-systems.md`)
+| CA Code | Plain Topic | Best Magic Word |
+|---|---|---|
+| `HSA-REI.B.3` | Solve 1-variable linear equations & inequalities (sign flip) | `SPOT THE BUG` |
+| `HSA-REI.D.12` | Graph 2-variable linear inequalities & shaded systems | `SIDE BY SIDE` |
+| `HSA-REI.C.6` | Solve systems of linear equations (0, 1, or ∞ solutions) | `FOUR CASES` |
+| `HSA-REI.D.11` | Intersection x-values of y = f(x) and y = g(x) are solutions | `SIDE BY SIDE` |
+| `HSA-CED.A.1` | Create 1-variable equations & inequalities from context | `SPOT THE BUG` |
+| `HSA-CED.A.3` | Represent & interpret constraints (viable vs non-viable) | `SIDE BY SIDE` |
+| `7.EE.B.4` | Prereq: Simple 1-variable word-problem inequalities | `SPOT THE BUG` |
+| `8.EE.C.8` | Prereq: Pairs of simultaneous linear equations | `FOUR CASES` |
+
+## Unit 3 · Polynomials, Area-Box Factoring & Quadratics (`quadratics.md`)
+| CA Code | Plain Topic | Best Magic Word |
+|---|---|---|
+| `HSA-SSE.B.3.a` | Factor quadratics to reveal zeros (area box <-> roots) | `SIDE BY SIDE` |
+| `HSA-SSE.B.3.b` | Complete the square to reveal vertex (max/min) | `SIDE BY SIDE` |
+| `HSF-IF.C.8.a` | Connect factoring & vertex form to zeros, extrema, symmetry | `SIDE BY SIDE` |
+| `HSF-BF.B.3` | Graph transformations: f(x)+k, k·f(x), f(x+k), reflections | `FOUR CASES` |
+| `HSA-REI.B.4.b` | Solve quadratics (roots, factoring, completing square, formula) | `SPOT THE BUG` |
+| `HSA-APR.A.1` | Add, subtract, and multiply polynomials (area box / (x+a)^2) | `SIDE BY SIDE` |
+| `HSA-SSE.A.2` | Use structure to rewrite expressions (difference of squares, GCF) | `SPOT THE BUG` |
+
+## Unit 4 · Exponentials, Absolute Value & Comparing Families (`exponentials-functions.md`)
+| CA Code | Plain Topic | Best Magic Word |
+|---|---|---|
+| `HSF-IF.C.7.e` | Graph exponential functions: intercepts, asymptotes, end behavior | `FOUR CASES` |
+| `HSF-IF.C.8.b` | Interpret exponential growth vs decay percent rates | `FOUR CASES` |
+| `HSF-LE.A.1.c` | Constant percent growth/decay per unit interval | `SIDE BY SIDE` |
+| `HSF-LE.A.3` | Exponential growth eventually beats linear & quadratic | `SIDE BY SIDE` |
+| `HSA-SSE.B.3.c` | Rewrite exponential expressions using exponent properties | `SPOT THE BUG` |
+| `HSF-IF.C.7.b` | Graph absolute value, piecewise, step & square-root functions | `FOUR CASES` |
+| `HSF-IF.C.9` | Compare two functions across graphs, tables & equations | `SIDE BY SIDE` |
+[source: press/ca-graph/linear.md — verbatim from Judy's kit]
+
+# Unit 1 · Linear Functions, Slope & Rate of Change
+
+_Offline slice of the Learning Commons Knowledge Graph (CC BY 4.0: CA CDE Standards, ANet, SAP Coherence Map, curated Eedi misconceptions)._
+
+## `HSF-IF.C.7.a` · Graph linear & quadratic functions (intercepts, max/min)
+- **Recommended spell:** `FOUR CASES`
+- **CA wording:** Graph linear and quadratic functions and show intercepts, maxima, and minima.
+- **Granular skills (ANet):** Graph linear functions from mathematical contexts, showing intercepts | Graph quadratic functions from mathematical contexts, showing intercepts and extrema | Graph quadratic functions from real-world contexts, showing intercepts and extrema | Graph linear functions from real-world contexts, showing intercepts
+- **Builds from (SAP prereqs):** `HSF-IF.A.1`
+- **Leads to (SAP):** `HSF-BF.B.3`
+- **Verified student bugs (Eedi):**
+  - Believes that in y=mx+c, m is the y-intercept
+  - Confuses a function with an equation
+
+## `8.EE.B.6` · Prereq: Slope triangles, y = mx and y = mx + b
+- **Recommended spell:** `FOUR CASES`
+- **CA wording:** Use similar triangles to explain why the slope m is the same between any two distinct points on a non-vertical line in the coordinate plane; derive the equation y = mx for a line through the origin and the equation y = mx + b for a line intercepting the vertical axis at b.
+- **Granular skills (ANet):** Write the equation y = mx + b for a line graphed not through the origin | Use similar triangles to explain why the slope of a line graphed on the coordinate plane is consistent | Write the equation y = mx for a line graphed through the origin
+- **Builds from (SAP prereqs):** `7.G.A.1`, `7.RP.A.2`, `8.G.A.5`
+- **Leads to (SAP):** `HSA-REI.D.10`, `8.F.A.2`, `8.F.A.3`, `HSG-GPE.B.5`, `8.EE.C.8`
+- **Verified student bugs (Eedi):**
+  - Believes a downward line has a positive gradient
+  - Believes gradient = change in x/change in y
+  - Believes an upward line has a negative gradient
+  - Thinks the scale factor is the gradient when using similar triangles
+
+## `HSA-CED.A.2` · Create & graph 2-variable equations on labeled axes
+- **Recommended spell:** `SIDE BY SIDE`
+- **CA wording:** Create equations in two or more variables to represent relationships between quantities; graph equations on coordinate axes with labels and scales.
+- **Granular skills (ANet):** Graph linear equations in two variables on a coordinate plane and label the axes and scales | Create absolute value equations in two variables to represent relationships between quantities | Graph polynomial equations in two variables on a coordinate plane and label the axes and scales | Create linear equations in two variables to represent relationships between quantities
+- **Builds from (SAP prereqs):** `HSA-SSE.A.1`, `HSA-REI.D.10`, `8.F.B.4`, `8.EE.C.8`
+- **Verified student bugs (Eedi):**
+  - Does not recognise time as a variable from a worded scenario
+  - Does not understand that a line graph shows a relationship between 2 variables
+  - Confuses the dependent and independent variables on the axes of a line graph
+  - Believes that vertical lines have equations of the form y = constant and horizontal lines have equations of the form x = constant
+
+## `HSA-REI.D.10` · Graph of an equation is the set of all its solutions
+- **Recommended spell:** `SIDE BY SIDE`
+- **CA wording:** Understand that the graph of an equation in two variables is the set of all its solutions plotted in the coordinate plane, often forming a curve (which could be a line).
+- **Granular skills (ANet):** Recognize that all solutions to an equation in two variables are contained on the graph of that equation
+- **Builds from (SAP prereqs):** `6.EE.B.5`, `8.EE.B.5`, `8.EE.B.6`, `8.EE.C.8`
+- **Leads to (SAP):** `HSG-GPE.A.1`, `HSA-REI.D.11`, `HSA-REI.D.12`, `HSA-CED.A.2`, `HSG-GPE.A.2`, `HSG-GPE.A.3`
+- **Verified student bugs (Eedi):**
+  - Believes an upward line has a negative gradient
+  - Assumes that a graph always starts at the origin
+  - Believes that the intersection of two lines on a graph does not imply equal values for the variables
+
+## `HSF-IF.A.1` · Functions: domain, range, one output per input
+- **Recommended spell:** `SPOT THE BUG`
+- **CA wording:** Understand that a function from one set (called the domain) to another set (called the range) assigns to each element of the domain exactly one element of the range. If f is a function and x is an element of its domain, then f(x) denotes the output of f corresponding to the input x. The graph of f is the graph of the equation y = f(x).
+- **Granular skills (ANet):** Use the definition of a function to determine whether a relationship represented algebraically is a function | Use the definition of a function to determine whether a relationship represented algebraically is an exponential function | Use the definition of a function to determine whether a relationship represented in a table is an exponential function | Use the definition of a function to determine whether a verbal description of a relationship represents a function
+- **Builds from (SAP prereqs):** `8.F.A.1`
+- **Leads to (SAP):** `HSF-IF.A.2`, `HSF-TF.A.2`, `HSG-CO.A.2`, `HSF-BF.B.4`, `HSF-IF.B.4`, `HSF-IF.B.5`
+- **Verified student bugs (Eedi):**
+  - When working out the input of a function machine, thinks you apply the inverse operations to the output, but in the same order as if you would apply to the input
+
+## `HSF-IF.A.2` · Evaluate & interpret function notation f(x)
+- **Recommended spell:** `SPOT THE BUG`
+- **CA wording:** Use function notation, evaluate functions for inputs in their domains, and interpret statements that use function notation in terms of a context.
+- **Granular skills (ANet):** Evaluate linear functions for inputs in their domain, including when expressed in function notation | Evaluate quadratic functions for inputs in their domain, including when expressed in function notation | Evaluate exponential functions for inputs in their domain, including when expressed in function notation | Interpret statements that use quadratic function notation in terms of the context in which they are used
+- **Builds from (SAP prereqs):** `HSF-IF.A.1`
+- **Leads to (SAP):** `HSG-CO.A.2`, `HSF-BF.B.3`, `HSF-IF.A.3`
+
+## `HSF-IF.B.4` · Interpret key features of graphs & tables in context
+- **Recommended spell:** `FOUR CASES`
+- **CA wording:** For a function that models a relationship between two quantities, interpret key features of graphs and tables in terms of the quantities, and sketch graphs showing key features given a verbal description of the relationship.
+- **Granular skills (ANet):** Interpret key features of graphs and tables that represent a function that models a real world relationship between two quantities | Given the key features of a function, sketch the graph | Given the key features of a quadratic function, sketch the graph | Given the key features of a linear function, sketch the graph
+- **Builds from (SAP prereqs):** `HSF-IF.A.1`, `8.F.B.5`
+- **Leads to (SAP):** `HSF-TF.B.6`
+- **Verified student bugs (Eedi):**
+  - Confuses additive and multiplicative relationships
+  - Assumes they only need to check one pair of values to find the relationship between x and y
+
+## `HSF-IF.B.6` · Average rate of change over an interval
+- **Recommended spell:** `SIDE BY SIDE`
+- **CA wording:** Calculate and interpret the average rate of change of a function (presented symbolically or as a table) over a specified interval. Estimate the rate of change from a graph.
+- **Granular skills (ANet):** Interpret, in context, the average rate of change of a function over a specified interval | Calculate the average rate of change over a specified interval of a function presented symbolically or in a table | Estimate the average rate of change over a specified interval of a function from the function’s graph
+- **Builds from (SAP prereqs):** `8.F.B.4`
+- **Verified student bugs (Eedi):**
+  - Believes the initial fixed value represents the rate of change in a linear relationship
+  - Believes that constants and coefficients can be used interchangeably when representing relationships in mathematical models
+  - Assumes that values in a table are consecutive
+  - Assumes that the relationship of two variables is always directly proportional
+  - Assumes that all rate problems have an initial value of 0
+
+## `HSF-LE.A.1.b` · Recognize constant rate of change per unit interval
+- **Recommended spell:** `FOUR CASES`
+- **CA wording:** Recognize situations in which one quantity changes at a constant rate per unit interval relative to another.
+- **Granular skills (ANet):** Describe situations where one quantity changes at a constant rate per unit interval as compared to another
+
+## `HSF-LE.A.2` · Construct linear or exponential function from graph/table
+- **Recommended spell:** `SIDE BY SIDE`
+- **CA wording:** Construct linear and exponential functions, including arithmetic and geometric sequences, given a graph, a description of a relationship, or two input-output pairs (include reading these from a table).
+- **Granular skills (ANet):** Construct a linear function for a real-world context given a graph of the relationship | Construct a linear function for a real-world context that can be modeled with a horizontal line | Construct a linear function for a real-world context given the slope of the line and a point | Construct a linear function for a mathematical context given an arithmetic sequence, a graph, a description of a relationship, or two input-output pairs (include reading these from a table)
+- **Builds from (SAP prereqs):** `HSF-LE.A.1`, `8.F.B.4`
+- **Verified student bugs (Eedi):**
+  - Misunderstands the definition of a function
+  - Believes a function can have more than one output for the same input
+  - Believes that a relation is not a function if the output values are negative
+  - Believes a function cannot have the same output for each unique input
+
+## `HSF-LE.B.5` · Interpret slope & y-intercept parameters in context
+- **Recommended spell:** `SPOT THE BUG`
+- **CA wording:** Interpret the parameters in a linear or exponential function in terms of a context.
+- **Granular skills (ANet):** Interpret the parameters in a exponential function in terms of a context | Interpret the parameters in a linear function in terms of a context
+- **Builds from (SAP prereqs):** `HSA-SSE.A.1`, `8.F.B.4`
+- **Verified student bugs (Eedi):**
+  - Confuses a constant with a variable
+  - Believes the y-intercept represents the rate of change
+  - Thinks the coefficient is the variable when creating a formula from a worded problem
+  - Believes that constants and coefficients can be used interchangeably when representing relationships in mathematical models
+
+## `HSS-ID.C.7` · Interpret slope & intercept of a linear data model
+- **Recommended spell:** `SIDE BY SIDE`
+- **CA wording:** Interpret the slope (rate of change) and the intercept (constant term) of a linear model in the context of the data.
+- **Granular skills (ANet):** Interpret the slope of a linear regression model in the context of the data | Interpret the intercept of a linear regression model in the context of the data
+- **Builds from (SAP prereqs):** `8.SP.A.3`, `8.F.B.4`
+- **Verified student bugs (Eedi):**
+  - Believes a less steep gradient corresponds to a faster speed
+  - Thinks line length determines gradient
+[source: press/ca-graph/inequalities-systems.md — verbatim from Judy's kit]
+
+# Unit 2 · Equations, Inequalities & Systems
+
+_Offline slice of the Learning Commons Knowledge Graph (CC BY 4.0: CA CDE Standards, ANet, SAP Coherence Map, curated Eedi misconceptions)._
+
+## `HSA-REI.B.3` · Solve 1-variable linear equations & inequalities (sign flip)
+- **Recommended spell:** `SPOT THE BUG`
+- **CA wording:** Solve linear equations and inequalities in one variable, including equations with coefficients represented by letters.
+- **Granular skills (ANet):** Solve linear equations in one variable, including equations with coefficients represented by letters | Solve linear inequalities in one variable
+- **Builds from (SAP prereqs):** `HSA-REI.A.1`, `8.EE.C.7`
+- **Leads to (SAP):** `HSA-CED.A.1`, `HSA-CED.A.4`, `HSF-BF.B.4`
+- **Verified student bugs (Eedi):**
+  - When using inequality notation, thinks "greater than/less than or equal to" symbols are instead the "greater than/less than" symbols and vice versa
+  - Believes the sides of an inequality can be switched without changing the direction of the sign
+  - Believes a negative sign in front of a bracket can be ignored
+  - Believes that the symbols '>' and '<' represent inclusive not strict inequalities
+
+## `HSA-REI.D.12` · Graph 2-variable linear inequalities & shaded systems
+- **Recommended spell:** `SIDE BY SIDE`
+- **CA wording:** Graph the solutions to a linear inequality in two variables as a half-plane (excluding the boundary in the case of a strict inequality), and graph the solution set to a system of linear inequalities in two variables as the intersection of the corresponding half-planes.
+- **Granular skills (ANet):** Graph the solution set to a system of linear inequalities in two variables as the intersection of their corresponding half-planes | Graph the solutions to a linear inequality in two variables as a half-plane, excluding the boundary for non-inclusive inequalities
+- **Builds from (SAP prereqs):** `HSA-REI.D.10`, `7.EE.B.4`, `HSA-REI.C.6`, `8.EE.C.8`
+- **Leads to (SAP):** `HSA-CED.A.3`
+- **Verified student bugs (Eedi):**
+  - When using inequality notation, thinks "greater than/less than or equal to" symbols are instead the "greater than/less than" symbols and vice versa
+  - Believes that the symbols '>' and '<' represent inclusive not strict inequalities
+
+## `HSA-REI.C.6` · Solve systems of linear equations (0, 1, or ∞ solutions)
+- **Recommended spell:** `FOUR CASES`
+- **CA wording:** Solve systems of linear equations exactly and approximately (e.g., with graphs), focusing on pairs of linear equations in two variables.
+- **Granular skills (ANet):** Solve systems of linear equations in mathematical problems algebraically | Use a graph to find or approximate the solution to a system of linear equations in mathematical contexts | Use a graph to find or approximate the solution to a system of linear equations in real-world contexts | Solve systems of linear equations in real-world problems algebraically
+- **Builds from (SAP prereqs):** `HSA-REI.D.10`, `HSA-REI.C.5`, `8.EE.C.8`
+- **Leads to (SAP):** `HSA-REI.D.12`, `HSA-CED.A.3`, `HSA-REI.C.7`
+- **Verified student bugs (Eedi):**
+  - Believes that the equations of parallel lines have one solution
+  - Assumes all pairs of linear equations intersect at one point
+  - Believes all linear simultaneous equations have two solutions
+  - Believes identical lines have only one intersection point
+  - Believes equivalent simultaneous equations have no solutions
+
+## `HSA-REI.D.11` · Intersection x-values of y = f(x) and y = g(x) are solutions
+- **Recommended spell:** `SIDE BY SIDE`
+- **CA wording:** Explain why the x-coordinates of the points where the graphs of the equations y = f(x) and y = g(x) intersect are the solutions of the equation f(x) = g(x); find the solutions approximately, e.g., using technology to graph the functions, make tables of values, or find successive approximations. Include cases where f(x) and/or g(x) are linear, polynomial, rational, absolute value, exponential, and logarithmic functions.
+- **Granular skills (ANet):** Recognize that the x-coordinates of the points where the graphs of the equations y = f(x) and y = g(x) intersect are the solutions of the equation f(x) = g(x) (limited to linear and/or exponential functions) | Find approximate solutions to the equation f(x) = g(x) by using technology to graph the functions, make a table of values, or find successive approximations (limited to linear and/or exponential functions) | Find approximate solutions to the equation f(x) = g(x) by using technology to graph the functions, make a table of values, or find successive approximations | Interpret the solution(s) to the equation f(x) = g(x) in context
+- **Builds from (SAP prereqs):** `HSA-REI.D.10`
+- **Verified student bugs (Eedi):**
+  - Believes balancing an equation means matching individual numbers/terms on each side
+
+## `HSA-CED.A.1` · Create 1-variable equations & inequalities from context
+- **Recommended spell:** `SPOT THE BUG`
+- **CA wording:** Create equations and inequalities in one variable and use them to solve problems. Include equations arising from linear and quadratic functions, and simple rational and exponential functions.
+- **Granular skills (ANet):** Create rational equations in one variable in a contextual situation | Create linear inequalities in one variable in a contextual situation | Solve problems leading to a square root equation in one variable in a contextual situation | Solve problems leading to a radical equation in one variable in a contextual situation
+- **Builds from (SAP prereqs):** `HSA-SSE.A.1`, `8.EE.A.2`, `HSA-REI.B.3`, `7.EE.B.4`, `HSF-LE.A.4`, `HSA-REI.B.4.b`
+- **Verified student bugs (Eedi):**
+  - Believes that terms can be combined regardless of their variables or indices, including constants
+  - Thinks that to find the input of a function machine, one should apply the operations given directly, rather than using the inverse operations
+  - Thinks that the original operation should be used instead of applying its inverse to solve an equation
+
+## `HSA-CED.A.3` · Represent & interpret constraints (viable vs non-viable)
+- **Recommended spell:** `SIDE BY SIDE`
+- **CA wording:** Represent constraints by equations or inequalities, and by systems of equations and/or inequalities, and interpret solutions as viable or nonviable options in a modeling context. *For example, represent inequalities describing nutritional and cost constraints on combinations of different foods.*
+- **Granular skills (ANet):** Represent constraints in a real-world context as a system of linear equations | Create an equation in a real-world context, including representing constraints in the context | Create an inequality in a real-world context, including representing constraints in the context | Use an equation, inequality, or system to solve a real-world problem and interpret whether the solution or solution set is viable in context
+- **Builds from (SAP prereqs):** `HSA-SSE.A.1`, `HSA-REI.D.12`, `HSA-REI.C.6`, `8.EE.C.8`
+- **Verified student bugs (Eedi):**
+  - Confuses greater than and less than symbols
+  - Confuses inequality symbols with equality
+
+## `7.EE.B.4` · Prereq: Simple 1-variable word-problem inequalities
+- **Recommended spell:** `SPOT THE BUG`
+- **CA wording:** Use variables to represent quantities in a real-world or mathematical problem, and construct simple equations and inequalities to solve problems by reasoning about the quantities.
+- **Granular skills (ANet):** Use variables to represent quantities in real-world problems | Use variables to represent quantities in mathematical problems | Construct simple inequalities to solve problems | Construct simple equations to solve problems
+- **Leads to (SAP):** `HSA-CED.A.1`, `HSA-REI.D.12`
+- **Verified student bugs (Eedi):**
+  - Thinks the inverse of multiplication is subtraction
+
+## `8.EE.C.8` · Prereq: Pairs of simultaneous linear equations
+- **Recommended spell:** `FOUR CASES`
+- **CA wording:** Analyze and solve pairs of simultaneous linear equations.
+- **Granular skills (ANet):** Analyze and solve pairs of simultaneous linear equations
+- **Builds from (SAP prereqs):** `6.EE.B.5`, `8.EE.B.6`, `7.EE.B.4.a`
+- **Leads to (SAP):** `HSA-REI.D.10`, `HSA-REI.D.12`, `HSA-CED.A.2`, `HSA-CED.A.3`, `HSA-REI.C.5`, `HSG-GPE.B.5`
+- **Verified student bugs (Eedi):**
+  - Believes that the equations of parallel lines have one solution
+  - Assumes all pairs of linear equations intersect at one point
+  - Believes all linear simultaneous equations have two solutions
+  - Believes identical lines have only one intersection point
+  - Believes equivalent simultaneous equations have no solutions
+[source: press/ca-graph/quadratics.md — verbatim from Judy's kit]
+
+# Unit 3 · Polynomials, Area-Box Factoring & Quadratics
+
+_Offline slice of the Learning Commons Knowledge Graph (CC BY 4.0: CA CDE Standards, ANet, SAP Coherence Map, curated Eedi misconceptions)._
+
+## `HSA-SSE.B.3.a` · Factor quadratics to reveal zeros (area box <-> roots)
+- **Recommended spell:** `SIDE BY SIDE`
+- **CA wording:** Factor a quadratic expression to reveal the zeros of the function it defines.
+- **Granular skills (ANet):** Identify the zeros of a function defined by a quadratic expression through factoring | Factor a quadratic expression with real factors in order to reveal the zeros of the function it defines
+- **Builds from (SAP prereqs):** `7.EE.A.1`, `7.EE.A.2`, `HSA-REI.B.4.b`
+- **Leads to (SAP):** `HSA-APR.B.2`
+- **Verified student bugs (Eedi):**
+  - Believes a "common factor" of a number of terms is anything that is a factor of one of those terms
+  - Believes factors of algebraic terms/expressions will only be letters
+
+## `HSA-SSE.B.3.b` · Complete the square to reveal vertex (max/min)
+- **Recommended spell:** `SIDE BY SIDE`
+- **CA wording:** Complete the square in a quadratic expression to reveal the maximum or minimum value of the function it defines.
+- **Granular skills (ANet):** Complete the square in a quadratic expression to find the extrema of the function it defines | Identify the vertex as the minimum or maximum value of a function defined by a quadratic expression
+- **Builds from (SAP prereqs):** `7.EE.A.1`, `7.EE.A.2`
+- **Verified student bugs (Eedi):**
+  - When completing the square, believes the constant in the bracket is the square root of the coefficient of x
+  - When completing the square in the form (x - a)^2 + b, believes b = -a^2 regardless of the original constant
+  - When completing the square in the form (x - a)^2 + b, believes b = the original constant
+  - When completing the square, believes the constant in the bracket is the coefficient of x
+
+## `HSF-IF.C.8.a` · Connect factoring & vertex form to zeros, extrema, symmetry
+- **Recommended spell:** `SIDE BY SIDE`
+- **CA wording:** Use the process of factoring and completing the square in a quadratic function to show zeros, extreme values, and symmetry of the graph, and interpret these in terms of a context.
+- **Granular skills (ANet):** Interpret features of a quadratic function in terms of a context | Factor or complete the square in a quadratic function to show zeroes and interpret these in the context of the function | Complete the square in a quadratic function with a leading coefficient of 1 to show zeroes and interpret these in the context of the function | Factor or complete the square in a quadratic function to find extrema and interpret these in the context of the function
+- **Builds from (SAP prereqs):** `7.EE.A.1`
+
+## `HSF-BF.B.3` · Graph transformations: f(x)+k, k·f(x), f(x+k), reflections
+- **Recommended spell:** `FOUR CASES`
+- **CA wording:** Identify the effect on the graph of replacing f(x) by f(x) + k, k f(x), f(kx), and f(x + k) for specific values of k (both positive and negative); find the value of k given the graphs. Experiment with cases and illustrate an explanation of the effects on the graph using technology. Include recognizing even and odd functions from their graphs and algebraic expressions for them.
+- **Granular skills (ANet):** Identify the effect on the graph of an absolute value function when replacing f(x) with f(x) + k | Identify the effect on the graph of an exponential function when replacing f(x) with kf(x) | Identify the effect on the graph of a cubic function when replacing f(x) with f(x + k) | Identify the effect on the graph of a function when replacing f(x) with f(x) + k
+- **Builds from (SAP prereqs):** `HSF-IF.A.2`, `HSF-IF.C.7.a`, `HSF-IF.C.7.b`, `HSF-IF.C.7.c`, `HSF-IF.C.7.d`, `HSF-IF.C.7.e`
+- **Leads to (SAP):** `HSF-TF.B.5`
+- **Verified student bugs (Eedi):**
+  - Confuses a function with an equation
+
+## `HSA-REI.B.4.b` · Solve quadratics (roots, factoring, completing square, formula)
+- **Recommended spell:** `SPOT THE BUG`
+- **CA wording:** Solve quadratic equations by inspection (e.g., for $x^{2} = 49$), taking square roots, completing the square, the quadratic formula and factoring, as appropriate to the initial form of the equation. Recognize when the quadratic formula gives complex solutions and write them as a ± bi for real numbers a and b.
+- **Granular skills (ANet):** Identify when a quadratic equation is best solved through completing the square and complete the square to solve the equation | Select a solution method appropriate to the context and solve a quadratic equation | Recognize when the quadratic formula generates non-real solutions and write them in the form a ± bi, where a and b are real numbers | Identify when a quadratic equation is best solved through using the quadratic formula and use the quadratic formula to solve the equation, including quadratic equations with non-real solutions
+- **Builds from (SAP prereqs):** `HSA-REI.A.1`, `8.EE.A.2`, `HSA-REI.B.4.a`
+- **Leads to (SAP):** `HSA-CED.A.1`, `HSA-REI.C.7`, `HSN-CN.C.9`, `HSA-SSE.B.3.a`
+- **Verified student bugs (Eedi):**
+  - Believes we can only take the square root of a perfect square
+  - Believes you can subtract from inside brackets without expanding when solving an equation
+  - Believes 0 is not a real solution to an equation
+  - Only considers the positive solution when calculating a square root
+
+## `HSA-APR.A.1` · Add, subtract, and multiply polynomials (area box / (x+a)^2)
+- **Recommended spell:** `SIDE BY SIDE`
+- **CA wording:** Understand that polynomials form a system analogous to the integers, namely, they are closed under the operations of addition, subtraction, and multiplication; add, subtract, and multiply polynomials.
+- **Granular skills (ANet):** Add polynomials with two variables | Subtract polynomials up to degree two | Multiply polynomials of degree one | Multiply polynomials
+- **Builds from (SAP prereqs):** `7.EE.A.1`, `8.EE.A.1`
+- **Leads to (SAP):** `HSA-SSE.B.4`, `HSA-APR.D.7`
+
+## `HSA-SSE.A.2` · Use structure to rewrite expressions (difference of squares, GCF)
+- **Recommended spell:** `SPOT THE BUG`
+- **CA wording:** Use the structure of an expression to identify ways to rewrite it. *For example, see $x_{4}  -  y_{4}$ as $(x^{2})^{2}  -  (y^{2})^{2}$, thus recognizing it as a difference of squares that can be factored as $(x^{2}  -  y^{2})(x^{2} + y^{2})$.*
+- **Granular skills (ANet):** Use a combination of factoring techniques to factor an expression (does not include factoring by grouping) | Simplify expressions including combining like terms, using the distributive property, and other operations with polynomials | Factor a trinomial of the form ax^2 + bx + c, with a leading coefficient of 1 | Factor a difference of squares
+- **Builds from (SAP prereqs):** `7.EE.A.1`
+- **Leads to (SAP):** `HSA-APR.C.4`, `HSA-SSE.B.4`, `HSA-APR.C.5`, `HSA-APR.D.6`, `HSA-APR.D.7`, `HSN-CN.C.8`
+- **Verified student bugs (Eedi):**
+  - Believes a "common factor" of a number of terms is anything that is a factor of one of those terms
+  - Believes factors of algebraic terms/expressions will only be letters
+  - Believes factors add to give a number
+  - Believes factors of algebraic terms/expressions will only be numbers
+[source: press/ca-graph/exponentials-functions.md — verbatim from Judy's kit]
+
+# Unit 4 · Exponentials, Absolute Value & Comparing Families
+
+_Offline slice of the Learning Commons Knowledge Graph (CC BY 4.0: CA CDE Standards, ANet, SAP Coherence Map, curated Eedi misconceptions)._
+
+## `HSF-IF.C.7.e` · Graph exponential functions: intercepts, asymptotes, end behavior
+- **Recommended spell:** `FOUR CASES`
+- **CA wording:** Graph exponential and logarithmic functions, showing intercepts and end behavior, and trigonometric functions, showing period, midline, and amplitude.
+- **Granular skills (ANet):** Graph trigonometric functions, showing period, midline, and amplitude | Graph exponential functions, showing intercepts and end behavior, including asymptotes as appropriate, in real-world contexts, limited to situations that do not require a constant term | Graph exponential functions, showing intercepts and end behavior, including asymptotes as appropriate, in real-world contexts | Graph exponential functions, showing intercepts and end behavior, including asymptotes as appropriate, in mathematical contexts, limited to situations that do not require a constant term
+- **Builds from (SAP prereqs):** `HSF-IF.A.1`
+- **Leads to (SAP):** `HSF-BF.B.3`, `HSF-LE.A.3`, `HSF-TF.A.4`, `HSF-TF.B.5`, `HSF-TF.B.6`
+- **Verified student bugs (Eedi):**
+  - Confuses a function with an equation
+  - Believes f(x) + a translates the function down a units
+  - Believes f(x) - a translates the function up a units
+
+## `HSF-IF.C.8.b` · Interpret exponential growth vs decay percent rates
+- **Recommended spell:** `FOUR CASES`
+- **CA wording:** Use the properties of exponents to interpret expressions for exponential functions. *For example, identify percent rate of change in functions such as $y = (1.02)^{t}$, $y = (0.97)^{t}$, $y = (1.01)^{12t}$, $y = (1.2)^{\frac{t}{10}}$, and classify them as representing exponential growth or decay.*
+- **Granular skills (ANet):** Use the properties of exponents to interpret expressions for exponential functions | Classify exponential functions as growth or decay
+- **Builds from (SAP prereqs):** `7.EE.A.1`, `HSN-RN.A.2`, `7.RP.A.3`
+- **Verified student bugs (Eedi):**
+  - Confuses quadratic and exponential graphs
+  - Believes depreciation uses simple interest method rather than compounding
+  - Confuses reciprocal and exponential graphs
+
+## `HSF-LE.A.1.c` · Constant percent growth/decay per unit interval
+- **Recommended spell:** `SIDE BY SIDE`
+- **CA wording:** Recognize situations in which a quantity grows or decays by a constant percent rate per unit interval relative to another.
+- **Granular skills (ANet):** Describe situations where a quantity grows or decays at a constant percent rate per unit interval as compared to another
+- **Verified student bugs (Eedi):**
+  - Believes proportional relationships are additive rather than multiplicative
+
+## `HSF-LE.A.3` · Exponential growth eventually beats linear & quadratic
+- **Recommended spell:** `SIDE BY SIDE`
+- **CA wording:** Observe using graphs and tables that a quantity increasing exponentially eventually exceeds a quantity increasing linearly, quadratically, or (more generally) as a polynomial function.
+- **Granular skills (ANet):** Make the connection, using graphs and tables, that a quantity increasing exponentially eventually exceeds a quantity increasing linearly, quadratically, or by any other polynomial function
+- **Builds from (SAP prereqs):** `8.F.B.5`, `HSF-IF.C.7.e`
+
+## `HSA-SSE.B.3.c` · Rewrite exponential expressions using exponent properties
+- **Recommended spell:** `SPOT THE BUG`
+- **CA wording:** Use the properties of exponents to transform expressions for exponential functions. *For example the expression $1.15^{t}$ can be rewritten as ${(1.15^{\frac{1}{12}})}^{12t} \approx 1.012^{12t}$ to reveal the approximate equivalent monthly interest rate if the annual rate is 15%.*
+- **Granular skills (ANet):** Use properties of exponents to write an equivalent form of an exponential function, including expressions with rational coefficients in the exponents | Use properties of exponents to write an equivalent form of an exponential function | Use properties of exponents to write an equivalent form of an exponential expression
+- **Builds from (SAP prereqs):** `7.EE.A.2`, `HSN-RN.A.2`, `7.RP.A.3`
+- **Verified student bugs (Eedi):**
+  - When comparing simple interest rates, believes the time period is not relevant
+  - When comparing compound interest rates, believes the one over the shortest time period will pay the least interest without taking into account the rate and the principal amount
+  - Calculates interest for one year instead of the entire loan period
+
+## `HSF-IF.C.7.b` · Graph absolute value, piecewise, step & square-root functions
+- **Recommended spell:** `FOUR CASES`
+- **CA wording:** Graph square root, cube root, and piecewise-defined functions, including step functions and absolute value functions.
+- **Granular skills (ANet):** Graph piecewise defined linear functions, including absolute value functions | Graph cube root functions | Graph square root functions | Graph absolute value functions, showing intercepts and end behavior
+- **Builds from (SAP prereqs):** `HSF-IF.A.1`
+- **Leads to (SAP):** `HSF-BF.B.3`
+- **Verified student bugs (Eedi):**
+  - Confuses a function with an equation
+  - Confuses square rooting and cube rooting
+  - Assumes a filled circle on a number line represents strict inequality (< or >), and an unfilled circle represents inclusive inequality (<= or >=)
+
+## `HSF-IF.C.9` · Compare two functions across graphs, tables & equations
+- **Recommended spell:** `SIDE BY SIDE`
+- **CA wording:** Compare properties of two functions each represented in a different way (algebraically, graphically, numerically in tables, or by verbal descriptions). *For example, given a graph of one quadratic function and an algebraic expression for another, say which has the larger maximum.*
+- **Granular skills (ANet):** Compare the key features of two quadratic functions represented in different ways | Compare the key features of an exponential and linear function represented in different ways | Compare the key features of two exponential functions represented in different ways | Compare the key features of a quadratic and linear function represented in different ways
+- **Builds from (SAP prereqs):** `HSF-IF.A.1`, `8.F.A.2`
+- **Verified student bugs (Eedi):**
+  - Believes you can directly compare rates over different time periods
+  - Believes that in y = mx+c, c is the gradient
+  - Believes that in y=mx+c, m is the y-intercept
+[source: examples/01-four-cases-slope.html — verbatim from Judy's kit]
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Algebra 1 · Slope-Intercept Form (y = mx + b)</title>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=JetBrains+Mono:wght@600;700&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<script src="../press/packet-engine.js"></script>
+<script src="../press/retrofuture-packet-theme.js"></script>
+<script src="../press/workshop-kit.js"></script>
+</head>
+<body>
+<script>
+PacketEngine.mount({
+  course: 'Algebra 1',
+  unit: 'Unit 2 · Linear Functions',
+  title: 'Slope-Intercept Form: y = mx + b',
+  slug: 'linear-slope-intercept',
+  pages: [
+    {
+      skeleton: 'heroAndGrid',
+      standard: 'HSF-IF.C.7.a',
+      tag: 'FOUR CASES · Linear Functions',
+      title: 'Slope-Intercept Form: y = mx + b',
+      subtitle: 'One starting point (0, b) and one constant slope m build the entire line.',
+      hero: {
+        color: 'sky',
+        heading: '1. Start at (0, b), Then Step Run and Rise',
+        intro: 'In y = 2/3 x + 1, the line crosses the y-axis at (0, 1). Every +3 units right adds +2 units up, keeping the slope locked at 2/3.',
+        draw(m, r) {
+          Alg.plot(m, r, {
+            x: [-1, 7], y: [-1, 6], xStep: 1, yStep: 1,
+            curves: [{ fn: x => (2 / 3) * x + 1, color: 'blue', label: 'y = 2/3 x + 1', labelAt: 4.8 }],
+            slope: { x1: 0, y1: 1, x2: 3, y2: 3, runLabel: 'run +3', riseLabel: 'rise +2' },
+            points: [
+              { x: 0, y: 1, color: 'coral', label: 'b = 1', pos: 'tl' },
+              { x: 3, y: 3, color: 'coral' },
+              { x: 6, y: 5, color: 'blue' }
+            ]
+          });
+        },
+        table: {
+          title: 'Constant Rate Table (m = 2/3)',
+          highlightCol: 1,
+          rows: [
+            { label: 'x', values: ['0', '3', '6', '9'] },
+            { label: 'y', values: ['1', '3', '5', '7'] }
+          ],
+          note: 'Each +3 jump in x adds +2 in y.'
+        },
+        callout: {
+          color: 'peach',
+          heading: 'Spot the Bug: Flipping Rise and Run',
+          body: 'Because x comes first in (x, y), students often put delta x on top. Picture climbing stairs: vertical rise (delta y) always sits above horizontal run (delta x).'
+        }
+      },
+      gridHeading: '2. Four Slope Signatures at a Glance',
+      panels: [
+        {
+          title: 'A. Positive Slope', sub: 'm > 0 (climbs right)', badge: 'uphill', color: 'sky',
+          draw(m, r) {
+            Alg.plot(m, r, { x: [-3, 3], y: [-3, 3], showTicks: false, curves: [{ fn: x => 0.75 * x, color: 'blue' }] });
+          },
+          body: 'As x increases, y rises too. Always read graphs from left to right.'
+        },
+        {
+          title: 'B. Negative Slope', sub: 'm < 0 (drops right)', badge: 'downhill', color: 'peach',
+          draw(m, r) {
+            Alg.plot(m, r, { x: [-3, 3], y: [-3, 3], showTicks: false, curves: [{ fn: x => -0.75 * x, color: 'coral' }] });
+          },
+          body: 'As x increases, y falls steadily. A minus sign in front of x slopes down.'
+        },
+        {
+          title: 'C. Zero Slope', sub: 'm = 0 (horizontal)', badge: 'flat', color: 'blue',
+          draw(m, r) {
+            Alg.plot(m, r, { x: [-3, 3], y: [-3, 3], showTicks: false, curves: [{ fn: () => 1.2, color: 'blue' }] });
+          },
+          body: 'Rise is 0 while run changes, so 0 / run = 0. Equation has only y = c.'
+        },
+        {
+          title: 'D. Undefined Slope', sub: 'vertical (run = 0)', badge: 'cliff', color: 'coral',
+          draw(m, r) {
+            Alg.plot(m, r, { x: [-3, 3], y: [-3, 3], showTicks: false, vlines: [{ x: 1.2, color: 'coral', dash: null, w: 2.6 }] });
+          },
+          body: 'Run is 0 and dividing by 0 is impossible. Equation has only x = c.'
+        }
+      ]
+    }
+  ]
+});
+</script>
+</body>
+</html>
+[source: examples/02-spot-the-bug-inequalities.html — verbatim from Judy's kit]
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Algebra 1 · Solving & Graphing Inequalities</title>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=JetBrains+Mono:wght@600;700&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<script src="../press/packet-engine.js"></script>
+<script src="../press/retrofuture-packet-theme.js"></script>
+<script src="../press/workshop-kit.js"></script>
+</head>
+<body>
+<script>
+PacketEngine.mount({
+  course: 'Algebra 1',
+  unit: 'Unit 3 · Inequalities',
+  title: 'Solving & Graphing Inequalities',
+  slug: 'solving-inequalities-bugs',
+  pages: [
+    {
+      skeleton: 'bugAndStrip',
+      standard: 'HSA-REI.B.3',
+      tag: 'SPOT THE BUG · Inequalities',
+      title: 'Solving & Graphing Inequalities',
+      subtitle: 'Catch the two classic sign traps, then build rays and compound AND intervals.',
+      bugsHeading: '1. Spot the Bug: Fix These Two Inequality Habits',
+      bugs: [
+        {
+          badge: 'Bug A · Forgotten Flip',
+          title: 'Dividing by a Negative Number',
+          color: 'coral',
+          body: 'Wrong: -3x <= 12  ->  x <= -4. Test x = -5: -3(-5) = +15, which is NOT <= 12. Multiplying or dividing both sides by a negative mirrors the number line, so the inequality must flip.',
+          fix: 'Fix: Flip <= to >=  ->  x >= -4',
+          fixColor: 'sky'
+        },
+        {
+          badge: 'Bug B · Wrong Arrow',
+          title: 'Reading the Sign Backwards',
+          color: 'peach',
+          body: 'Wrong: Graphing 5 > x by shading to the right because ">" points right. Read from the variable first: 5 > x means x < 5, so valid values sit to the LEFT of 5.',
+          fix: 'Fix: Put x on the left first (x < 5)',
+          fixColor: 'blue'
+        }
+      ],
+      visual: {
+        color: 'sky',
+        heading: '2. Compound AND Inequality: Keep Only the Overlap',
+        intro: 'Solve -2 < x and x <= 3 together. A number belongs to the AND solution only when it lands inside BOTH shaded rays.',
+        draw(m, r) {
+          Alg.ineqLine(m, r, {
+            min: -6, max: 6, step: 1,
+            rows: [
+              { label: 'x > -2',  color: 'sky',   rays: [{ at: -2, dir: 'right', open: true,  color: 'sky' }] },
+              { label: 'x <= 3',  color: 'coral', rays: [{ at: 3,  dir: 'left',  open: false, color: 'coral' }] },
+              { label: 'Overlap', color: 'blue',  intervals: [{ from: -2, to: 3, openFrom: true, openTo: false, color: 'blue', label: '-2 < x <= 3' }] }
+            ]
+          });
+        }
+      },
+      strip: {
+        heading: '3. Endpoint Decoder: Open Circle vs. Solid Dot',
+        body: 'Strict signs (<, >) exclude the boundary with an open circle. Inclusive signs (<=, >=) include the boundary with a solid dot.',
+        draw(m, r) {
+          Alg.ineqLine(m, r, {
+            min: -4, max: 6, step: 1,
+            intervals: [{ from: -2, to: 4, openFrom: true, openTo: false, color: 'coral', label: 'open at -2 (<)   |   solid at 4 (<=)' }]
+          });
+        }
+      }
+    }
+  ]
+});
+</script>
+</body>
+</html>
+[source: examples/03-side-by-side-quadratics.html — verbatim from Judy's kit]
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Algebra 1 · Quadratic Vertex & Area-Box Factoring</title>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=JetBrains+Mono:wght@600;700&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<script src="../press/packet-engine.js"></script>
+<script src="../press/retrofuture-packet-theme.js"></script>
+<script src="../press/workshop-kit.js"></script>
+</head>
+<body>
+<script>
+PacketEngine.mount({
+  course: 'Algebra 1',
+  unit: 'Unit 6 · Quadratics',
+  title: 'Quadratic Vertex & Area-Box Factoring',
+  slug: 'quadratic-vertex-factoring',
+  pages: [
+    {
+      skeleton: 'sidePlotContrast',
+      standard: 'HSF-IF.C.8.a',
+      tag: 'SIDE BY SIDE · Quadratics',
+      title: 'Vertex Form & Area-Box Factoring',
+      subtitle: 'Read the turning point straight off vertex form, then connect roots to factors.',
+      hero: {
+        color: 'sky',
+        heading: '1. Read Every Key Feature of y = (x - 2)^2 - 4',
+        steps: [
+          'Vertex Form: y = a(x - h)^2 + k',
+          '',
+          '1. Vertex (h, k):',
+          '   Flip the sign inside -> (2, -4).',
+          '',
+          '2. Axis of Symmetry:',
+          '   Vertical mirror at x = 2.',
+          '',
+          '3. x-Intercepts (set y = 0):',
+          '   (x - 2)^2 = 4 -> x = 0 or x = 4.',
+          '',
+          '4. Expanded Standard Form:',
+          '   y = x^2 - 4x.'
+        ],
+        draw(m, r) {
+          Alg.plot(m, r, {
+            x: [-2, 6], y: [-5, 5], xStep: 1, yStep: 1,
+            vlines: [{ x: 2, color: 'coral', label: 'Axis: x = 2' }],
+            curves: [{ fn: x => (x - 2) ** 2 - 4, color: 'blue', label: 'y = (x - 2)^2 - 4', labelAt: 4.5 }],
+            points: [
+              { x: 2, y: -4, color: 'coral', label: 'Vertex (2, -4)', pos: 'bottom' },
+              { x: 0, y: 0, color: 'blue', label: '(0, 0)', pos: 'tl' },
+              { x: 4, y: 0, color: 'blue', label: '(4, 0)', pos: 'tr' }
+            ]
+          });
+        }
+      },
+      contrastHeading: '2. Flip Direction & Connect Factors to Area',
+      contrasts: [
+        {
+          title: 'A. Negative a Flips to a Maximum',
+          color: 'coral',
+          body: 'When a < 0, the parabola opens downward so the vertex becomes the highest point (maximum).',
+          draw(m, r) {
+            Alg.plot(m, r, {
+              x: [-3, 3], y: [-4, 4], xStep: 1, yStep: 2,
+              curves: [{ fn: x => -(x ** 2) + 3, color: 'coral', label: 'y = -x^2 + 3', labelAt: 1.7 }],
+              points: [{ x: 0, y: 3, color: 'coral', label: 'Max (0, 3)', pos: 'tl' }]
+            });
+          },
+          takeaway: 'a < 0 opens down (maximum)'
+        },
+        {
+          title: 'B. Area Box: Multiply & Factor Cleanly',
+          color: 'peach',
+          body: 'Multiply outside terms to fill each tile, then combine like terms along the diagonal.',
+          draw(m, r) {
+            Alg.areaBox(m, r, {
+              top: ['x', '+3'],
+              left: ['x', '+2'],
+              cells: [['x^2', '3x'], ['2x', '6']],
+              colors: [['sky', 'peach'], ['peach', 'coral']],
+              footer: '(x + 3)(x + 2) = x^2 + 5x + 6'
+            });
+          },
+          takeaway: 'Diagonal adds to middle term (5x)'
+        }
+      ]
+    }
+  ]
+});
+</script>
+</body>
+</html>
+[source: press/packet-engine.js — verbatim from Judy's kit]
+
+/**
+ * Judy's Math Picture Guides - Shared Riso Packet Engine
+ * US Letter (8.5 x 11 in, viewBox="0 0 850 1100", 50px safe margins)
+ * Color Riso Edition + Photocopy-Safe Black & White Edition (?bw=1)
+ *
+ * Includes:
+ * - Zero-boilerplate mount() with toolbar, @page print CSS, and ?bw=1 sync
+ * - Riso artist (marker ABS tinting, multiply registration, subtle grain, B&W hatches)
+ * - Automatic Unicode + SVG <tspan> math prettifier
+ * - Canvas-measured auto-wrapping prose() (uniform 400 weight, no false bolding)
+ * - 6 reusable US Letter page skeletons:
+ *     1. heroAndGrid
+ *     2. triageFlow
+ *     3. sidePlotContrast
+ *     4. threeColumnsPipeline
+ *     5. alignedStack
+ *     6. bugAndStrip
+ */
+(function (global) {
+  'use strict';
+
+  const PAPER_COLOR = [251, 245, 230];
+  const INK_COLOR = '#48545c';
+  const INK_BW = '#1a1f24';
+  const ABS = {
+    coral: [0, 1.09165, 0.95707],
+    peach: [0, 0.35405, 0.36744],
+    sky: [0.45222, 0.13499, 0],
+    blue: [1.14163, 0.50752, 0]
+  };
+  const JOB = { mine: 'coral', other: 'sky', start: 'peach', many: 'blue' };
+  const NS = 'http://www.w3.org/2000/svg';
+
+  const el = (t, a, p) => {
+    const e = document.createElementNS(NS, t);
+    for (const k in a) e.setAttribute(k, a[k]);
+    if (p) p.appendChild(e);
+    return e;
+  };
+
+  // =========================================================================
+  // Math Prettifier: ASCII math -> Textbook Math Notation (no programmer style)
+  // =========================================================================
+  const PM_REP = [
+    [/\*\*/g, '^'],
+    [/==/g, '='],
+    [/\babs\(([^)]+)\)/g, '|$1|'],
+    [/\bexp\(([^)]+)\)/g, 'e^($1)'],
+    [/<=>/g, '⇔'], [/<=/g, '≤'], [/>=/g, '≥'], [/!=/g, '≠'], [/\+\/-/g, '±'], [/->/g, '→'],
+    [/(?<![A-Za-z])approx(?![A-Za-z])/g, '≈'], [/(?<![A-Za-z])pi(?![A-Za-z])/g, 'π'],
+    [/(?<![A-Za-z])inf(?![A-Za-z])/g, '∞'], [/(?<![A-Za-z])delta(?![A-Za-z])/g, 'Δ'],
+    [/(?<![A-Za-z])theta(?![A-Za-z])/g, 'θ'],
+    [/\s+U\s+(?=[\[(])/g, ' ∪ '],
+    [/sqrt\(([A-Za-z0-9.]+)\)/g, '√$1'], [/sqrt\(/g, '√('], [/sqrt (?=[A-Za-z0-9])/g, '√'],
+    [/cbrt\(([A-Za-z0-9.]+)\)/g, '∛$1'],
+    [/(?<![A-Za-z])int(?=[_ (\[])/g, '∫'], [/(?<![A-Za-z])Sum(?=_| \()/g, 'Σ'],
+    [/(?<![A-Za-z])lim ([a-z]) ?→ ?([^\s,)]+)/g, 'lim_($1→$2)'],
+    [/(→\s*[−-]?\d+(?:\.\d+)?|[→]\s*[a-z])([+-])(?![A-Za-z0-9])/g, (_, base, sgn) => base + (sgn === '+' ? '⁺' : '⁻')],
+    [/ \* /g, ' · '],
+    [/(?<=[A-Za-z0-9)])\*(?=[A-Za-z0-9(])/g, ' · '],
+    [/(?<=[A-Za-z)\]0-9])('{1,3})(?!Hosp|s\b|t\b|re\b|ll\b|ve\b|d\b|m\b)/g, m => ['′', '″', '‴'][m.length - 1]],
+    [/(?<=^|[\s(=\[,{:])-(?=[\s\d(A-Za-z.∞√π∫])/g, '−']
+  ];
+
+  function pmFlat(s) {
+    let o = String(s);
+    for (const [a, b] of PM_REP) o = o.replace(a, b);
+    return o;
+  }
+
+  function pmSegs(s) {
+    s = pmFlat(s);
+    const out = [];
+    let buf = '';
+    let i = 0;
+    const grab = j => {
+      if (s[j] === '(' || s[j] === '{') {
+        const close = s[j] === '(' ? ')' : '}';
+        let d = 0;
+        let k = j;
+        for (; k < s.length; k++) {
+          if (s[k] === s[j]) d++;
+          else if (s[k] === close && --d === 0) break;
+        }
+        return [s.slice(j + 1, k), k + 1];
+      }
+      const m = /^[−-]?(?:[A-Za-z0-9∞π′\u0300-\u036f]|\.(?=\d))+/.exec(s.slice(j));
+      return m ? [m[0], j + m[0].length] : null;
+    };
+    while (i < s.length) {
+      const c = s[i];
+      if ((c === '^' || c === '_') && i > 0) {
+        const g = grab(i + 1);
+        if (g) {
+          if (buf) out.push([buf, 0]);
+          buf = '';
+          out.push([g[0].replace(/\^/g, ''), c === '^' ? 1 : -1]);
+          i = g[1];
+          continue;
+        }
+      }
+      buf += c;
+      i++;
+    }
+    if (buf) out.push([buf, 0]);
+    return out;
+  }
+
+  function pmFill(t, s) {
+    const segs = pmSegs(s);
+    if (segs.length === 1 && segs[0][1] === 0) {
+      t.textContent = segs[0][0];
+      return;
+    }
+    let shift = 0;
+    const fs = parseFloat(t.getAttribute('font-size')) || 14;
+    for (const [txt, k] of segs) {
+      const target = (k === 1 ? -0.42 : k === -1 ? 0.28 : 0) * fs;
+      const sp = document.createElementNS(NS, 'tspan');
+      if (target !== shift) sp.setAttribute('dy', (target - shift).toFixed(2));
+      if (k) sp.setAttribute('font-size', '0.72em');
+      sp.textContent = txt;
+      t.appendChild(sp);
+      shift = target;
+    }
+  }
+
+  let _measureCtx = null;
+  function measure(s, size, weight = 700) {
+    if (!_measureCtx) {
+      _measureCtx = document.createElement('canvas').getContext('2d');
+    }
+    _measureCtx.font = `${weight} ${size}px Nunito, sans-serif`;
+    const flat = pmFlat(s).replace(/[\^_]\(([^)]+)\)/g, '$1').replace(/[\^_]([A-Za-z0-9∞π′−-]+)/g, '$1');
+    return Math.ceil(_measureCtx.measureText(flat).width);
+  }
+
+  function wrapLines(input, maxWidth, size, weight = 400) {
+    const rawParas = Array.isArray(input) ? input : String(input).split('\n');
+    if (!maxWidth) return rawParas;
+    const out = [];
+    for (const para of rawParas) {
+      if (para.trim() === '') {
+        out.push('');
+        continue;
+      }
+      const leadMatch = /^(\s+)/.exec(para);
+      const indent = leadMatch ? leadMatch[1] : '';
+      const words = para.trim().split(/\s+/);
+      let line = indent + words[0];
+      for (let i = 1; i < words.length; i++) {
+        const candidate = line + ' ' + words[i];
+        if (measure(candidate, size, weight) <= maxWidth) {
+          line = candidate;
+        } else {
+          out.push(line);
+          line = indent + words[i];
+        }
+      }
+      out.push(line);
+    }
+    return out;
+  }
+
+  // =========================================================================
+  // Tinting & SVG Pattern / Grain Defs
+  // =========================================================================
+  function makeTint(bw) {
+    return (k, t = 1) => {
+      if (!k) return 'none';
+      if (bw) {
+        if (k === 'coral') return t >= 0.8 ? '#1a1f24' : t >= 0.45 ? '#d1d5db' : '#f1f3f5';
+        if (k === 'peach') return t >= 0.8 ? '#374151' : '#f3f4f6';
+        if (k === 'sky') return t >= 0.8 ? '#4b5563' : '#f8fafc';
+        if (k === 'blue') return t >= 0.8 ? '#1f2937' : '#e5e7eb';
+        return k[0] === '#' ? k : '#e5e7eb';
+      }
+      if (k[0] === '#') return k;
+      return 'rgb(' + PAPER_COLOR.map((p, i) => Math.round(p * Math.exp(-t * ABS[k][i]))).join() + ')';
+    };
+  }
+
+  function ensureDefs(svg, bw) {
+    const old = svg.querySelector('#packet-defs');
+    if (old) old.remove();
+    const defs = el('defs', { id: 'packet-defs' }, svg);
+
+    const angles = { coral: 25, peach: 10, sky: -15, blue: -35 };
+    Object.keys(ABS).forEach(k => {
+      const pat = el('pattern', {
+        id: 'pat-' + k,
+        width: 7,
+        height: 7,
+        patternUnits: 'userSpaceOnUse',
+        patternTransform: `rotate(${angles[k]})`
+      }, defs);
+      el('rect', { width: 7, height: 7, fill: bw ? '#ffffff' : makeTint(false)(k, 0.16) }, pat);
+      el('circle', { cx: 3.5, cy: 3.5, r: bw ? 0.85 : 1.15, fill: bw ? '#cbd5e1' : makeTint(false)(k, 0.55) }, pat);
+    });
+
+    const bwHatches = [
+      { id: 'bw-diag', angle: 45, step: 10, w: 0.65 },
+      { id: 'bw-diag-rev', angle: -45, step: 10, w: 0.65 },
+      { id: 'bw-cross', angle: 45, step: 11, w: 0.55, cross: true }
+    ];
+    bwHatches.forEach(h => {
+      const pat = el('pattern', {
+        id: h.id,
+        width: h.step,
+        height: h.step,
+        patternUnits: 'userSpaceOnUse',
+        patternTransform: `rotate(${h.angle})`
+      }, defs);
+      el('rect', { width: h.step, height: h.step, fill: '#ffffff' }, pat);
+      el('line', { x1: 0, y1: h.step / 2, x2: h.step, y2: h.step / 2, stroke: '#1a1f24', 'stroke-opacity': 0.22, 'stroke-width': h.w }, pat);
+      if (h.cross) {
+        el('line', { x1: h.step / 2, y1: 0, x2: h.step / 2, y2: h.step, stroke: '#1a1f24', 'stroke-opacity': 0.22, 'stroke-width': h.w }, pat);
+      }
+    });
+
+    if (!bw) {
+      const flt = el('filter', { id: 'riso-grain', x: '0%', y: '0%', width: '100%', height: '100%' }, defs);
+      el('feTurbulence', { type: 'fractalNoise', baseFrequency: '0.85', numOctaves: '2', seed: '7', result: 'n' }, flt);
+      el('feColorMatrix', {
+        type: 'matrix',
+        values: '0 0 0 0 0.28  0 0 0 0 0.33  0 0 0 0 0.36  0 0 0 0.06 0',
+        in: 'n',
+        result: 'g'
+      }, flt);
+    }
+  }
+
+  // =========================================================================
+  // Riso Artist Factory
+  // =========================================================================
+  function createArtist(svg, bw, meta = {}) {
+    ensureDefs(svg, bw);
+    const tint = makeTint(bw);
+    const INK = bw ? INK_BW : INK_COLOR;
+    const PAPER_HEX = bw ? '#ffffff' : 'rgb(' + PAPER_COLOR.join() + ')';
+    const GREY = bw ? '#4b5563' : '#7b8792';
+    const ox = bw ? 0 : 3.5;
+    const oy = bw ? 0 : 3;
+    const strokeW = 2.1;
+
+    const bgLayer = el('g', {}, svg);
+    const colorLayer = el('g', {
+      transform: `translate(${ox},${oy})`,
+      ...(!bw ? { style: 'mix-blend-mode:multiply' } : {})
+    }, svg);
+    const inkLayer = el('g', {}, svg);
+    const wordLayer = el('g', {}, svg);
+
+    el('rect', { x: 0, y: 0, width: 850, height: 1100, fill: PAPER_HEX }, bgLayer);
+    if (!bw) {
+      el('rect', {
+        x: 0, y: 0, width: 850, height: 1100,
+        fill: '#48545c', opacity: 0.28,
+        filter: 'url(#riso-grain)', 'pointer-events': 'none'
+      }, wordLayer);
+    }
+
+    const strokeAttr = (o = {}) => ({
+      fill: 'none',
+      stroke: o.inkColor || INK,
+      'stroke-width': o.w || strokeW,
+      'stroke-linecap': 'round',
+      'stroke-linejoin': 'round',
+      ...(o.dash ? { 'stroke-dasharray': o.dash } : {})
+    });
+
+    const fillAttr = (k, o = {}) => {
+      if (!k) return 'none';
+      if (bw && o.bwPat) return `url(#${o.bwPat})`;
+      if (!bw && o.halftone && ABS[k]) return `url(#pat-${k})`;
+      return tint(k, o.t ?? 0.45);
+    };
+
+    const m = {
+      INK, GREY, PAPER_HEX, bw, tint, JOB, measure, wrapLines,
+      bgLayer, colorLayer, inkLayer, wordLayer,
+
+      ink(k, t = 1.15) {
+        return bw ? INK_BW : tint(k, t);
+      },
+
+      box(x, y, w, h, k, o = {}) {
+        const rx = o.rx ?? 6;
+        if (o.opaque) {
+          el('rect', { x, y, width: w, height: h, rx, fill: PAPER_HEX }, inkLayer);
+          if (k) el('rect', { x: x + ox, y: y + oy, width: w, height: h, rx, fill: fillAttr(k, o) }, inkLayer);
+          if (!o.noInk) el('rect', { x, y, width: w, height: h, rx, ...strokeAttr(o) }, inkLayer);
+          return;
+        }
+        if (k) el('rect', { x, y, width: w, height: h, rx, fill: fillAttr(k, o) }, colorLayer);
+        if (!o.noInk) el('rect', { x, y, width: w, height: h, rx, ...strokeAttr(o) }, inkLayer);
+      },
+
+      circle(x, y, r, k, o = {}) {
+        if (o.opaque) {
+          el('circle', { cx: x, cy: y, r, fill: PAPER_HEX }, inkLayer);
+          if (k) el('circle', { cx: x + ox, cy: y + oy, r, fill: fillAttr(k, o) }, inkLayer);
+          if (!o.noInk) el('circle', { cx: x, cy: y, r, ...strokeAttr(o) }, inkLayer);
+          return;
+        }
+        if (k) el('circle', { cx: x, cy: y, r: r + (o.noInk ? 0 : 1), fill: fillAttr(k, o) }, colorLayer);
+        if (!o.noInk) el('circle', { cx: x, cy: y, r, ...strokeAttr(o) }, inkLayer);
+      },
+
+      dot(x, y, r = 5.5, color) {
+        el('circle', { cx: x, cy: y, r, fill: color || INK }, inkLayer);
+      },
+
+      poly(pts, k, o = {}) {
+        if (!pts.length) return;
+        const d = 'M' + pts.map(p => p[0].toFixed(1) + ',' + p[1].toFixed(1)).join('L') + (o.open ? '' : 'Z');
+        if (k) el('path', { d, fill: fillAttr(k, o) }, colorLayer);
+        if (!o.noInk) el('path', { d, ...strokeAttr(o), ...(o.solid ? { fill: o.inkColor || INK } : {}) }, inkLayer);
+      },
+
+      path(d, k, o = {}) {
+        if (k) el('path', { d, fill: fillAttr(k, o), opacity: o.fillOpacity ?? 1 }, colorLayer);
+        if (!o.noInk) el('path', { d, ...strokeAttr(o) }, inkLayer);
+      },
+
+      line(x1, y1, x2, y2, o = {}) {
+        el('line', { x1, y1, x2, y2, ...strokeAttr(o) }, inkLayer);
+      },
+
+      arrow(x1, y1, x2, y2, o = {}) {
+        const s = o.size || 8.5;
+        const a = Math.atan2(y2 - y1, x2 - x1);
+        const p = q => [x2 + s * Math.cos(a + q), y2 + s * Math.sin(a + q)];
+        const back = s * 0.78;
+        m.line(x1, y1, x2 - back * Math.cos(a), y2 - back * Math.sin(a), o);
+        m.poly([p(Math.PI * 0.82), [x2, y2], p(-Math.PI * 0.82)], null, { ...o, solid: true, noInk: false });
+      },
+
+      text(x, y, s, o = {}) {
+        const t = el('text', {
+          x, y,
+          fill: o.color || INK,
+          'font-family': 'Nunito, sans-serif',
+          'font-weight': o.weight || 400,
+          'font-size': o.size || 14,
+          'text-anchor': o.anchor || 'start',
+          'dominant-baseline': 'central'
+        }, wordLayer);
+        if (meta.literalCode) t.textContent = String(s); else pmFill(t, s);
+        return t;
+      },
+
+      /**
+       * Renders uniform 400-weight prose.
+       * Accepts string or array of strings; if o.maxWidth is given, auto-wraps lines.
+       * Returns the y coordinate immediately below the last line.
+       */
+      prose(x, y, linesOrText, o = {}) {
+        const lh = o.lh || 19;
+        const size = o.size || 13.2;
+        const lines = wrapLines(linesOrText, o.maxWidth || 0, size, 400);
+        lines.forEach((ln, i) => {
+          if (ln.trim().length > 0) {
+            m.text(x, y + i * lh, ln, {
+              size,
+              weight: 400,
+              color: o.color || INK,
+              anchor: o.anchor || 'start'
+            });
+          }
+        });
+        return y + lines.length * lh;
+      },
+
+      tag(x, y, s, k, o = {}) {
+        const size = o.size || 13;
+        const w = o.width || measure(s, size, 700) + 16;
+        const h = size + 10;
+        const left = o.anchor === 'end' ? x - w : o.anchor === 'middle' ? x - w / 2 : x;
+        m.box(left, y - h / 2, w, h, k, { t: o.t ?? 0.35, opaque: true, halftone: false, rx: o.rx ?? 5 });
+        m.text(left + w / 2, y, s, { size, weight: 700, anchor: 'middle', color: o.textColor || INK });
+        return w;
+      },
+
+      header(pageNum, totalPages, tagText, title, subtitle) {
+        const headerRight = meta.headerRight ||
+          [meta.course, meta.unit, `Page ${pageNum} of ${totalPages}`].filter(Boolean).join(' · ');
+        let footerLeft = meta.footerLeft || "Judy's Math Picture Guides · judysbirds.org · Standard Letter (8.5 x 11 in)";
+        if (!/judysbirds\.org/.test(footerLeft)) footerLeft += ' · judysbirds.org';
+        const footerRight = meta.editionLabel || 'Riso Edition';
+
+        m.tag(50, 66, tagText, 'peach', { size: 12.5, t: 0.45 });
+        m.text(800, 66, headerRight, { size: 12, weight: 700, anchor: 'end', color: GREY });
+        m.text(50, 102, title, { size: 26, weight: 800, anchor: 'start' });
+        m.text(50, 132, subtitle, { size: 14.5, weight: 400, anchor: 'start', color: bw ? '#374151' : '#5b6770' });
+        m.line(50, 152, 800, 152, { w: 1.5, inkColor: bw ? '#1a1f24' : '#cbd5e1' });
+        if (!meta.subway) {
+          m.text(50, 1042, footerLeft, { size: 11, weight: 400, anchor: 'start', color: GREY });
+          m.text(800, 1042, footerRight, { size: 11, weight: 700, anchor: 'end', color: GREY });
+        } else {
+          m.text(425, 1068, 'judysbirds.org', { size: 11, weight: 700, anchor: 'middle', color: GREY });
+        }
+      },
+
+      /**
+       * Canonical 5-station subway-stops footer for visual proof packets.
+       * stations: [{ label: ['line 1', 'line 2'], pages: [1, 2] }, ...] (or label1/label2)
+       * activePageOrIdx: 1-based pageNum (when stations define .pages) or 0-based station index
+       */
+      subwayBar(stations, activePageOrIdx, opts = {}) {
+        if (!Array.isArray(stations) || !stations.length) return;
+        const subY = opts.y ?? 994;
+        const boxH = opts.h ?? 48;
+        const gap = opts.gap ?? 17.5;
+        const totalW = 750;
+        const n = stations.length;
+        const boxW = (totalW - gap * (n - 1)) / n;
+
+        const hasPages = stations.some(s => Array.isArray(s.pages));
+        const activeIdx = hasPages
+          ? stations.findIndex(s => Array.isArray(s.pages) && s.pages.includes(activePageOrIdx))
+          : activePageOrIdx;
+
+        const coralStroke = bw ? INK_BW : '#c0483a';
+        const blueStroke = bw ? INK_BW : '#2e6f95';
+        const trackIdle = bw ? '#9ca3af' : '#c6bfb0';
+
+        m.line(50, subY - 12, 800, subY - 12, { w: 1.2, inkColor: bw ? '#cbd5e1' : '#d8cfbe' });
+
+        // Short connector segments strictly in the gaps between boxes
+        for (let idx = 0; idx < n - 1; idx++) {
+          const x1 = 50 + idx * (boxW + gap) + boxW;
+          const x2 = x1 + gap;
+          const segDone = activeIdx >= 0 && idx < activeIdx;
+          m.line(x1, subY + boxH / 2, x2, subY + boxH / 2, {
+            w: 3,
+            inkColor: segDone ? blueStroke : trackIdle
+          });
+        }
+
+        stations.forEach((st, idx) => {
+          const x = 50 + idx * (boxW + gap);
+          const isDone = activeIdx >= 0 && idx < activeIdx;
+          const isNow = idx === activeIdx;
+          const fillK = isNow ? 'coral' : isDone ? 'blue' : null;
+          const fillT = isNow ? 0.24 : isDone ? 0.22 : 0;
+
+          m.box(x, subY, boxW, boxH, fillK, {
+            t: fillT, rx: 7, halftone: false,
+            w: isNow ? 2.6 : 1.6,
+            inkColor: isNow ? coralStroke : isDone ? blueStroke : GREY,
+            dash: (!isDone && !isNow) ? '4 4' : null
+          });
+
+          const dotX = x + 14;
+          const dotY = subY;
+          if (isNow) {
+            m.circle(dotX, dotY, 6, 'coral', { t: 0.85, w: 2, inkColor: coralStroke });
+          } else if (isDone) {
+            m.circle(dotX, dotY, 5.5, 'blue', { t: 0.7, w: 1.8, inkColor: blueStroke });
+          } else {
+            m.circle(dotX, dotY, 5, null, { w: 1.6, inkColor: GREY, opaque: true });
+          }
+
+          const lines = Array.isArray(st.label)
+            ? st.label
+            : st.label1 !== undefined
+              ? [st.label1, st.label2 || '']
+              : String(st.label || '').split('\n');
+          const textColor = (isNow || isDone) ? INK : GREY;
+          const weight = isNow ? 800 : 700;
+          if (lines.length >= 2 && lines[1]) {
+            m.text(x + boxW / 2, subY + 17, lines[0], { size: 11.5, weight, anchor: 'middle', color: textColor });
+            m.text(x + boxW / 2, subY + 33, lines[1], { size: 11.5, weight, anchor: 'middle', color: textColor });
+          } else {
+            m.text(x + boxW / 2, subY + boxH / 2, lines[0] || '', { size: 12, weight, anchor: 'middle', color: textColor });
+          }
+        });
+      },
+
+      axes(px, py, pw, ph, xmin, xmax, ymin, ymax, o = {}) {
+        const sx = x => px + ((x - xmin) / (xmax - xmin)) * pw;
+        const sy = y => py + ph - ((y - ymin) / (ymax - ymin)) * ph;
+        if (o.grid) {
+          const xStep = o.xStep || 1;
+          const yStep = o.yStep || 1;
+          for (let gx = Math.ceil(xmin / xStep) * xStep; gx <= xmax + 1e-9; gx += xStep) {
+            m.line(sx(gx), py, sx(gx), py + ph, { w: 0.7, inkColor: bw ? '#e5e7eb' : '#e6dfd0' });
+          }
+          for (let gy = Math.ceil(ymin / yStep) * yStep; gy <= ymax + 1e-9; gy += yStep) {
+            m.line(px, sy(gy), px + pw, sy(gy), { w: 0.7, inkColor: bw ? '#e5e7eb' : '#e6dfd0' });
+          }
+        }
+        const x0 = Math.max(px, Math.min(px + pw, sx(0)));
+        const y0 = Math.max(py, Math.min(py + ph, sy(0)));
+        m.line(px, y0, px + pw, y0, { w: 1.4, inkColor: bw ? '#4b5563' : '#7b8792' });
+        m.line(x0, py, x0, py + ph, { w: 1.4, inkColor: bw ? '#4b5563' : '#7b8792' });
+        if (o.xLabel) m.text(px + pw - 4, y0 - 11, o.xLabel, { size: 11.5, weight: 700, anchor: 'end', color: GREY });
+        if (o.yLabel) m.text(x0 + 8, py + 8, o.yLabel, { size: 11.5, weight: 700, anchor: 'start', color: GREY });
+        return { sx, sy, x0, y0, rect: { x: px, y: py, w: pw, h: ph } };
+      },
+
+      curve(pts, o = {}) {
+        if (!pts.length) return;
+        const d = 'M' + pts.map(p => p[0].toFixed(1) + ',' + p[1].toFixed(1)).join('L');
+        m.path(d, null, { w: o.w || 2.7, inkColor: o.color || INK, dash: o.dash });
+      },
+
+      plotFn(ax, fn, xStart, xEnd, o = {}) {
+        const steps = o.steps || 80;
+        const pts = [];
+        for (let i = 0; i <= steps; i++) {
+          const x = xStart + ((xEnd - xStart) * i) / steps;
+          const y = fn(x);
+          if (Number.isFinite(y)) pts.push([ax.sx(x), ax.sy(y)]);
+        }
+        m.curve(pts, o);
+        return pts;
+      },
+
+      shadeBetween(ax, fnTop, fnBot, xStart, xEnd, k, o = {}) {
+        const steps = o.steps || 60;
+        const topPts = [];
+        const botPts = [];
+        for (let i = 0; i <= steps; i++) {
+          const x = xStart + ((xEnd - xStart) * i) / steps;
+          topPts.push([ax.sx(x), ax.sy(fnTop(x))]);
+          botPts.push([ax.sx(x), ax.sy(fnBot(x))]);
+        }
+        m.poly(topPts.concat(botPts.reverse()), k, {
+          t: o.t ?? 0.25,
+          noInk: true,
+          bwPat: o.bwPat || 'bw-diag'
+        });
+      },
+
+      table(x, y, w, h, spec) {
+        m.box(x, y, w, h, null, { rx: 5, opaque: true });
+        if (spec.title) {
+          m.text(x + 16, y + 20, spec.title, { size: 14, weight: 800 });
+        }
+        const rows = spec.rows || [];
+        const labelW = spec.labelWidth || 56;
+        const colCount = rows[0] ? rows[0].values.length : 1;
+        const colStep = (w - labelW - 24) / Math.max(colCount, 1);
+        const startY = spec.title ? y + 46 : y + 24;
+        const rowH = spec.rowHeight || 26;
+
+        rows.forEach((row, rIdx) => {
+          const ry = startY + rIdx * rowH;
+          m.text(x + 16, ry, row.label, { size: 12, weight: 700 });
+          row.values.forEach((val, cIdx) => {
+            const cx = x + labelW + colStep * (cIdx + 0.5);
+            const isHi = spec.highlightCol === cIdx;
+            m.text(cx, ry, val, {
+              size: 12,
+              weight: isHi ? 800 : 400,
+              anchor: 'middle',
+              color: isHi && rIdx > 0 ? m.ink('coral', 1.2) : INK
+            });
+          });
+          if (rIdx < rows.length - 1) {
+            m.line(x + 12, ry + rowH / 2, x + w - 12, ry + rowH / 2, { w: 1, inkColor: GREY });
+          }
+        });
+        if (spec.note) {
+          const noteY = startY + rows.length * rowH + 6;
+          m.prose(x + 16, noteY, spec.note, { size: 12, lh: 16, maxWidth: w - 32 });
+        }
+      }
+    };
+
+    return m;
+  }
+
+  // =========================================================================
+  // 6 Reusable US Letter Page Skeletons
+  // =========================================================================
+  const skeletons = {
+    /**
+     * 1. heroAndGrid
+     * Top hero plot + right stacked table/callout + bottom 2x2 contrast grid
+     */
+    heroAndGrid(m, p, ctx) {
+      m.header(ctx.pageNum, ctx.totalPages, p.tag, p.title, p.subtitle);
+
+      const h = p.hero;
+      m.box(50, 168, 750, 354, h.color || 'sky', { t: h.tint ?? 0.13, halftone: false });
+      m.text(70, 194, h.heading, { size: 17, weight: 800 });
+      if (h.intro) {
+        m.prose(70, 220, h.intro, { size: 13.5, lh: 19, maxWidth: 710 });
+      }
+      if (h.draw) {
+        h.draw(m, { x: 82, y: 268, w: 345, h: 228 });
+      }
+
+      if (h.table) {
+        m.table(452, 266, 328, 128, h.table);
+      } else if (h.topRight) {
+        m.box(452, 266, 328, 128, h.topRight.color || null, { rx: 5, opaque: true, t: h.topRight.tint ?? 0.18, halftone: false });
+        m.text(468, 286, h.topRight.heading, { size: 14, weight: 800 });
+        m.prose(468, 310, h.topRight.body, { size: 12.5, lh: 17, maxWidth: 296 });
+      }
+
+      if (h.callout) {
+        m.box(452, 404, 328, 102, h.callout.color || 'peach', { t: h.callout.tint ?? 0.28, halftone: false });
+        m.text(468, 424, h.callout.heading, { size: 14, weight: 800 });
+        m.prose(468, 446, h.callout.body, { size: 12.5, lh: 17, maxWidth: 296 });
+      }
+
+      m.text(50, 548, p.gridHeading || '2. Four Cases Side by Side', { size: 17.5, weight: 800 });
+      (p.panels || []).slice(0, 4).forEach((panel, idx) => {
+        const px = 50 + (idx % 2) * 385;
+        const py = 570 + Math.floor(idx / 2) * 230;
+        const k = panel.color || ['sky', 'peach', 'blue', 'coral'][idx % 4];
+        m.box(px, py, 365, 214, k, { t: panel.tint ?? 0.13, halftone: false });
+        m.text(px + 16, py + 24, panel.title, { size: 15, weight: 800 });
+        if (panel.sub) m.text(px + 16, py + 45, panel.sub, { size: 12.5, weight: 400 });
+        if (panel.badge) m.tag(px + 349, py + 24, panel.badge, k, { size: 12, anchor: 'end', t: 0.45 });
+        if (panel.draw) {
+          panel.draw(m, { x: px + 20, y: py + 64, w: 165, h: 130 });
+        }
+        if (panel.body) {
+          m.prose(px + 196, py + 94, panel.body, { size: 12.5, lh: 18, maxWidth: 156 });
+        }
+      });
+    },
+
+    /**
+     * 2. triageFlow
+     * Top 3-column connected flow strip -> middle 2 worked methods -> bottom split trap band
+     */
+    triageFlow(m, p, ctx) {
+      m.header(ctx.pageNum, ctx.totalPages, p.tag, p.title, p.subtitle);
+
+      m.text(50, 178, p.flowHeading || '1. Three-Path Triage', { size: 17, weight: 800 });
+      (p.lanes || []).slice(0, 3).forEach((ln, i) => {
+        const lx = 50 + i * 256;
+        const k = ln.color || ['sky', 'peach', 'coral'][i];
+        m.box(lx, 198, 238, 224, k, { t: ln.tint ?? 0.14, halftone: false });
+        m.tag(lx + 14, 224, ln.badge, k, { size: 13, t: 0.48 });
+        if (ln.example) m.text(lx + 14, 256, ln.example, { size: 13.5, weight: 700 });
+        m.prose(lx + 14, 284, ln.body, { size: 12.8, lh: 18, maxWidth: 210 });
+        if (ln.verdict) m.tag(lx + 14, 394, ln.verdict, k, { size: 12, t: 0.38 });
+        if (i < 2) m.arrow(lx + 239, 310, lx + 255, 310, { w: 2, size: 7 });
+      });
+
+      m.text(50, 452, p.methodsHeading || '2. Two Worked Methods', { size: 17, weight: 800 });
+      (p.methods || []).slice(0, 2).forEach((mt, i) => {
+        const mx = 50 + i * 385;
+        const k = mt.color || (i === 0 ? 'sky' : 'peach');
+        m.box(mx, 474, 365, 252, k, { t: mt.tint ?? (i === 0 ? 0.11 : 0.16), halftone: false });
+        m.text(mx + 18, 498, mt.title, { size: 15.5, weight: 800 });
+        m.prose(mx + 18, 524, mt.steps, { size: 13, lh: 20, maxWidth: 330 });
+        if (mt.takeaway) m.tag(mx + 18, 698, mt.takeaway, k, { size: 12 });
+      });
+
+      m.text(50, 754, p.trapsHeading || '3. Common Traps to Watch', { size: 17, weight: 800 });
+      m.box(50, 776, 750, 232, null, { halftone: false });
+      const traps = p.traps || [];
+      if (traps[0]) {
+        m.text(70, 802, traps[0].title, { size: 15, weight: 800 });
+        m.prose(70, 828, traps[0].body, { size: 13, lh: 20, maxWidth: 338 });
+        if (traps[0].badge) m.tag(70, 932, traps[0].badge, traps[0].color || 'coral', { size: 12 });
+        if (traps[0].rule) m.prose(70, 966, traps[0].rule, { size: 12.5, lh: 18, maxWidth: 338 });
+      }
+      m.line(425, 796, 425, 988, { w: 1.3, dash: '4 4', inkColor: m.GREY });
+      if (traps[1]) {
+        m.text(445, 802, traps[1].title, { size: 15, weight: 800 });
+        m.prose(445, 828, traps[1].body, { size: 13, lh: 20, maxWidth: 338 });
+        if (traps[1].badge) m.tag(445, 932, traps[1].badge, traps[1].color || 'blue', { size: 12 });
+        if (traps[1].rule) m.prose(445, 966, traps[1].rule, { size: 12.5, lh: 18, maxWidth: 338 });
+      }
+    },
+
+    /**
+     * 3. sidePlotContrast
+     * Top left step-prose column + wide right plot -> bottom 2 contrast panels with mini plots
+     */
+    sidePlotContrast(m, p, ctx) {
+      m.header(ctx.pageNum, ctx.totalPages, p.tag, p.title, p.subtitle);
+
+      const h = p.hero;
+      m.box(50, 168, 750, 420, h.color || 'sky', { t: h.tint ?? 0.1, halftone: false });
+      m.text(70, 194, h.heading, { size: 17, weight: 800 });
+      m.prose(70, 226, h.steps, { size: 12.8, lh: 19, maxWidth: 238 });
+      if (h.draw) {
+        h.draw(m, { x: 325, y: 224, w: 450, h: 336 });
+      }
+
+      m.text(50, 616, p.contrastHeading || '2. Side-by-Side Contrast', { size: 17, weight: 800 });
+      (p.contrasts || []).slice(0, 2).forEach((c, i) => {
+        const cx = 50 + i * 385;
+        const k = c.color || (i === 0 ? 'coral' : 'peach');
+        m.box(cx, 638, 365, 370, k, { t: c.tint ?? (i === 0 ? 0.1 : 0.14), halftone: false });
+        m.text(cx + 18, 662, c.title, { size: 15, weight: 800 });
+        m.prose(cx + 18, 688, c.body, { size: 12.8, lh: 18, maxWidth: 330 });
+        if (c.draw) {
+          c.draw(m, { x: cx + 24, y: 772, w: 316, h: 185 });
+        }
+        if (c.takeaway) {
+          m.tag(cx + 18, 982, c.takeaway, c.badgeColor || k, { size: 12 });
+        }
+      });
+    },
+
+    /**
+     * 4. threeColumnsPipeline
+     * Top 3 tall showcase columns -> middle 3-gate arrow pipeline -> bottom full-width edge-case band
+     */
+    threeColumnsPipeline(m, p, ctx) {
+      m.header(ctx.pageNum, ctx.totalPages, p.tag, p.title, p.subtitle);
+
+      (p.columns || []).slice(0, 3).forEach((col, i) => {
+        const bx = 50 + i * 256;
+        const k = col.color || ['sky', 'peach', 'coral'][i];
+        m.box(bx, 168, 238, 438, k, { t: col.tint ?? 0.14, halftone: false });
+        m.tag(bx + 119, 196, col.title, k, { size: 14, anchor: 'middle', t: 0.48 });
+        if (col.eq) m.text(bx + 119, 228, col.eq, { size: 12.5, weight: 700, anchor: 'middle' });
+        if (col.draw) {
+          col.draw(m, { x: bx + 24, y: 248, w: 190, h: 200 });
+        }
+        m.prose(bx + 16, 476, col.body, { size: 12.5, lh: 19.5, maxWidth: 206 });
+      });
+
+      m.text(50, 634, p.pipelineHeading || '2. Three-Gate Checklist', { size: 17, weight: 800 });
+      (p.gates || []).slice(0, 3).forEach((gt, i) => {
+        const gx = 50 + i * 256;
+        const k = gt.color || ['peach', 'sky', 'coral'][i];
+        m.box(gx, 656, 238, 166, k, { t: gt.tint ?? 0.16, halftone: false });
+        m.tag(gx + 14, 682, gt.badge, k, { size: 12.5, t: 0.48 });
+        m.text(gx + 14, 714, gt.heading, { size: 14.5, weight: 800 });
+        m.prose(gx + 14, 742, gt.body, { size: 12.5, lh: 19, maxWidth: 210 });
+        if (i < 2) m.arrow(gx + 239, 738, gx + 255, 738, { w: 2, size: 7 });
+      });
+
+      if (p.bottom) {
+        m.box(50, 844, 750, 166, p.bottom.color || null, { t: p.bottom.tint ?? 0.1, halftone: false });
+        m.text(70, 870, p.bottom.heading, { size: 16, weight: 800 });
+        const proseW = p.bottom.draw ? 430 : 710;
+        m.prose(70, 898, p.bottom.body, { size: 13, lh: 21, maxWidth: proseW });
+        if (p.bottom.draw) {
+          p.bottom.draw(m, { x: 520, y: 866, w: 258, h: 124 });
+        }
+      }
+    },
+
+    /**
+     * 5. alignedStack
+     * Top 3-row vertically aligned graph stack (shared x-guides) -> bottom 2 bug/dictionary cards
+     */
+    alignedStack(m, p, ctx) {
+      m.header(ctx.pageNum, ctx.totalPages, p.tag, p.title, p.subtitle);
+
+      const s = p.stack;
+      m.box(50, 168, 750, 560, s.color || 'sky', { t: s.tint ?? 0.08, halftone: false });
+      m.text(70, 194, s.heading, { size: 17, weight: 800 });
+      if (s.intro) {
+        m.prose(70, 218, s.intro, { size: 13, lh: 18, maxWidth: 710 });
+      }
+
+      const plotX = 330;
+      const plotW = 446;
+      const innerPad = 12;
+      const rowTop = 250;
+      const rowH = 148;
+      const rowGap = 12;
+      const xmin = s.xmin ?? 0;
+      const xmax = s.xmax ?? 6;
+      const sharedSx = x => plotX + innerPad + ((x - xmin) / (xmax - xmin)) * (plotW - innerPad * 2);
+
+      const rows = (s.rows || []).slice(0, 3);
+      rows.forEach((row, i) => {
+        const ry = rowTop + i * (rowH + rowGap);
+        const k = row.color || ['blue', 'coral', 'peach'][i];
+        m.box(68, ry, 246, rowH, k, { t: 0.16, halftone: false, rx: 5 });
+        m.tag(82, ry + 24, row.badge, k, { size: 12.5, t: 0.45 });
+        if (row.formula) m.text(82, ry + 52, row.formula, { size: 13.5, weight: 800 });
+        m.prose(82, ry + 76, row.body, { size: 12.2, lh: 17.5, maxWidth: 218 });
+
+        m.box(plotX, ry, plotW, rowH, null, { rx: 5, opaque: true });
+      });
+
+      (s.guides || []).forEach(g => {
+        const gxVal = typeof g === 'number' ? g : g.x;
+        const gx = sharedSx(gxVal);
+        m.line(gx, rowTop + 4, gx, rowTop + 3 * rowH + 2 * rowGap - 4, {
+          w: 1.25,
+          dash: '4 4',
+          inkColor: m.GREY
+        });
+        if (typeof g === 'object' && g.label) {
+          m.text(gx, rowTop - 9, g.label, { size: 11.5, weight: 700, anchor: 'middle', color: m.GREY });
+        }
+      });
+
+      rows.forEach((row, i) => {
+        const ry = rowTop + i * (rowH + rowGap);
+        if (row.draw) {
+          row.draw(m, { x: plotX + innerPad, y: ry + innerPad, w: plotW - innerPad * 2, h: rowH - innerPad * 2 }, { xmin, xmax, sx: sharedSx });
+        }
+      });
+
+      m.text(50, 750, p.cardsHeading || '2. Translation Dictionary & Common Bugs', { size: 17, weight: 800 });
+      (p.cards || []).slice(0, 2).forEach((card, i) => {
+        const cx = 50 + i * 385;
+        const k = card.color || (i === 0 ? 'peach' : 'coral');
+        m.box(cx, 772, 365, 238, k, { t: card.tint ?? 0.13, halftone: false });
+        m.text(cx + 18, 796, card.title, { size: 15.5, weight: 800 });
+        m.prose(cx + 18, 824, card.body, { size: 12.8, lh: 19, maxWidth: 330 });
+        if (card.takeaway) m.tag(cx + 18, 982, card.takeaway, k, { size: 12 });
+      });
+    },
+
+    /**
+     * 6. bugAndStrip
+     * Top 2 Spot-the-Bug cards -> middle full-width visual -> bottom number-line / ordering strip
+     */
+    bugAndStrip(m, p, ctx) {
+      m.header(ctx.pageNum, ctx.totalPages, p.tag, p.title, p.subtitle);
+
+      m.text(50, 174, p.bugsHeading || '1. Spot the Bug: Fix the Habit', { size: 17, weight: 800 });
+      (p.bugs || []).slice(0, 2).forEach((b, i) => {
+        const bx = 50 + i * 385;
+        const k = b.color || (i === 0 ? 'coral' : 'peach');
+        m.box(bx, 194, 365, 240, k, { t: b.tint ?? 0.13, halftone: false });
+        m.tag(bx + 16, 220, b.badge || (i === 0 ? 'Bug A' : 'Bug B'), k, { size: 12.5, t: 0.45 });
+        m.text(bx + 16, 250, b.title, { size: 15, weight: 800 });
+        m.prose(bx + 16, 276, b.body, { size: 12.8, lh: 18.5, maxWidth: 332 });
+        if (b.fix) m.tag(bx + 16, 406, b.fix, b.fixColor || 'sky', { size: 12 });
+      });
+
+      const v = p.visual;
+      m.box(50, 456, 750, 326, v.color || 'sky', { t: v.tint ?? 0.1, halftone: false });
+      m.text(70, 482, v.heading, { size: 17, weight: 800 });
+      if (v.intro) {
+        m.prose(70, 506, v.intro, { size: 13, lh: 18.5, maxWidth: 710 });
+      }
+      if (v.draw) {
+        v.draw(m, { x: 74, y: 552, w: 702, h: 212 });
+      }
+
+      const st = p.strip;
+      m.box(50, 804, 750, 206, st.color || null, { t: st.tint ?? 0.1, halftone: false });
+      m.text(70, 830, st.heading, { size: 16, weight: 800 });
+      if (st.body) {
+        m.prose(70, 856, st.body, { size: 13, lh: 19, maxWidth: 710 });
+      }
+      if (st.draw) {
+        st.draw(m, { x: 74, y: 924, w: 702, h: 72 });
+      } else if (st.ticks && st.ticks.length) {
+        const lineY = 964;
+        const leftX = 110;
+        const rightX = 740;
+        m.line(leftX, lineY, rightX, lineY, { w: 2 });
+        const n = st.ticks.length;
+        const xs = st.ticks.map((_, idx) => leftX + 40 + ((rightX - leftX - 80) * idx) / Math.max(n - 1, 1));
+        const highlights = st.highlights || (st.highlight ? [{ range: st.highlight, color: st.highlightColor, label: st.highlightLabel }] : []);
+        highlights.forEach(hi => {
+          if (!hi.range || hi.range.length !== 2) return;
+          const [i0, i1] = hi.range;
+          m.box(xs[i0], lineY - 6, xs[i1] - xs[i0], 12, hi.color || st.highlightColor || 'coral', {
+            t: 0.7, rx: 0, bwPat: 'bw-cross'
+          });
+          if (hi.label) {
+            m.text((xs[i0] + xs[i1]) / 2, lineY + 22, hi.label, {
+              size: 12.5, weight: 800, anchor: 'middle'
+            });
+          }
+        });
+        st.ticks.forEach((tk, idx) => {
+          const tx = xs[idx];
+          m.line(tx, lineY - 8, tx, lineY + 8, { w: 2 });
+          m.text(tx, lineY - 22, tk, { size: 12, weight: 700, anchor: 'middle' });
+        });
+      }
+    }
+  };
+
+  // =========================================================================
+  // Zero-Boilerplate Packet Mount (CSS + Toolbar + ?bw=1 Mode Sync)
+  // =========================================================================
+  function injectStyles() {
+    if (document.getElementById('packet-engine-styles')) return;
+    const style = document.createElement('style');
+    style.id = 'packet-engine-styles';
+    style.textContent = `
+      @page { size: letter; margin: 0; }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        padding: 24px 0 48px;
+        background: #23272d;
+        font-family: 'Nunito', sans-serif;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 24px;
+      }
+      .toolbar {
+        position: sticky;
+        top: 12px;
+        z-index: 100;
+        background: rgba(35, 39, 45, 0.94);
+        backdrop-filter: blur(8px);
+        border: 1px solid rgba(255, 255, 255, 0.14);
+        border-radius: 999px;
+        padding: 8px 16px;
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        color: #f3f4f6;
+        font-size: 14px;
+        box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+      }
+      .toolbar button {
+        border: 1px solid rgba(255, 255, 255, 0.25);
+        background: #333942;
+        color: #fff;
+        font-family: 'Nunito', sans-serif;
+        font-weight: 700;
+        font-size: 13px;
+        padding: 6px 14px;
+        border-radius: 999px;
+        cursor: pointer;
+      }
+      .toolbar button.active {
+        background: #f48c72;
+        color: #1a1f24;
+        border-color: #f48c72;
+      }
+      .toolbar button.bw-active {
+        background: #ffffff;
+        color: #1a1f24;
+        border-color: #ffffff;
+      }
+      .pages {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 24px;
+      }
+      svg.page {
+        width: 850px;
+        height: 1100px;
+        display: block;
+        box-shadow: 0 12px 36px rgba(0, 0, 0, 0.4);
+        background: rgb(251, 245, 230);
+      }
+      body.bw svg.page {
+        background: #ffffff;
+      }
+      @media print {
+        body {
+          margin: 0;
+          padding: 0;
+          background: #ffffff;
+          gap: 0;
+        }
+        .no-print { display: none !important; }
+        .pages { gap: 0; }
+        svg.page {
+          width: 8.5in;
+          height: 11in;
+          box-shadow: none;
+          break-after: page;
+          page-break-after: always;
+        }
+        svg.page:last-child {
+          break-after: auto;
+          page-break-after: auto;
+        }
+      }
+    `;
+    document.head.appendChild(style);
+  }
+
+  function mount(config) {
+    injectStyles();
+    const pages = config.pages || [];
+    const totalPages = pages.length;
+
+    if (config.documentTitle) {
+      document.title = config.documentTitle;
+    }
+
+    let toolbar = document.querySelector('.toolbar');
+    if (!toolbar) {
+      toolbar = document.createElement('div');
+      toolbar.className = 'toolbar no-print';
+      const label = config.toolbarLabel ||
+        `<strong>${[config.course, config.unit].filter(Boolean).join(' · ')}:</strong> ${config.title || ''} (${totalPages} pages)`;
+      toolbar.innerHTML = `
+        <span>${label}</span>
+        <button id="btn-color" class="active">Color Edition</button>
+        <button id="btn-bw">B&amp;W Photocopy</button>
+        <button id="btn-print">Print / Save PDF</button>
+      `;
+      document.body.prepend(toolbar);
+    }
+
+    let container = document.getElementById('pages');
+    if (!container) {
+      container = document.createElement('div');
+      container.className = 'pages';
+      container.id = 'pages';
+      document.body.appendChild(container);
+    }
+
+    function renderAll(bw) {
+      document.body.classList.toggle('bw', bw);
+      const btnColor = document.getElementById('btn-color');
+      const btnBw = document.getElementById('btn-bw');
+      if (btnColor) btnColor.className = bw ? '' : 'active';
+      if (btnBw) btnBw.className = bw ? 'bw-active' : '';
+
+      container.innerHTML = '';
+      pages.forEach((pageSpec, idx) => {
+        const svg = el('svg', { class: 'page', viewBox: '0 0 850 1100' }, container);
+        const m = createArtist(svg, bw, config);
+        const ctx = { pageNum: idx + 1, totalPages, bw, config };
+
+        if (typeof pageSpec === 'function') {
+          pageSpec(m, ctx);
+        } else if (pageSpec && pageSpec.skeleton && skeletons[pageSpec.skeleton]) {
+          skeletons[pageSpec.skeleton](m, pageSpec, ctx);
+        } else {
+          throw new Error(`PacketEngine: unknown skeleton "${pageSpec && pageSpec.skeleton}" on page ${idx + 1}`);
+        }
+        if (Array.isArray(config.subway) && !(pageSpec && pageSpec.noSubway)) {
+          m.subwayBar(config.subway, ctx.pageNum, config.subwayOpts || {});
+        }
+      });
+    }
+
+    const setMode = bw => {
+      const url = new URL(window.location);
+      if (bw) url.searchParams.set('bw', '1');
+      else url.searchParams.delete('bw');
+      history.replaceState(null, '', url);
+      renderAll(bw);
+    };
+
+    global.setMode = setMode;
+    const btnColor = document.getElementById('btn-color');
+    const btnBw = document.getElementById('btn-bw');
+    const btnPrint = document.getElementById('btn-print');
+    if (btnColor) btnColor.onclick = () => setMode(false);
+    if (btnBw) btnBw.onclick = () => setMode(true);
+    if (btnPrint) btnPrint.onclick = () => window.print();
+
+    const initialBw = new URLSearchParams(window.location.search).get('bw') === '1';
+    renderAll(initialBw);
+    return { setMode, renderAll };
+  }
+
+  global.PacketEngine = {
+    PAPER_COLOR,
+    INK_COLOR,
+    INK_BW,
+    ABS,
+    JOB,
+    pmFlat,
+    measure,
+    wrapLines,
+    makeTint,
+    createArtist,
+    skeletons,
+    mount
+  };
+})(window);
+[source: press/workshop-kit.js — verbatim from Judy's kit]
+
+/**
+ * Judy's Birds Algebra 1 Diagram Workshop — Retrofuture Gen 05 Stock 0 Press Add-on
+ * (`workshop-kit.js`)
+ * Load right AFTER `packet-engine.js` and `retrofuture-packet-theme.js`.
+ *
+ * Catches `packet-engine.js` cleanly up to the modern Retrofuture Gen 05 pipeline
+ * without modifying `packet-engine.js`:
+ *  - Stock 0 mild cotton paper (#F5F2EC) w/ subtle deckle edge & corner crop marks
+ *  - Exact 4-drum inks (Coral #F15C5A, Sky-Blue #5A9BE0, Seafoam #C1D2D3, Slate #3C4954)
+ *  - Zero black cartoon outlines on flat color cards & plaques (2px multiply drum slip)
+ *  - Lineless Ron Cobb / 1974 NASA semiotic plaques w/ cotton-paper knockout Menlo/JetBrains Mono
+ *  - 45-degree engraved diagonal SVG printlines for inequalities, rays & area tiles
+ *  - Clipped `Alg.plot` (auto-ticks, big-scale grid guard, tick-occlusion cleanup),
+ *    `Alg.ineqLine`, `Alg.areaBox`, and 2B graphite `Alg.pencil` notes
+ *  - Toolbar "Save PNG (2x)" button + live DOM `getBBox()` "✓ Clean Plate" audit badge
+ */
+(function (global) {
+  'use strict';
+
+  const NS = 'http://www.w3.org/2000/svg';
+  const PAL = {
+    paper:     '#F5F2EC',
+    paperEdge: '#ECE7DD',
+    coralLit:  '#F58B86',
+    coralMid:  '#F15C5A',
+    coralDark: '#C93E3E',
+    blueLit:   '#9DC4E8',
+    blueMid:   '#5A9BE0',
+    blueDark:  '#396DB0',
+    seaLit:    '#DCE5E5',
+    seaMid:    '#C1D2D3',
+    seaDark:   '#8EA6AC',
+    sandLit:   '#F2ECE2',
+    sandMid:   '#E5DACB',
+    sandDark:  '#B5A48F',
+    ink:       '#3C4954',
+    soft:      '#606E79',
+    graphite:  '#4E5862',
+    hairline:  'rgba(60, 73, 84, 0.18)',
+  };
+
+  const FONT_SANS = "'Nunito', 'Avenir Next', 'Helvetica Neue', system-ui, sans-serif";
+  const FONT_MONO = "'JetBrains Mono', 'Menlo', 'SF Mono', ui-monospace, monospace";
+  const FONT_HAND = "'Caveat', 'Bradley Hand', Georgia, serif";
+
+  // Verified California Algebra 1 (+ SAP prerequisite bridge) codes from press/ca-graph/INDEX.md
+  const CA_ALG1_CODES = new Set([
+    '7.EE.B.4', '8.EE.B.6', '8.EE.C.8',
+    'HSA-APR.A.1', 'HSA-CED.A.1', 'HSA-CED.A.2', 'HSA-CED.A.3',
+    'HSA-REI.B.3', 'HSA-REI.B.4', 'HSA-REI.B.4.b', 'HSA-REI.C.6',
+    'HSA-REI.D.10', 'HSA-REI.D.11', 'HSA-REI.D.12',
+    'HSA-SSE.A.2', 'HSA-SSE.B.3', 'HSA-SSE.B.3.a', 'HSA-SSE.B.3.b', 'HSA-SSE.B.3.c',
+    'HSF-BF.B.3', 'HSF-IF.A.1', 'HSF-IF.A.2', 'HSF-IF.B.4', 'HSF-IF.B.6',
+    'HSF-IF.C.7', 'HSF-IF.C.7.a', 'HSF-IF.C.7.b', 'HSF-IF.C.7.e',
+    'HSF-IF.C.8', 'HSF-IF.C.8.a', 'HSF-IF.C.8.b', 'HSF-IF.C.9',
+    'HSF-LE.A.1', 'HSF-LE.A.1.b', 'HSF-LE.A.1.c', 'HSF-LE.A.2', 'HSF-LE.A.3', 'HSF-LE.B.5',
+    'HSS-ID.C.7'
+  ]);
+  let activeConfig = {};
+
+  let clipCounter = 0;
+
+  function el(tag, attrs, parent) {
+    const node = document.createElementNS(NS, tag);
+    for (const k in attrs) {
+      if (attrs[k] !== undefined && attrs[k] !== null) node.setAttribute(k, attrs[k]);
+    }
+    if (parent) parent.appendChild(node);
+    return node;
+  }
+
+  function clamp(v, lo, hi) {
+    return Math.max(lo, Math.min(hi, v));
+  }
+
+  function niceStep(span, maxTicks) {
+    const raw = span / Math.max(2, maxTicks);
+    const mag = Math.pow(10, Math.floor(Math.log10(raw)));
+    const norm = raw / mag;
+    if (norm <= 1.2) return mag;
+    if (norm <= 2.4) return 2 * mag;
+    if (norm <= 5.5) return 5 * mag;
+    return 10 * mag;
+  }
+
+  function fmtTick(v) {
+    if (Math.abs(v) < 1e-9) return '0';
+    return String(Math.round(v * 100) / 100);
+  }
+
+  function ensureClip(m, rect) {
+    const svg = m.bgLayer.ownerSVGElement;
+    const defs = svg.querySelector('defs') || el('defs', {}, svg);
+    const id = 'alg-clip-' + (++clipCounter);
+    const cp = el('clipPath', { id }, defs);
+    el('rect', { x: rect.x, y: rect.y, width: rect.w, height: rect.h }, cp);
+    return id;
+  }
+
+  // =========================================================================
+  // Retrofuture Gen 05 SVG Pattern Defs (45° Engraved Printlines + Deckle)
+  // =========================================================================
+  function ensureRetroDefs(svg) {
+    if (svg.querySelector('#retro-gen05-defs')) return;
+    const defs = svg.querySelector('defs') || el('defs', {}, svg);
+    const g = el('g', { id: 'retro-gen05-defs' }, defs);
+
+    // Warm cotton deckle edge vignette
+    const vg = el('radialGradient', { id: 'retro-deckle', cx: '50%', cy: '50%', r: '72%' }, defs);
+    el('stop', { offset: '0%', 'stop-color': PAL.paper, 'stop-opacity': '0' }, vg);
+    el('stop', { offset: '100%', 'stop-color': PAL.paperEdge, 'stop-opacity': '0.55' }, vg);
+
+    // 45° engraved diagonal printline patterns per drum
+    const specs = [
+      ['retro-hatch-coral',   '#F9DFDD', PAL.coralMid, 0.28, 7],
+      ['retro-hatch-blue',    '#E1EEF9', PAL.blueMid,  0.28, 7],
+      ['retro-hatch-sky',     '#E6EFEF', PAL.seaDark,  0.30, 7],
+      ['retro-hatch-peach',   '#F3EAE0', PAL.sandDark, 0.30, 7],
+      ['retro-hatch-subtle',  'none',    PAL.ink,      0.06, 9],
+    ];
+    specs.forEach(([id, bg, stroke, op, step]) => {
+      const pat = el('pattern', {
+        id, width: step, height: step,
+        patternUnits: 'userSpaceOnUse',
+        patternTransform: 'rotate(45)'
+      }, defs);
+      if (bg !== 'none') el('rect', { width: step, height: step, fill: bg }, pat);
+      el('line', {
+        x1: 0, y1: 0, x2: 0, y2: step,
+        stroke, 'stroke-width': 1.25, 'stroke-opacity': op
+      }, pat);
+    });
+    void g;
+  }
+
+  // Exact Stock 0 drum color map (cards vs solid plaques vs plot ink)
+  const CARD_FILL = {
+    sky:   '#E7EFEF',   // airy seafoam-cotton wash
+    blue:  '#E1EDF8',   // pale sky-blue wash
+    coral: '#FBE4E2',   // sun-washed coral paper wash
+    peach: '#F1EAE0',   // warm sand-cotton wash
+  };
+  const PLAQUE_BG = {
+    coral: PAL.coralMid,
+    blue:  PAL.blueMid,
+    sky:   '#5F88A8',
+    peach: '#53626E',
+  };
+  const DRUM_INK = {
+    coral: PAL.coralMid,
+    blue:  PAL.blueMid,
+    sky:   '#4E84B5',
+    peach: '#B86E52',
+  };
+  const ACCENT_BAR = {
+    coral: PAL.coralMid,
+    blue:  PAL.blueMid,
+    sky:   PAL.seaDark,
+    peach: PAL.coralLit,
+  };
+
+  // Measure monospace text width reliably for lineless Ron Cobb plaques
+  const _mCtx = document.createElement('canvas').getContext('2d');
+  function measureMono(s, size) {
+    _mCtx.font = `700 ${size}px ${FONT_MONO}`;
+    return Math.ceil(_mCtx.measureText(String(s)).width);
+  }
+
+  // =========================================================================
+  // Retrofuture Gen 05 Artist Decorator (Wraps PacketEngine artist cleanly)
+  // =========================================================================
+  function retrofyArtist(m, svg, bw, pageSpec) {
+    ensureRetroDefs(svg);
+    const stdCode = String((pageSpec && pageSpec.standard) || activeConfig.standard || '').trim();
+    const isGuess = Boolean((pageSpec && pageSpec.standardGuess) || activeConfig.standardGuess);
+    const stdNote = String((pageSpec && pageSpec.standardNote) || activeConfig.standardNote || '').trim();
+    svg.dataset.standard = stdCode;
+    svg.dataset.standardGuess = isGuess ? '1' : '0';
+    if (stdNote) svg.dataset.standardNote = stdNote;
+
+    // 1. Paper stock + deckle + subtle crop marks
+    const bgRect = m.bgLayer.querySelector('rect[width="850"][height="1100"]');
+    if (!bw && bgRect) {
+      bgRect.setAttribute('fill', PAL.paper);
+      el('rect', { x: 0, y: 0, width: 850, height: 1100, fill: 'url(#retro-deckle)' }, m.bgLayer);
+      // 2px crisp drum slip (replacing old 3.5px Riso slip)
+      m.colorLayer.setAttribute('transform', 'translate(2, 2)');
+    }
+
+    // 4-corner 1974 press crop marks (subtle in both Color & B&W)
+    const cropColor = bw ? '#9ca3af' : 'rgba(60, 73, 84, 0.34)';
+    const drawCrop = (cx, cy, dx, dy) => {
+      el('line', { x1: cx + dx * 6, y1: cy, x2: cx + dx * 20, y2: cy, stroke: cropColor, 'stroke-width': 1 }, m.bgLayer);
+      el('line', { x1: cx, y1: cy + dy * 6, x2: cx, y2: cy + dy * 20, stroke: cropColor, 'stroke-width': 1 }, m.bgLayer);
+    };
+    drawCrop(28, 28, -1, -1);
+    drawCrop(822, 28, 1, -1);
+    drawCrop(28, 1072, -1, 1);
+    drawCrop(822, 1072, 1, 1);
+
+    // Subtle registration '+' marks on left/right margin midpoints
+    const drawPlus = (px, py) => {
+      el('line', { x1: px - 5, y1: py, x2: px + 5, y2: py, stroke: cropColor, 'stroke-width': 1 }, m.bgLayer);
+      el('line', { x1: px, y1: py - 5, x2: px, y2: py + 5, stroke: cropColor, 'stroke-width': 1 }, m.bgLayer);
+    };
+    drawPlus(24, 550);
+    drawPlus(826, 550);
+
+    // Shield Algebra 1 "x-int" / "y-int" from PacketEngine's AP Calc integral (∫) prettifier
+    const origText = m.text.bind(m);
+    m.text = function (x, y, s, o = {}) {
+      const safe = typeof s === 'string' ? s.replace(/\b([xy]-int)(?=[ (\[,.:;]|$)/gi, '$1\u200B') : s;
+      return origText(x, y, safe, o);
+    };
+
+    // Keep ?bw=1 photocopy mode crisp and untouched except Stock 0 header/crop marks + CA standard badge
+    if (bw) {
+      const origHeaderBw = m.header.bind(m);
+      m.header = function (pageNum, totalPages, tagText, title, subtitle) {
+        origHeaderBw(pageNum, totalPages, tagText, title, subtitle);
+        const badgeText = !stdCode ? 'MISSING CA STANDARD' : isGuess ? `GUESS · CA ${stdCode}` : `CA · ${stdCode}`;
+        const bwW = measureMono(badgeText, 9.8) + 18;
+        el('rect', {
+          x: 800 - bwW, y: 74, width: bwW, height: 19, rx: 3,
+          fill: '#ffffff', stroke: '#111827', 'stroke-width': isGuess || !stdCode ? 1.6 : 1.1,
+          'stroke-dasharray': isGuess ? '4 2' : 'none'
+        }, m.inkLayer);
+        el('text', {
+          x: 800 - bwW / 2, y: 84, fill: '#111827',
+          'font-family': FONT_MONO, 'font-weight': 700, 'font-size': 9.8,
+          'text-anchor': 'middle', 'dominant-baseline': 'central'
+        }, m.wordLayer).textContent = badgeText;
+      };
+      return m;
+    }
+
+    // Override ink & tint for exact Gen 05 4-drum Stock 0 colors
+    m.INK = PAL.ink;
+    m.GREY = PAL.soft;
+    m.PAPER_HEX = PAL.paper;
+
+    const origInk = m.ink.bind(m);
+    m.ink = function (k, t) {
+      return DRUM_INK[k] || origInk(k, t);
+    };
+
+    const origBox = m.box.bind(m);
+    m.box = function (x, y, w, h, k, o = {}) {
+      const rx = o.rx !== undefined ? o.rx : 5;
+      // Large layout cards & panels -> lineless cotton-drum wash (ZERO black cartoon outlines!)
+      const isCard = w >= 160 && h >= 70;
+      if (isCard && !o.forceStroke) {
+        if (k && CARD_FILL[k]) {
+          // Subtle 2px offset paper-press tint block, zero dark outline
+          el('rect', { x, y, width: w, height: h, rx, fill: CARD_FILL[k] }, m.colorLayer);
+          // Whisper-light 45° engraved top accent rail (4px tall) for crisp Swiss architecture
+          el('rect', {
+            x, y, width: w, height: 4, rx: 2,
+            fill: ACCENT_BAR[k] || PAL.seaDark, opacity: 0.72
+          }, m.inkLayer);
+          // Delicate architectural hairline (never heavy black stroke)
+          el('rect', {
+            x, y, width: w, height: h, rx,
+            fill: 'none', stroke: PAL.hairline, 'stroke-width': 1
+          }, m.inkLayer);
+        } else if (o.opaque) {
+          // Clean inset cotton card (rate tables, etc.)
+          el('rect', { x, y, width: w, height: h, rx, fill: '#FAF8F4' }, m.inkLayer);
+          el('rect', {
+            x, y, width: w, height: h, rx,
+            fill: 'none', stroke: 'rgba(60, 73, 84, 0.24)', 'stroke-width': 1.15
+          }, m.inkLayer);
+        } else {
+          // Neutral cotton band (bottom strip / traps)
+          el('rect', { x, y, width: w, height: h, rx, fill: '#EFEBE2' }, m.colorLayer);
+          el('rect', {
+            x, y, width: w, height: h, rx,
+            fill: 'none', stroke: PAL.hairline, 'stroke-width': 1
+          }, m.inkLayer);
+        }
+        return;
+      }
+      // Small graphic bars / area-box cells
+      if (k && o.retroHatch) {
+        const hid = `retro-hatch-${k}`;
+        el('rect', { x, y, width: w, height: h, rx, fill: `url(#${hid})` }, m.colorLayer);
+        if (!o.noInk) {
+          el('rect', {
+            x, y, width: w, height: h, rx,
+            fill: 'none', stroke: 'rgba(60, 73, 84, 0.32)', 'stroke-width': o.w || 1.2
+          }, m.inkLayer);
+        }
+        return;
+      }
+      if (k && o.noInk) {
+        el('rect', { x, y, width: w, height: h, rx, fill: DRUM_INK[k] || PAL.coralMid, opacity: o.t ?? 0.55 }, m.colorLayer);
+        return;
+      }
+      return origBox(x, y, w, h, k, { ...o, inkColor: o.inkColor || PAL.ink });
+    };
+
+    // Lineless Ron Cobb / 1974 NASA semiotic plaque with cotton-paper knockout monospace type
+    m.tag = function (x, y, s, k, o = {}) {
+      const text = String(s || '');
+      const isMono = o.mono !== false;
+      const size = Math.max(9.5, (o.size || 12) - (isMono ? 1.1 : 0));
+      const padX = o.padX ?? 11;
+      const measured = isMono ? measureMono(text, size) : m.measure(text, size, 700);
+      const w = o.width || measured + padX * 2;
+      const h = (o.size || 12) + 9;
+      const left = o.anchor === 'end' ? x - w : o.anchor === 'middle' ? x - w / 2 : x;
+      const bg = PLAQUE_BG[k] || PAL.ink;
+
+      // Solid lineless drum pill (ZERO black outline!)
+      el('rect', {
+        x: left, y: y - h / 2, width: w, height: h, rx: o.rx ?? 4,
+        fill: bg
+      }, m.inkLayer);
+      // Subtle inner cotton hairline on larger badges (1974 NASA badge feel)
+      if (w >= 64 && h >= 21) {
+        el('rect', {
+          x: left + 2.5, y: y - h / 2 + 2.5, width: w - 5, height: h - 5, rx: 2.5,
+          fill: 'none', stroke: PAL.paper, 'stroke-opacity': 0.32, 'stroke-width': 0.9
+        }, m.inkLayer);
+      }
+
+      const t = el('text', {
+        x: left + w / 2, y: y + 0.5,
+        fill: PAL.paper,
+        'font-family': isMono ? FONT_MONO : FONT_SANS,
+        'font-weight': 700,
+        'font-size': size,
+        'text-anchor': 'middle',
+        'dominant-baseline': 'central',
+        'letter-spacing': isMono ? '0.02em' : '0'
+      }, m.wordLayer);
+      const supMap = { '0': '⁰', '1': '¹', '2': '²', '3': '³', '4': '⁴', '5': '⁵', '6': '⁶', '7': '⁷', '8': '⁸', '9': '⁹', 'n': 'ⁿ', 'x': 'ˣ', '-': '⁻', '+': '⁺' };
+      const pretty = (global.PacketEngine ? global.PacketEngine.pmFlat(text) : text)
+        .replace(/\^([0-9nx+-]+)/g, (_, exp) => [...exp].map(ch => supMap[ch] || ch).join(''));
+      t.textContent = pretty;
+      return w;
+    };
+
+    // Retrofuture Gen 05 proof-sheet header & footer
+    m.header = function (pageNum, totalPages, tagText, title, subtitle) {
+      // Top proof registration line (Magic Word badge + REQUIRED CA standard plaque + Menlo proof spec)
+      const wTag = m.tag(50, 62, String(tagText || 'ALGEBRA 1').toUpperCase(), 'coral', { size: 11.2 });
+
+      if (!stdCode) {
+        m.tag(50 + wTag + 8, 62, 'MISSING CA STANDARD', 'coral', { size: 10.6 });
+      } else if (isGuess) {
+        // Distinct amber-outlined flagged plaque for best-guess standard inference
+        const gTxt = `FLAG · GUESS: CA ${stdCode}`;
+        const gSize = 10.2;
+        const gW = measureMono(gTxt, gSize) + 20;
+        const gH = 20.5;
+        const gx = 50 + wTag + 8;
+        el('rect', {
+          x: gx, y: 62 - gH / 2, width: gW, height: gH, rx: 4,
+          fill: '#FBE4E2', stroke: PAL.coralDark, 'stroke-width': 1.5, 'stroke-dasharray': '4 2'
+        }, m.inkLayer);
+        el('text', {
+          x: gx + gW / 2, y: 62.5, fill: PAL.coralDark,
+          'font-family': FONT_MONO, 'font-weight': 700, 'font-size': gSize,
+          'text-anchor': 'middle', 'dominant-baseline': 'central', 'letter-spacing': '0.02em'
+        }, m.wordLayer).textContent = gTxt;
+      } else {
+        m.tag(50 + wTag + 8, 62, `CA · ${stdCode}`, 'peach', { size: 10.6 });
+      }
+
+      const rightText = `JUDY'S BIRDS // GEN 05 · P.${pageNum}/${totalPages}`;
+      el('text', {
+        x: 800, y: 62,
+        fill: PAL.soft,
+        'font-family': FONT_MONO,
+        'font-weight': 700,
+        'font-size': 10.2,
+        'text-anchor': 'end',
+        'dominant-baseline': 'central',
+        'letter-spacing': '0.05em'
+      }, m.wordLayer).textContent = rightText;
+
+      // Bold Swiss headline + crisp subtitle
+      const titleNode = m.text(50, 102, title || '', { size: 27, weight: 900, anchor: 'start', color: PAL.ink });
+      titleNode.setAttribute('letter-spacing', '-0.015em');
+      m.text(50, 133, subtitle || '', { size: 14, weight: 600, anchor: 'start', color: PAL.soft });
+
+      // Crisp 1.2px architectural hairline + coral datum pip at left
+      el('rect', { x: 50, y: 150, width: 28, height: 3, fill: PAL.coralMid }, m.inkLayer);
+      el('line', { x1: 84, y1: 151.5, x2: 800, y2: 151.5, stroke: 'rgba(60,73,84,0.22)', 'stroke-width': 1.2 }, m.inkLayer);
+
+      // Footer (mandatory judysbirds.org + CC BY 4.0 CA Knowledge Graph attribution)
+      el('line', { x1: 50, y1: 1026, x2: 800, y2: 1026, stroke: 'rgba(60,73,84,0.18)', 'stroke-width': 1 }, m.inkLayer);
+      el('text', {
+        x: 50, y: 1044,
+        fill: PAL.soft,
+        'font-family': FONT_MONO,
+        'font-weight': 600,
+        'font-size': 10.0,
+        'text-anchor': 'start',
+        'dominant-baseline': 'central',
+        'letter-spacing': '0.04em'
+      }, m.wordLayer).textContent = "JUDY'S BIRDS · JUDYSBIRDS.ORG · US LETTER 8.5×11";
+
+      el('text', {
+        x: 800, y: 1044,
+        fill: PAL.soft,
+        'font-family': FONT_MONO,
+        'font-weight': 700,
+        'font-size': 9.8,
+        'text-anchor': 'end',
+        'dominant-baseline': 'central',
+        'letter-spacing': '0.04em'
+      }, m.wordLayer).textContent = 'CA GRAPH · LEARNING COMMONS (CC BY 4.0)';
+    };
+
+    return m;
+  }
+
+  // =========================================================================
+  // 1. Alg.plot(m, r, spec): Clipped Coordinate Plane w/ Stock 0 Printlines
+  // =========================================================================
+  function plot(m, r, spec = {}) {
+    const [xmin, xmax] = Array.isArray(spec.x) ? spec.x : [-5, 5];
+    const [ymin, ymax] = Array.isArray(spec.y) ? spec.y : [-5, 5];
+    const compact = r.w < 210 || r.h < 155;
+    const padL = spec.padL ?? (compact ? 12 : 20);
+    const padR = spec.padR ?? (compact ? 10 : 14);
+    const padT = spec.padT ?? (compact ? 10 : 14);
+    const padB = spec.padB ?? (compact ? 14 : 20);
+
+    const px = r.x + padL;
+    const py = r.y + padT;
+    const pw = Math.max(40, r.w - padL - padR);
+    const ph = Math.max(40, r.h - padT - padB);
+
+    // Subtle cotton plot stage on color sheets for crisp figure-ground contrast
+    if (!m.bw && !compact) {
+      el('rect', {
+        x: px - 4, y: py - 4, width: pw + 8, height: ph + 8, rx: 4,
+        fill: '#FAF8F4', stroke: 'rgba(60,73,84,0.14)', 'stroke-width': 1
+      }, m.bgLayer);
+    }
+
+    const minXStep = niceStep(xmax - xmin, Math.max(3, Math.floor(pw / (compact ? 34 : 36))));
+    const minYStep = niceStep(ymax - ymin, Math.max(3, Math.floor(ph / (compact ? 28 : 30))));
+    const xStep = Math.max(minXStep, spec.xStep || spec.ticks || minXStep);
+    const yStep = Math.max(minYStep, spec.yStep || spec.ticks || minYStep);
+
+    const ax = m.axes(px, py, pw, ph, xmin, xmax, ymin, ymax, {
+      grid: spec.grid !== false,
+      xStep: Math.max(minXStep / 2, spec.gridStep || xStep),
+      yStep: Math.max(minYStep / 2, spec.gridStep || yStep),
+      xLabel: spec.xLabel ?? 'x',
+      yLabel: spec.yLabel ?? 'y'
+    });
+
+    const placedTags = [];
+    const tickLabels = [];
+    const registerBox = (cx, cy, w, h) => placedTags.push({ cx, cy, w, h });
+    const xLblStr = spec.xLabel ?? 'x';
+    const xLblW = xLblStr ? xLblStr.length * 7.5 + 8 : 0;
+    if (xLblStr !== '') registerBox(px + pw - 4 - xLblW / 2, ax.y0 - 11, xLblW, 14);
+    if (spec.yLabel !== '') registerBox(ax.x0 + 12, py + 8, 16, 14);
+
+    if (spec.showTicks !== false) {
+      const tSize = compact ? 9 : 10;
+      const xTickY = ax.y0 + 11 <= r.y + r.h - 2 ? ax.y0 + 11 : ax.y0 - 11;
+      for (let gx = Math.ceil(xmin / xStep) * xStep; gx <= xmax + 1e-9; gx += xStep) {
+        if (Math.abs(gx) < 1e-9) continue;
+        const tx = ax.sx(gx);
+        if (tx < px + 10 || tx > px + pw - 10) continue;
+        if (Math.abs(tx - ax.x0) < 14) continue;
+        const lbl = fmtTick(gx);
+        m.line(tx, ax.y0 - 3, tx, ax.y0 + 3, { w: 1.15, inkColor: m.GREY });
+        const node = el('text', {
+          x: tx, y: xTickY, fill: m.GREY,
+          'font-family': FONT_MONO, 'font-weight': 600, 'font-size': tSize,
+          'text-anchor': 'middle', 'dominant-baseline': 'central'
+        }, m.wordLayer);
+        node.textContent = lbl;
+        const tw = lbl.length * 6.8 + 6;
+        tickLabels.push({ node, cx: tx, cy: xTickY, w: tw, h: 14 });
+        registerBox(tx, xTickY, tw, 13);
+      }
+      const yTickLeft = ax.x0 - 8 > px + 14;
+      const yTickX = yTickLeft ? ax.x0 - 7 : ax.x0 + 7;
+      const yAnchor = yTickLeft ? 'end' : 'start';
+      for (let gy = Math.ceil(ymin / yStep) * yStep; gy <= ymax + 1e-9; gy += yStep) {
+        if (Math.abs(gy) < 1e-9) continue;
+        const ty = ax.sy(gy);
+        if (ty < py + 10 || ty > py + ph - 10) continue;
+        if (Math.abs(ty - ax.y0) < 13) continue;
+        const lbl = fmtTick(gy);
+        const tw = lbl.length * 6.8 + 6;
+        m.line(ax.x0 - 3, ty, ax.x0 + 3, ty, { w: 1.15, inkColor: m.GREY });
+        const node = el('text', {
+          x: yTickX, y: ty, fill: m.GREY,
+          'font-family': FONT_MONO, 'font-weight': 600, 'font-size': tSize,
+          'text-anchor': yAnchor, 'dominant-baseline': 'central'
+        }, m.wordLayer);
+        node.textContent = lbl;
+        const tcx = yTickLeft ? yTickX - tw / 2 : yTickX + tw / 2;
+        tickLabels.push({ node, cx: tcx, cy: ty, w: tw, h: 14 });
+        registerBox(tcx, ty, tw, 13);
+      }
+    }
+
+    const clipId = ensureClip(m, { x: px, y: py, w: pw, h: ph });
+    const clipColor = el('g', { 'clip-path': `url(#${clipId})` }, m.colorLayer);
+    const clipInk = el('g', { 'clip-path': `url(#${clipId})` }, m.inkLayer);
+
+    const drawClippedPath = (d, fillK, o = {}) => {
+      if (fillK) {
+        const fill = m.bw
+          ? `url(#${o.bwPat || 'bw-diag'})`
+          : `url(#retro-hatch-${fillK})`;
+        el('path', { d, fill, opacity: o.opacity ?? 0.85 }, clipColor);
+      }
+      if (!o.noInk) {
+        el('path', {
+          d, fill: 'none',
+          stroke: o.color || m.INK,
+          'stroke-width': o.w || 2.7,
+          'stroke-linecap': 'round',
+          'stroke-linejoin': 'round',
+          ...(o.dash ? { 'stroke-dasharray': o.dash } : {})
+        }, clipInk);
+      }
+    };
+
+    const drawClippedLine = (x1, y1, x2, y2, o = {}) => {
+      el('line', {
+        x1, y1, x2, y2,
+        stroke: o.color || m.INK,
+        'stroke-width': o.w || 1.8,
+        'stroke-linecap': 'round',
+        ...(o.dash ? { 'stroke-dasharray': o.dash } : {})
+      }, clipInk);
+    };
+
+    // Shaded inequalities (45° engraved printlines in color, copier hatches in B&W)
+    const ineqs = Array.isArray(spec.ineq) ? spec.ineq : spec.ineq ? [spec.ineq] : [];
+    const bwPats = ['bw-diag', 'bw-cross', 'bw-dots'];
+    ineqs.forEach((iq, idx) => {
+      if (typeof iq.fn !== 'function') return;
+      const steps = 80;
+      const topPts = [];
+      const botPts = [];
+      const padSpan = (ymax - ymin) * 0.5;
+      const edgeY = iq.dir === 'below' ? ymin - padSpan : ymax + padSpan;
+      for (let i = 0; i <= steps; i++) {
+        const xv = xmin + ((xmax - xmin) * i) / steps;
+        const yv = clamp(iq.fn(xv), ymin - padSpan, ymax + padSpan);
+        if (iq.dir === 'below') {
+          topPts.push([ax.sx(xv), ax.sy(yv)]);
+          botPts.push([ax.sx(xv), ax.sy(edgeY)]);
+        } else {
+          topPts.push([ax.sx(xv), ax.sy(edgeY)]);
+          botPts.push([ax.sx(xv), ax.sy(yv)]);
+        }
+      }
+      const polyPts = topPts.concat(botPts.reverse());
+      const dPoly = 'M' + polyPts.map(p => p[0].toFixed(1) + ',' + p[1].toFixed(1)).join('L') + 'Z';
+      const k = iq.color || (idx === 0 ? 'coral' : 'blue');
+      drawClippedPath(dPoly, k, { noInk: true, bwPat: bwPats[idx % bwPats.length] });
+      const linePts = [];
+      for (let i = 0; i <= steps; i++) {
+        const xv = xmin + ((xmax - xmin) * i) / steps;
+        const yv = iq.fn(xv);
+        if (Number.isFinite(yv)) linePts.push([ax.sx(xv), ax.sy(yv)]);
+      }
+      if (linePts.length > 1) {
+        const dLine = 'M' + linePts.map(p => p[0].toFixed(1) + ',' + p[1].toFixed(1)).join('L');
+        drawClippedPath(dLine, null, {
+          color: m.ink(k, 1.15),
+          w: iq.w || 2.6,
+          dash: iq.strict ? '6 5' : iq.dash
+        });
+      }
+    });
+
+    // Vertical & horizontal reference lines
+    (spec.vlines || []).forEach(vl => {
+      const xVal = typeof vl === 'number' ? vl : vl.x;
+      const k = (typeof vl === 'object' && vl.color) || 'coral';
+      const vx = ax.sx(xVal);
+      if (vx < px || vx > px + pw) return;
+      drawClippedLine(vx, py, vx, py + ph, {
+        color: m.ink(k, 1.05),
+        w: (typeof vl === 'object' && vl.w) || 1.7,
+        dash: (typeof vl === 'object' && vl.dash !== undefined) ? vl.dash : '5 5'
+      });
+      if (typeof vl === 'object' && vl.label) {
+        const lx = clamp(vx, px + 44, px + pw - 44);
+        const sz = compact ? 10 : 11;
+        const tw = measureMono(vl.label, sz - 1) + 22;
+        m.tag(lx, py + 15, vl.label, k, { size: sz, anchor: 'middle' });
+        registerBox(lx, py + 15, tw, sz + 10);
+      }
+    });
+
+    (spec.hlines || []).forEach(hl => {
+      const yVal = typeof hl === 'number' ? hl : hl.y;
+      const k = (typeof hl === 'object' && hl.color) || 'coral';
+      const hy = ax.sy(yVal);
+      if (hy < py || hy > py + ph) return;
+      drawClippedLine(px, hy, px + pw, hy, {
+        color: m.ink(k, 1.05),
+        w: (typeof hl === 'object' && hl.w) || 1.7,
+        dash: (typeof hl === 'object' && hl.dash !== undefined) ? hl.dash : '5 5'
+      });
+      if (typeof hl === 'object' && hl.label) {
+        const ly = clamp(hy - 13, py + 14, py + ph - 14);
+        const sz = compact ? 9.5 : 11;
+        const tw = measureMono(hl.label, sz - 1) + 20;
+        const rightEdge = Math.abs(hy - ax.y0) < 26 && xLblW ? px + pw - xLblW - 14 : px + pw - 6;
+        const safeRight = Math.max(px + tw + 4, rightEdge);
+        // Only draw inline label if it clears the y-axis label too
+        const cx = safeRight - tw / 2;
+        const yLblBox = { cx: ax.x0 + 12, cy: py + 8, w: 18, h: 16 };
+        const hitsY = Math.abs(cx - yLblBox.cx) < (tw + yLblBox.w) / 2 + 2 && Math.abs(ly - yLblBox.cy) < (sz + 10 + yLblBox.h) / 2 + 2;
+        const finalY = hitsY ? clamp(hy + 14, py + 14, py + ph - 12) : ly;
+        m.tag(safeRight, finalY, hl.label, k, { size: sz, anchor: 'end' });
+        registerBox(cx, finalY, tw, sz + 10);
+      }
+    });
+
+    const curves = Array.isArray(spec.curves) ? spec.curves : [];
+    const tagCollides = (cx, cy, w, h) => placedTags.some(b =>
+      Math.abs(cx - b.cx) < (w + b.w) / 2 + 4 && Math.abs(cy - b.cy) < (h + b.h) / 2 + 3
+    );
+
+    const placeSmartTag = (tx, ty, text, k, size, prefAnchor = 'middle') => {
+      const estW = measureMono(text, Math.max(9.5, size - 1.1)) + 22;
+      const estH = size + 10;
+      const minX = px + estW / 2 + 4;
+      const maxX = px + pw - estW / 2 - 4;
+      const minY = py + estH / 2 + 4;
+      const maxY = py + ph - estH / 2 - 4;
+      let cx = prefAnchor === 'start' ? tx + estW / 2 : prefAnchor === 'end' ? tx - estW / 2 : tx;
+      cx = minX <= maxX ? clamp(cx, minX, maxX) : px + pw / 2;
+      let cy = minY <= maxY ? clamp(ty, minY, maxY) : py + ph / 2;
+
+      const shifts = [
+        [0, 0], [0, -22], [0, 22], [36, 0], [-36, 0],
+        [36, -18], [-36, -18], [36, 18], [-36, 18],
+        [54, 0], [-54, 0], [54, -22], [-54, -22], [54, 22], [-54, 22],
+        [0, -40], [0, 40], [72, -16], [-72, -16], [72, 16], [-72, 16], [0, -56], [0, 56]
+      ];
+      for (const [dx, dy] of shifts) {
+        const nx = minX <= maxX ? clamp(cx + dx, minX, maxX) : cx;
+        const ny = minY <= maxY ? clamp(cy + dy, minY, maxY) : cy;
+        if (!tagCollides(nx, ny, estW, estH)) {
+          cx = nx;
+          cy = ny;
+          break;
+        }
+      }
+      placedTags.push({ cx, cy, w: estW, h: estH, isTag: true });
+      m.tag(cx, cy, text, k, { size, anchor: 'middle' });
+    };
+
+    const defaultColors = ['blue', 'coral', 'sky', 'peach'];
+    curves.forEach((c, idx) => {
+      if (typeof c.fn !== 'function') return;
+      const d0 = Array.isArray(c.domain) ? c.domain[0] : xmin;
+      const d1 = Array.isArray(c.domain) ? c.domain[1] : xmax;
+      const steps = c.steps || 120;
+      const k = c.color || defaultColors[idx % defaultColors.length];
+      const maxJump = (ymax - ymin) * 2.5;
+      let seg = [];
+      const inBoundsPts = [];
+
+      const flush = () => {
+        if (seg.length > 1) {
+          const d = 'M' + seg.map(p => p[0].toFixed(1) + ',' + p[1].toFixed(1)).join('L');
+          drawClippedPath(d, null, {
+            color: c.rawColor || m.ink(k, 1.15),
+            w: c.w || (compact ? 2.5 : 3.0),
+            dash: c.dash
+          });
+        }
+        seg = [];
+      };
+
+      let prevY = null;
+      for (let i = 0; i <= steps; i++) {
+        const xv = d0 + ((d1 - d0) * i) / steps;
+        const yv = c.fn(xv);
+        if (!Number.isFinite(yv) || (prevY !== null && Math.abs(yv - prevY) > maxJump)) {
+          flush();
+          prevY = null;
+          continue;
+        }
+        const sxv = ax.sx(xv);
+        const syv = ax.sy(yv);
+        seg.push([sxv, syv]);
+        if (xv >= xmin + (xmax - xmin) * 0.08 && xv <= xmax - (xmax - xmin) * 0.08 &&
+            yv >= ymin + (ymax - ymin) * 0.12 && yv <= ymax - (ymax - ymin) * 0.12) {
+          inBoundsPts.push([xv, yv, sxv, syv]);
+        }
+        prevY = yv;
+      }
+      flush();
+
+      if (c.label && inBoundsPts.length) {
+        let pick;
+        if (typeof c.labelAt === 'number') {
+          const yv = c.fn(c.labelAt);
+          if (Number.isFinite(yv)) pick = [c.labelAt, yv, ax.sx(c.labelAt), ax.sy(yv)];
+        }
+        if (!pick) {
+          const frac = idx % 2 === 0 ? 0.72 : 0.28;
+          pick = inBoundsPts[Math.min(inBoundsPts.length - 1, Math.floor(inBoundsPts.length * frac))];
+        }
+        const dy = c.labelSide === 'below' ? 18 : -18;
+        placeSmartTag(pick[2], pick[3] + dy, c.label, k, compact ? 10 : 11);
+      }
+    });
+
+    if (spec.slope) {
+      const sl = spec.slope;
+      const k = sl.color || 'coral';
+      const x1 = ax.sx(sl.x1), y1 = ax.sy(sl.y1);
+      const x2 = ax.sx(sl.x2), y2 = ax.sy(sl.y2);
+      drawClippedLine(x1, y1, x2, y1, { color: m.ink(k, 1.1), w: 1.9, dash: '5 4' });
+      drawClippedLine(x2, y1, x2, y2, { color: m.ink(k, 1.1), w: 1.9, dash: '5 4' });
+      const runDir = y2 < y1 ? 16 : -16;
+      const riseDir = x2 > x1 ? 1 : -1;
+      if (sl.runLabel) placeSmartTag((x1 + x2) / 2, y1 + runDir, sl.runLabel, 'peach', compact ? 10 : 11);
+      if (sl.riseLabel) placeSmartTag(x2 + riseDir * 40, (y1 + y2) / 2, sl.riseLabel, k, compact ? 10 : 11);
+    }
+
+    (spec.points || []).forEach(pt => {
+      const cx = ax.sx(pt.x);
+      const cy = ax.sy(pt.y);
+      if (cx < px - 2 || cx > px + pw + 2 || cy < py - 2 || cy > py + ph + 2) return;
+      const k = pt.color || 'coral';
+      const rad = pt.r || (compact ? 4.5 : 5.5);
+      if (pt.open) {
+        m.circle(cx, cy, rad, null, { opaque: true, w: 2.3, inkColor: m.ink(k, 1.15) });
+      } else {
+        m.dot(cx, cy, rad, m.ink(k, 1.15));
+      }
+      if (pt.label) {
+        const pos = pt.pos || (cy < py + ph * 0.35 ? 'bottom' : 'top');
+        const offsets = {
+          top: [0, -18], bottom: [0, 18],
+          tr: [28, -16], tl: [-28, -16],
+          br: [28, 16], bl: [-28, 16],
+          right: [32, 0], left: [-32, 0]
+        };
+        const [ox, oy] = offsets[pos] || [0, -18];
+        placeSmartTag(cx + ox, cy + oy, pt.label, k, compact ? 10 : 11);
+      }
+    });
+
+    // Cleanly remove any tick number occluded by an opaque Ron Cobb tag
+    const opaqueTags = placedTags.filter(b => b.isTag);
+    tickLabels.forEach(tk => {
+      const covered = opaqueTags.some(b =>
+        Math.abs(tk.cx - b.cx) < (tk.w + b.w) / 2 + 2 && Math.abs(tk.cy - b.cy) < (tk.h + b.h) / 2 + 2
+      );
+      if (covered && tk.node && tk.node.parentNode) tk.node.parentNode.removeChild(tk.node);
+    });
+
+    return ax;
+  }
+
+  // =========================================================================
+  // 2. Alg.ineqLine(m, r, spec): 1D Number Line(s) with Engraved Rays
+  // =========================================================================
+  function ineqLine(m, r, spec = {}) {
+    const rows = Array.isArray(spec.rows) && spec.rows.length
+      ? spec.rows
+      : [{ label: spec.label, rays: spec.rays, intervals: spec.intervals, points: spec.points }];
+    const min = spec.min ?? -6;
+    const max = spec.max ?? 6;
+    const step = spec.step || niceStep(max - min, Math.floor((r.w - 80) / 42));
+    const hasRowLabel = rows.some(rw => rw.label);
+    const leftX = r.x + (hasRowLabel ? 128 : 34);
+    const rightX = r.x + r.w - 30;
+    const sx = v => leftX + ((v - min) / (max - min)) * (rightX - leftX);
+    const rowStep = r.h / rows.length;
+
+    rows.forEach((rw, idx) => {
+      const cy = r.y + rowStep * (idx + 0.56);
+      if (rw.label) {
+        m.tag(r.x + 10, cy, rw.label, rw.color || 'sky', { size: 11.5 });
+      }
+      m.arrow(leftX + 12, cy, leftX - 10, cy, { w: 1.8, size: 7, inkColor: m.GREY });
+      m.arrow(rightX - 12, cy, rightX + 10, cy, { w: 1.8, size: 7, inkColor: m.GREY });
+      m.line(leftX, cy, rightX, cy, { w: 2, inkColor: m.INK });
+
+      for (let v = Math.ceil(min / step) * step; v <= max + 1e-9; v += step) {
+        const tx = sx(v);
+        m.line(tx, cy - 6, tx, cy + 6, { w: 1.5, inkColor: m.INK });
+        const tn = el('text', {
+          x: tx, y: cy + 19, fill: m.INK,
+          'font-family': FONT_MONO, 'font-weight': 700, 'font-size': 10.5,
+          'text-anchor': 'middle', 'dominant-baseline': 'central'
+        }, m.wordLayer);
+        tn.textContent = fmtTick(v);
+      }
+
+      (rw.intervals || []).forEach(iv => {
+        const k = iv.color || 'blue';
+        const x0 = clamp(sx(iv.from), leftX, rightX);
+        const x1 = clamp(sx(iv.to), leftX, rightX);
+        m.box(Math.min(x0, x1), cy - 5, Math.abs(x1 - x0), 10, k, { t: 0.72, rx: 0, noInk: true, bwPat: 'bw-cross' });
+        m.line(x0, cy, x1, cy, { w: 4, inkColor: m.ink(k, 1.15) });
+        if (iv.openFrom) m.circle(x0, cy, 6.5, null, { opaque: true, w: 2.5, inkColor: m.ink(k, 1.15) });
+        else m.dot(x0, cy, 6.5, m.ink(k, 1.15));
+        if (iv.openTo) m.circle(x1, cy, 6.5, null, { opaque: true, w: 2.5, inkColor: m.ink(k, 1.15) });
+        else m.dot(x1, cy, 6.5, m.ink(k, 1.15));
+        if (iv.label) m.tag((x0 + x1) / 2, cy - 22, iv.label, k, { size: 11, anchor: 'middle' });
+      });
+
+      (rw.rays || []).forEach(ry => {
+        const k = ry.color || 'coral';
+        const xAt = clamp(sx(ry.at), leftX, rightX);
+        const xEnd = ry.dir === 'left' ? leftX - 6 : rightX + 6;
+        m.box(Math.min(xAt, xEnd), cy - 4.5, Math.abs(xEnd - xAt), 9, k, { t: 0.58, rx: 0, noInk: true, bwPat: 'bw-diag' });
+        m.arrow(xAt, cy, xEnd, cy, { w: 3.6, size: 9, inkColor: m.ink(k, 1.15) });
+        if (ry.open) m.circle(xAt, cy, 6.5, null, { opaque: true, w: 2.6, inkColor: m.ink(k, 1.15) });
+        else m.dot(xAt, cy, 6.5, m.ink(k, 1.15));
+        if (ry.label) {
+          const midX = clamp((xAt + xEnd) / 2, leftX + 46, rightX - 46);
+          m.tag(midX, cy - 22, ry.label, k, { size: 11, anchor: 'middle' });
+        }
+      });
+
+      (rw.points || []).forEach(pt => {
+        const k = pt.color || 'coral';
+        const tx = clamp(sx(pt.at), leftX, rightX);
+        if (pt.open) m.circle(tx, cy, 6.5, null, { opaque: true, w: 2.5, inkColor: m.ink(k, 1.15) });
+        else m.dot(tx, cy, 6.5, m.ink(k, 1.15));
+        if (pt.label) m.tag(tx, cy - 22, pt.label, k, { size: 11, anchor: 'middle' });
+      });
+    });
+  }
+
+  // =========================================================================
+  // 3. Alg.areaBox(m, r, spec): Lineless Engraved Polynomial Area Box
+  // =========================================================================
+  function areaBox(m, r, spec = {}) {
+    const top = spec.top || ['x', '+3'];
+    const left = spec.left || ['x', '+2'];
+    const cells = spec.cells || [['x^2', '3x'], ['2x', '6']];
+    const colors = spec.colors || [['sky', 'peach'], ['peach', 'coral']];
+    const cols = top.length;
+    const rows = left.length;
+
+    const headH = 26;
+    const footH = spec.footer ? 34 : 6;
+    const sideW = 54;
+    const gridW = Math.min(r.w - sideW - 16, cols * 118);
+    const gridH = Math.min(r.h - headH - footH - 12, rows * 62);
+    const gx = r.x + sideW + (r.w - sideW - gridW) / 2;
+    const gy = r.y + headH + Math.max(0, (r.h - headH - footH - gridH) / 2 - 4);
+    const cw = gridW / cols;
+    const ch = gridH / rows;
+    const cellFont = cw < 75 ? 14 : 17;
+
+    top.forEach((lbl, c) => {
+      m.text(gx + (c + 0.5) * cw, gy - 14, lbl, { size: 15, weight: 800, anchor: 'middle', color: m.ink('blue', 1.15) });
+    });
+    left.forEach((lbl, rw) => {
+      m.text(gx - 14, gy + (rw + 0.5) * ch, lbl, { size: 15, weight: 800, anchor: 'end', color: m.ink('coral', 1.15) });
+    });
+
+    for (let rw = 0; rw < rows; rw++) {
+      for (let c = 0; c < cols; c++) {
+        const k = (colors[rw] && colors[rw][c]) || 'sky';
+        const val = (cells[rw] && cells[rw][c]) || '';
+        const bwPat = (rw + c) % 2 === 0 ? 'bw-diag' : 'bw-dots';
+        m.box(gx + c * cw, gy + rw * ch, cw, ch, k, { rx: 0, w: 1.3, bwPat, retroHatch: true });
+        m.text(gx + (c + 0.5) * cw, gy + (rw + 0.5) * ch, val, { size: cellFont, weight: 800, anchor: 'middle' });
+      }
+    }
+
+    if (spec.footer) {
+      m.tag(gx + gridW / 2, gy + gridH + 18, spec.footer, 'peach', { size: 11.5, anchor: 'middle' });
+    }
+  }
+
+  // =========================================================================
+  // 4. Alg.pencil(m, x, y, text, opts): 2B Graphite Margin Note + Curved Arrow
+  // =========================================================================
+  function pencil(m, x, y, text, opts = {}) {
+    const o = opts || {};
+    const color = m.bw ? '#1a1f24' : PAL.graphite;
+    const t = el('text', {
+      x, y, fill: color, opacity: 0.88,
+      'font-family': FONT_HAND, 'font-weight': 700, 'font-size': o.size || 18,
+      'text-anchor': o.anchor || 'start', 'dominant-baseline': 'central'
+    }, m.wordLayer);
+    t.textContent = String(text || '');
+    if (Array.isArray(o.to) && o.to.length === 2) {
+      const [tx, ty] = o.to;
+      const sx = o.from ? o.from[0] : x;
+      const sy = o.from ? o.from[1] : y + 10;
+      const mx = (sx + tx) / 2 + (o.bendX ?? -12);
+      const my = (sy + ty) / 2 + (o.bendY ?? -16);
+      el('path', {
+        d: `M ${sx} ${sy} Q ${mx} ${my} ${tx} ${ty}`,
+        fill: 'none', stroke: color, 'stroke-width': 1.5, 'stroke-linecap': 'round', opacity: 0.78
+      }, m.wordLayer);
+      const ang = Math.atan2(ty - my, tx - mx);
+      const a1 = [tx - 7 * Math.cos(ang - 0.45), ty - 7 * Math.sin(ang - 0.45)];
+      const a2 = [tx - 7 * Math.cos(ang + 0.45), ty - 7 * Math.sin(ang + 0.45)];
+      el('path', {
+        d: `M ${a1[0].toFixed(1)} ${a1[1].toFixed(1)} L ${tx} ${ty} L ${a2[0].toFixed(1)} ${a2[1].toFixed(1)}`,
+        fill: 'none', stroke: color, 'stroke-width': 1.5, 'stroke-linecap': 'round', 'stroke-linejoin': 'round', opacity: 0.78
+      }, m.wordLayer);
+    }
+  }
+
+  // =========================================================================
+  // 5. Toolbar, Live Clean-Plate DOM Audit & 2x PNG Export
+  // =========================================================================
+  function injectWorkshopStyles() {
+    if (document.getElementById('workshop-kit-styles')) return;
+    const st = document.createElement('style');
+    st.id = 'workshop-kit-styles';
+    st.textContent = `
+      body { font-family: ${FONT_SANS}; }
+      .toolbar { gap: 8px !important; padding: 7px 14px !important; flex-wrap: nowrap !important; max-width: 96vw; }
+      .toolbar > span:first-child { font-size: 13px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 280px; }
+      .toolbar button { white-space: nowrap; padding: 5px 12px !important; font-size: 12.5px !important; }
+      .toolbar .audit-pill {
+        font-size: 11.5px; font-weight: 800; font-family: ${FONT_MONO};
+        padding: 5px 11px; border-radius: 999px; cursor: pointer; user-select: none; white-space: nowrap;
+      }
+      .toolbar .audit-ok { background: #22543d; color: #c6f6d5; border: 1px solid #48bb78; }
+      .toolbar .audit-guess { background: #7b341e; color: #feebc8; border: 1px solid #ed8936; }
+      .toolbar .audit-warn { background: #742a2a; color: #fed7d7; border: 1px solid #f56565; }
+    `;
+    document.head.appendChild(st);
+  }
+
+  function auditPages(highlight = false) {
+    const issues = [];
+    const standards = [];
+    let anyGuess = false;
+    document.querySelectorAll('svg.page').forEach((svg, pIdx) => {
+      svg.querySelectorAll('.audit-overlay').forEach(n => n.remove());
+      const std = (svg.dataset.standard || '').trim();
+      const guess = svg.dataset.standardGuess === '1';
+      if (!std) {
+        issues.push(`P${pIdx + 1} MISSING_STANDARD (set standard from press/ca-graph/INDEX.md)`);
+      } else if (!CA_ALG1_CODES.has(std)) {
+        issues.push(`P${pIdx + 1} UNKNOWN_CA_STANDARD "${std}"`);
+      } else {
+        standards.push(std);
+        if (guess) anyGuess = true;
+      }
+      const texts = [...svg.querySelectorAll('text')]
+        .map(node => ({ node, s: (node.textContent || '').trim(), b: node.getBBox() }))
+        .filter(t => t.s.length > 0 && t.b.width > 0 && t.b.height > 0);
+
+      const mark = (b) => {
+        if (!highlight) return;
+        el('rect', {
+          class: 'audit-overlay',
+          x: b.x - 1, y: b.y - 1, width: b.width + 2, height: b.height + 2,
+          fill: 'rgba(241,92,90,0.22)', stroke: PAL.coralDark, 'stroke-width': 1.5
+        }, svg);
+      };
+
+      texts.forEach(({ s, b }) => {
+        if (b.x < 4 || b.y < 4 || b.x + b.width > 846 || b.y + b.height > 1096) {
+          issues.push(`P${pIdx + 1} CLIP "${s}"`);
+          mark(b);
+        }
+        if (/\u2014|--/.test(s)) {
+          issues.push(`P${pIdx + 1} DASH "${s}"`);
+          mark(b);
+        }
+        if (b.y + b.height > 1024 && b.y < 1030) {
+          issues.push(`P${pIdx + 1} FOOTER_CROWD "${s}"`);
+          mark(b);
+        }
+      });
+
+      for (let i = 0; i < texts.length; i++) {
+        for (let j = i + 1; j < texts.length; j++) {
+          const a = texts[i].b;
+          const c = texts[j].b;
+          const ox = Math.min(a.x + a.width, c.x + c.width) - Math.max(a.x, c.x);
+          const oy = Math.min(a.y + a.height, c.y + c.height) - Math.max(a.y, c.y);
+          if (ox > 3 && oy > 3) {
+            issues.push(`P${pIdx + 1} OVERLAP "${texts[i].s}" & "${texts[j].s}"`);
+            mark(a);
+            mark(c);
+          }
+        }
+      }
+    });
+
+    const result = {
+      ok: issues.length === 0,
+      count: issues.length,
+      standard: standards[0] || null,
+      standardGuess: anyGuess,
+      issues
+    };
+    global.__WORKSHOP_AUDIT__ = result;
+    if (document.body) document.body.dataset.audit = JSON.stringify(result);
+
+    const badge = document.getElementById('audit-badge');
+    if (badge) {
+      if (result.ok && anyGuess) {
+        badge.className = 'audit-pill audit-guess';
+        badge.textContent = `⚑ GUESS · ${result.standard}`;
+        badge.title = 'Flagged: prompt did not directly match a CA Algebra 1 standard; best-guess bridge used. Layout clean.';
+      } else if (result.ok) {
+        badge.className = 'audit-pill audit-ok';
+        badge.textContent = result.standard ? `✓ CLEAN · ${result.standard}` : '✓ CLEAN PLATE';
+        badge.title = 'Verified CA Algebra 1 standard and zero text overlaps or edge clips.';
+      } else {
+        badge.className = 'audit-pill audit-warn';
+        badge.textContent = `⚠ ${result.count} ISSUE`;
+        badge.title = result.issues.join('\n');
+      }
+    }
+    return result;
+  }
+
+  function exportPng(slug) {
+    const svgs = [...document.querySelectorAll('svg.page')];
+    if (!svgs.length) return;
+    const isBw = document.body.classList.contains('bw');
+    const base = (slug || document.title || 'algebra1-diagram')
+      .toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || 'diagram';
+
+    svgs.forEach((svg, idx) => {
+      const clone = svg.cloneNode(true);
+      clone.querySelectorAll('.audit-overlay').forEach(n => n.remove());
+      clone.setAttribute('xmlns', NS);
+      clone.setAttribute('width', '850');
+      clone.setAttribute('height', '1100');
+      const xml = new XMLSerializer().serializeToString(clone);
+      const dataUrl = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(xml);
+      const img = new Image();
+      img.onload = () => {
+        const scale = 2;
+        const canvas = document.createElement('canvas');
+        canvas.width = 850 * scale;
+        canvas.height = 1100 * scale;
+        const ctx = canvas.getContext('2d');
+        ctx.fillStyle = isBw ? '#ffffff' : PAL.paper;
+        ctx.fillRect(0, 0, canvas.width, canvas.height);
+        ctx.scale(scale, scale);
+        ctx.drawImage(img, 0, 0, 850, 1100);
+        const a = document.createElement('a');
+        const suffix = (svgs.length > 1 ? `-p${idx + 1}` : '') + (isBw ? '-bw' : '');
+        a.download = `${base}${suffix}.png`;
+        a.href = canvas.toDataURL('image/png');
+        a.click();
+      };
+      img.src = dataUrl;
+    });
+  }
+
+  function enhanceToolbar(config) {
+    const toolbar = document.querySelector('.toolbar');
+    if (!toolbar) return;
+    if (!document.getElementById('btn-png')) {
+      const btnPng = document.createElement('button');
+      btnPng.id = 'btn-png';
+      btnPng.textContent = 'Save PNG';
+      btnPng.onclick = () => exportPng(config.slug || config.title);
+      toolbar.appendChild(btnPng);
+    }
+    if (!document.getElementById('audit-badge')) {
+      let highlighted = false;
+      const badge = document.createElement('span');
+      badge.id = 'audit-badge';
+      badge.className = 'audit-pill audit-ok';
+      badge.textContent = 'CHECKING...';
+      badge.onclick = () => {
+        highlighted = !highlighted;
+        const res = auditPages(highlighted);
+        if (!res.ok) console.warn('[WorkshopKit Audit]', res.issues);
+      };
+      toolbar.appendChild(badge);
+    }
+  }
+
+  function installHook() {
+    if (!global.PacketEngine || global.PacketEngine.__workshopHooked) return;
+
+    // Wrap every PacketEngine skeleton so it renders through the Retrofuture Gen 05 artist!
+    const skels = global.PacketEngine.skeletons;
+    Object.keys(skels).forEach(name => {
+      const origSkel = skels[name];
+      skels[name] = function (m, pageSpec, ctx) {
+        const svg = m.bgLayer.ownerSVGElement;
+        retrofyArtist(m, svg, ctx.bw, pageSpec);
+        return origSkel(m, pageSpec, ctx);
+      };
+    });
+
+    const origMount = global.PacketEngine.mount;
+    global.PacketEngine.mount = function (config) {
+      activeConfig = config || {};
+      injectWorkshopStyles();
+      if (global.RetroPacketTheme) global.RetroPacketTheme.apply();
+      const api = origMount(config);
+      enhanceToolbar(config);
+
+      const postRender = () => requestAnimationFrame(() => auditPages(false));
+      postRender();
+
+      const pagesEl = document.getElementById('pages');
+      if (pagesEl && typeof MutationObserver !== 'undefined') {
+        const obs = new MutationObserver(() => postRender());
+        obs.observe(pagesEl, { childList: true });
+      }
+      return api;
+    };
+    global.PacketEngine.__workshopHooked = true;
+  }
+
+  installHook();
+
+  global.Alg = { plot, ineqLine, areaBox, pencil };
+  global.WorkshopKit = { PAL, auditPages, exportPng, install: installHook };
+})(window);
+[source: press/retrofuture-packet-theme.js — verbatim from Judy's kit]
+
+/**
+ * Retrofuture Press Theme Add-on for Print Math Packets
+ * Load right AFTER `packet-engine.js` (and optionally `../genome.js`) in any
+ * NEW packet HTML so it automatically inherits the living Retrofuture cotton
+ * paper stock, sun-washed 4-drum inks, generation stamp, and cross-medium
+ * 2D/3D plate embedder without touching existing published packets (forward-only).
+ *
+ * Usage:
+ *   <script src="../../../../Pipelines/retrofuture/genome.js"></script>
+ *   <script src="../../../../Pipelines/retrofuture/packets/packet-engine.js"></script>
+ *   <script src="../../../../Pipelines/retrofuture/packets/retrofuture-packet-theme.js"></script>
+ *   <script>RetroPacketTheme.apply();</script>
+ */
+(function (global) {
+  "use strict";
+
+  function getLivePal() {
+    const g = global.RetroGenome && global.RetroGenome.DATA;
+    const stock = g && g.stocks && g.stocks[g.active.variantIdx || 0];
+    if (stock) {
+      return {
+        generation: g.generation || 1,
+        paper: stock.paper,
+        paperEdge: stock.paperEdge,
+        red: stock.red[1],
+        blue: stock.blue[1],
+        grey: stock.grey[1],
+        charcoal: stock.charcoal,
+      };
+    }
+    return {
+      generation: 5,
+      paper: "#F5F2EC",
+      paperEdge: "#ECE7DD",
+      red: "#F15C5A",
+      blue: "#5A9BE0",
+      grey: "#C1D2D3",
+      charcoal: "#3C4954",
+    };
+  }
+
+  function apply() {
+    const pal = getLivePal();
+    if (document.getElementById("retro-packet-theme-css")) return;
+    const st = document.createElement("style");
+    st.id = "retro-packet-theme-css";
+    st.textContent = `
+      :root {
+        --retro-paper: ${pal.paper};
+        --retro-red: ${pal.red};
+        --retro-blue: ${pal.blue};
+        --retro-grey: ${pal.grey};
+        --retro-charcoal: ${pal.charcoal};
+      }
+      body:not(.bw) { background: #262421; }
+      body:not(.bw) .page, body:not(.bw) svg.packet-page {
+        background: ${pal.paper} !important;
+      }
+    `;
+    document.head.appendChild(st);
+  }
+
+  /**
+   * Cross-medium bridge: embeds a PNG plate snapped from a Retrofuture 2D or 3D
+   * piece straight onto a PacketEngine SVG page with hairline crop marks,
+   * live `GEN XX` tag, and an italic 2B graphite caption!
+   */
+  function embedRetroPlate(m, href, x, y, w, h, caption) {
+    if (!m || !m.svg) return;
+    const pal = getLivePal();
+    const ns = "http://www.w3.org/2000/svg";
+    const g = document.createElementNS(ns, "g");
+
+    const img = document.createElementNS(ns, "image");
+    img.setAttribute("href", href);
+    img.setAttribute("x", x);
+    img.setAttribute("y", y);
+    img.setAttribute("width", w);
+    img.setAttribute("height", h);
+    img.setAttribute("preserveAspectRatio", "xMidYMid meet");
+    img.style.mixBlendMode = "multiply";
+    g.appendChild(img);
+
+    const rect = document.createElementNS(ns, "rect");
+    rect.setAttribute("x", x);
+    rect.setAttribute("y", y);
+    rect.setAttribute("width", w);
+    rect.setAttribute("height", h);
+    rect.setAttribute("fill", "none");
+    rect.setAttribute("stroke", pal.charcoal);
+    rect.setAttribute("stroke-opacity", "0.28");
+    rect.setAttribute("stroke-width", "1");
+    g.appendChild(rect);
+
+    const genTag = document.createElementNS(ns, "text");
+    genTag.setAttribute("x", x + w - 4);
+    genTag.setAttribute("y", y - 5);
+    genTag.setAttribute("text-anchor", "end");
+    genTag.setAttribute("fill", pal.charcoal);
+    genTag.setAttribute("fill-opacity", "0.55");
+    genTag.setAttribute("font-family", "Menlo, monospace");
+    genTag.setAttribute("font-size", "9");
+    genTag.textContent = `RETROFUTURE · GEN ${String(pal.generation).padStart(2, "0")}`;
+    g.appendChild(genTag);
+
+    if (caption) {
+      const t = document.createElementNS(ns, "text");
+      t.setAttribute("x", x + 4);
+      t.setAttribute("y", y + h + 15);
+      t.setAttribute("fill", pal.charcoal);
+      t.setAttribute("font-family", "Baskerville, Georgia, serif");
+      t.setAttribute("font-style", "italic");
+      t.setAttribute("font-size", "12");
+      t.textContent = caption;
+      g.appendChild(t);
+    }
+
+    m.svg.appendChild(g);
+  }
+
+  global.RetroPacketTheme = {
+    get PAL() { return getLivePal(); },
+    apply,
+    embedRetroPlate,
+  };
+})(window);
+# French — Lesson 1: Saying hello
+
+Bonjour — hello (the all-day word, to anyone).
+Bonsoir — good evening (after about 18:00).
+Je m'appelle ... — my name is ... (literally: I call myself ...).
+Enchanté / Enchantée — pleased to meet you (men say enchanté,
+women enchantée; the sound is the same).
+Au revoir — goodbye. À bientôt — see you soon. Salut — hi / bye,
+only with friends.
+
+The one choice French makes you take in every sentence: tu or vous.
+Tu is one friend, a child, family. Vous is a stranger, an elder,
+anyone in a shop or office — and also any group of people.
+When in doubt, say vous. Nobody is offended by vous.
+# French — Lesson 2: The sounds
+
+French spelling is a map of sounds, read by rules:
+
+- Most final consonants are silent: petit ends in the sound "ee",
+  grand in "ahn". Final e is silent too: petite sounds "pe-teet".
+- Nasal vowels: an/en sounds like "ahn" with air through the nose
+  (enfant), in/ain like "an" higher up (vin), on like "ohn" (bon).
+  There is no n or m sound at the end — the letter just nasalizes.
+- ou = "oo" (vous, jour). oi = "wa" (moi, trois). eu = "uh" (deux).
+  au / eau = "oh" (au revoir, beau). ai / è = "eh" (mais, très).
+- The letter r is made in the back of the throat, lightly: Paris
+  is "pa-REE" with a soft gargle on the r.
+- Liaison: when a word ends in a silent consonant and the next word
+  starts with a vowel, the consonant wakes up and links: les amis
+  sounds "lay-ZA-mee".
+
+Read French aloud by chunks, not letter by letter: the chunk is
+the unit of sound.
+# French — Lesson 3: Numbers
+
+0 zéro, 1 un, 2 deux, 3 trois, 4 quatre, 5 cinq, 6 six, 7 sept,
+8 huit, 9 neuf, 10 dix, 11 onze, 12 douze, 13 treize, 14 quatorze,
+15 quinze, 16 seize, 17 dix-sept, 18 dix-huit, 19 dix-neuf,
+20 vingt.
+
+Then the pattern repeats: 21 vingt et un, 22 vingt-deux, 30 trente,
+40 quarante, 50 cinquante, 60 soixante, 100 cent, 1000 mille.
+
+Two traps for later: 70 is soixante-dix (sixty-ten) in France, and
+90 is quatre-vingt-dix (four-twenty-ten). Belgium and Switzerland
+say septante and nonante instead. For a quick intro, learn the
+French forms — you will hear them everywhere in France.
+
+Numbers are handles: prices, times, platform numbers, addresses.
+Learn 0–20 cold and the rest is assembly.
+# French — Lesson 4: The two engines — être and avoir
+
+Almost every French sentence runs on one of two verbs.
+
+être — to be:
+je suis (I am), tu es, il/elle est, nous sommes, vous êtes,
+ils/elles sont.
+
+avoir — to have:
+j'ai (I have), tu as, il/elle a, nous avons, vous avez, ils ont.
+
+Watch what they build:
+Je suis américain. — I am American.
+Je suis fatigué. — I am tired.
+J'ai faim. — I am hungry (French says: I have hunger).
+J'ai vingt ans. — I am twenty (I have twenty years).
+Nous sommes prêts. — We are ready.
+Vous avez le temps. — You have time.
+
+Il y a — there is / there are (from avoir: "it has there").
+Il y a un problème. Il n'y a pas de problème — no problem,
+and your first negation: ne ... pas wraps the verb.
+# French — Lesson 5: First sentences
+
+The kit for building a sentence:
+
+- Articles: le (masculine), la (feminine), les (plural) — the.
+  un, une, des — a / some. Every noun has a gender; learn the
+  article with the noun, as one word: la table, le livre.
+- Word order matches English more often than not:
+  subject + verb + object. Je vois la tour. — I see the tower.
+- Adjectives usually follow the noun: un café noir (a black
+  coffee), une grande maison (a big house — grande after maison).
+- Regular -er verbs are one pattern: parler (to speak):
+  je parle, tu parles, il parle, nous parlons, vous parlez,
+  ils parlent. Je parle un peu français — I speak a little French.
+  That one sentence, said early and honestly, opens doors.
+
+Three sentences carry a first day:
+Je voudrais un café, s'il vous plaît. — I would like a coffee, please.
+Où sont les toilettes ? — Where are the toilets?
+C'est combien ? — How much is it?
+# French — Lesson 6: Asking questions
+
+Three ways, easiest first:
+
+1. Raise your voice at the end of a statement:
+   Vous parlez anglais ? — You speak English?
+2. Put est-ce que in front (sounds "ess-ke"):
+   Est-ce que vous parlez anglais ? Where is...? becomes:
+   Où est-ce que ... ? Est-ce qu'il y a ... ? — Is there ...?
+3. Inversion, the formal written way: Parlez-vous anglais ?
+   You will meet it in print; you rarely need to produce it early.
+
+The question words:
+où — where. quand — when. comment — how. pourquoi — why.
+qui — who. que / qu'est-ce que — what. combien — how much/many.
+quel / quelle — which.
+
+Où est la gare ? — Where is the station?
+Quand part le train ? — When does the train leave?
+Comment dit-on "bird" en français ? — How do you say "bird"
+in French? (Answer: oiseau. Judy's birds would approve.)
+# French — Lesson 7: The polite survival kit
+
+S'il vous plaît — please (literally: if it pleases you).
+Merci — thank you. Merci beaucoup — thank you very much.
+De rien — you're welcome (it is nothing).
+Excusez-moi — excuse me. Pardon — sorry / pardon.
+Je suis désolé(e) — I am sorry.
+
+When you are lost, these are the tools:
+Je ne comprends pas. — I don't understand.
+Pouvez-vous répéter, s'il vous plaît ? — Can you repeat, please?
+Plus lentement, s'il vous plaît. — More slowly, please.
+Je parle un peu français. — I speak a little French.
+Comment dit-on ... en français ? — How do you say ... in French?
+Où est ... ? — Where is ...?
+L'addition, s'il vous plaît. — The check, please (at a café).
+
+Politeness in French is not decoration; it is the door handle.
+Bonjour first, always, before any request — even before
+asking the price. A request without bonjour lands as a demand.
+# French — Lesson 8: A first conversation, whole
+
+— Bonjour, madame.
+— Bonjour, monsieur. Vous désirez ?
+— Je voudrais un café et un croissant, s'il vous plaît.
+— Bien sûr. Autre chose ?
+— Non, merci. C'est combien ?
+— Quatre euros cinquante.
+— Voilà. Merci beaucoup.
+— Merci à vous. Bonne journée !
+— Bonne journée !
+
+Line by line: the greeting goes first, both ways. Vous désirez ?
+is the shopkeeper's "what would you like?" Je voudrais is the
+polite "I would like" — voudrais is the single most useful verb
+form in France. Voilà, handing something over, means "there it
+is." Bonne journée — have a good day — is the standard daytime
+farewell, warmer than au revoir.
+
+You now hold the whole arc of a French encounter: greet, ask,
+thank, pay, wish well. Everything after this is vocabulary —
+and vocabulary is just more names for vessels you already hold.
